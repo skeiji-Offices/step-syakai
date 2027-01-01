@@ -126,7 +126,7 @@ export default function HomePage() {
                         <div className="flex items-center gap-2">
                             <span className="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">
                                 <CloudCheck size={12} />
-                                SSO同期中
+                                記録保存中
                             </span>
                             <button
                                 type="button"
