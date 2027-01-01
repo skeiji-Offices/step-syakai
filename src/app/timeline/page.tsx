@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import {
@@ -16,12 +16,8 @@ import {
 } from "lucide-react";
 import { TIMELINE_CHALLENGES } from "@/data/socialData";
 import { TimelineChallenge, TimelineEvent } from "@/types/social";
-import {
-    awardSessionCompletion,
-    createInitialStore,
-    loadSocialProgress,
-    SocialProgressStore,
-} from "@/lib/socialProgress";
+import { awardSessionCompletion } from "@/lib/socialProgress";
+import { useSocialAuth } from "@/contexts/SocialAuthContext";
 
 function shuffleEvents(events: TimelineEvent[]): TimelineEvent[] {
     const copy = [...events];
@@ -38,15 +34,11 @@ function shuffleEvents(events: TimelineEvent[]): TimelineEvent[] {
 
 export default function TimelineDojoPage() {
     const router = useRouter();
-    const [store, setStore] = useState<SocialProgressStore>(() => createInitialStore());
+    const { store, updateStore } = useSocialAuth();
     const [activeChallenge, setActiveChallenge] = useState<TimelineChallenge | null>(null);
     const [pool, setPool] = useState<TimelineEvent[]>([]);
     const [ordered, setOrdered] = useState<TimelineEvent[]>([]);
     const [submitted, setSubmitted] = useState(false);
-
-    useEffect(() => {
-        setStore(loadSocialProgress());
-    }, []);
 
     const startChallenge = (challenge: TimelineChallenge) => {
         setActiveChallenge(challenge);
@@ -74,7 +66,7 @@ export default function TimelineDojoPage() {
             (ev, idx) => ev.id === activeChallenge.events[idx].id
         ).length;
         const isPerfect = correctSlots === activeChallenge.events.length;
-        setStore((prev) =>
+        updateStore((prev) =>
             awardSessionCompletion(prev, correctSlots, activeChallenge.events.length, {
                 completedTimelineId: isPerfect ? activeChallenge.id : undefined,
             })

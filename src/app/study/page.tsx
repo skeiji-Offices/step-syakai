@@ -27,14 +27,12 @@ import {
 import { SocialScene, SocialSubject, SocialTerm } from "@/types/social";
 import {
     awardSessionCompletion,
-    createInitialStore,
     isTermDue,
-    loadSocialProgress,
     recordTermRating,
     recordTermRetrieval,
     SocialMetacogRating,
-    SocialProgressStore,
 } from "@/lib/socialProgress";
+import { useSocialAuth } from "@/contexts/SocialAuthContext";
 import SocialInputView from "@/components/study/SocialInputView";
 import SocialQuizView, { SocialQuizStyle } from "@/components/study/SocialQuizView";
 
@@ -54,8 +52,8 @@ type ActiveView =
 function StudyPageInner() {
     const router = useRouter();
     const searchParams = useSearchParams();
+    const { store, updateStore, hydrated } = useSocialAuth();
 
-    const [store, setStore] = useState<SocialProgressStore>(() => createInitialStore());
     const [view, setView] = useState<ActiveView>({ kind: "hub" });
     const [activeSubject, setActiveSubject] = useState<"all" | SocialSubject>("all");
     const [activeSubCat, setActiveSubCat] = useState<string>("すべて");
@@ -67,8 +65,7 @@ function StudyPageInner() {
     const [summaryCount, setSummaryCount] = useState<10 | 20 | 30>(10);
 
     useEffect(() => {
-        const loaded = loadSocialProgress();
-        setStore(loaded);
+        if (!hydrated) return;
 
         const subj = searchParams.get("subject");
         if (subj === "geography" || subj === "history") {
@@ -77,7 +74,7 @@ function StudyPageInner() {
         }
 
         if (searchParams.get("mode") === "due") {
-            const due = ALL_SOCIAL_TERMS.filter((t) => isTermDue(loaded.terms[t.id]));
+            const due = ALL_SOCIAL_TERMS.filter((t) => isTermDue(store.terms[t.id]));
             if (due.length > 0) {
                 setView({
                     kind: "summary_test",
@@ -89,7 +86,7 @@ function StudyPageInner() {
                 });
             }
         }
-    }, [searchParams]);
+    }, [searchParams, hydrated]);
 
     const stats = useMemo(() => {
         const dueTerms = ALL_SOCIAL_TERMS.filter((t) => isTermDue(store.terms[t.id]));
@@ -189,7 +186,7 @@ function StudyPageInner() {
                 scene={view.scene}
                 onBack={() => setView({ kind: "hub" })}
                 onRateTerm={(termId: string, rating: SocialMetacogRating) =>
-                    setStore((prev) =>
+                    updateStore((prev) =>
                         recordTermRating(prev, termId, view.scene.id, rating)
                     )
                 }
@@ -213,12 +210,12 @@ function StudyPageInner() {
                 style="mixed"
                 progress={store}
                 onRecordTerm={(termId, sceneId, ok, hint) =>
-                    setStore((prev) =>
+                    updateStore((prev) =>
                         recordTermRetrieval(prev, termId, sceneId, ok, hint)
                     )
                 }
                 onFinish={(score, total) =>
-                    setStore((prev) =>
+                    updateStore((prev) =>
                         awardSessionCompletion(prev, score, total, {
                             completedSceneId: view.scene.id,
                         })
@@ -253,12 +250,12 @@ function StudyPageInner() {
                 style={summaryStyle}
                 progress={store}
                 onRecordTerm={(termId, sceneId, ok, hint) =>
-                    setStore((prev) =>
+                    updateStore((prev) =>
                         recordTermRetrieval(prev, termId, sceneId, ok, hint)
                     )
                 }
                 onFinish={(score, total) =>
-                    setStore((prev) =>
+                    updateStore((prev) =>
                         awardSessionCompletion(prev, score, total, {
                             summaryLabel: view.label,
                         })

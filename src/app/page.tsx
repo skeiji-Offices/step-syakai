@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import {
@@ -14,6 +14,10 @@ import {
     Pencil,
     CalendarClock,
     Compass,
+    LayoutGrid,
+    LogIn,
+    LogOut,
+    CloudCheck,
 } from "lucide-react";
 import {
     ALL_SOCIAL_TERMS,
@@ -22,27 +26,24 @@ import {
     SOCIAL_SCENES,
     TIMELINE_CHALLENGES,
 } from "@/data/socialData";
-import {
-    createInitialStore,
-    getLevelTitle,
-    isTermDue,
-    loadSocialProgress,
-    SocialProgressStore,
-    updateSocialProfile,
-} from "@/lib/socialProgress";
+import { getLevelTitle, isTermDue } from "@/lib/socialProgress";
+import { useSocialAuth } from "@/contexts/SocialAuthContext";
 import ProfileModal from "@/components/ProfileModal";
 
 export default function HomePage() {
     const router = useRouter();
-    const [store, setStore] = useState<SocialProgressStore>(() => createInitialStore());
-    const [hydrated, setHydrated] = useState(false);
+    const {
+        user,
+        authLoading,
+        hydrated,
+        error,
+        store,
+        login,
+        logout,
+        saveProfile,
+    } = useSocialAuth();
     const [isProfileOpen, setIsProfileOpen] = useState(false);
     const [dismissedFirst, setDismissedFirst] = useState(false);
-
-    useEffect(() => {
-        setStore(loadSocialProgress());
-        setHydrated(true);
-    }, []);
 
     const stats = useMemo(() => {
         const dueCount = ALL_SOCIAL_TERMS.filter((t) =>
@@ -63,7 +64,7 @@ export default function HomePage() {
     const levelTitle = getLevelTitle(store.level);
     const nextLevelExp = store.level * 100;
     const expPct = Math.min(100, ((store.exp % 100) / 100) * 100);
-    const needsSetup = hydrated && !store.profile.handleName;
+    const needsSetup = hydrated && !authLoading && !store.profile.handleName;
     const showModal = isProfileOpen || (needsSetup && !dismissedFirst);
 
     const renderCalendar = () => {
@@ -104,14 +105,55 @@ export default function HomePage() {
                 isFirstTime={needsSetup && !isProfileOpen}
                 currentName={store.profile.handleName}
                 currentEmoji={store.profile.avatarEmoji}
-                onSave={(name, emoji) =>
-                    setStore((prev) => updateSocialProfile(prev, name, emoji))
-                }
+                googlePhotoURL={user?.photoURL}
+                onSave={saveProfile}
                 onClose={() => {
                     setIsProfileOpen(false);
                     setDismissedFirst(true);
                 }}
             />
+
+            <div className="max-w-lg mx-auto mb-3 flex items-center justify-between gap-2">
+                <a
+                    href="/"
+                    className="inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-1.5 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition"
+                >
+                    <LayoutGrid size={13} className="text-indigo-400" />
+                    ← 教科ポータル
+                </a>
+                {!authLoading &&
+                    (user ? (
+                        <div className="flex items-center gap-2">
+                            <span className="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">
+                                <CloudCheck size={12} />
+                                SSO同期中
+                            </span>
+                            <button
+                                type="button"
+                                onClick={logout}
+                                className="p-1.5 rounded-full text-slate-400 hover:text-rose-400 hover:bg-slate-800 transition"
+                                title="ログアウト"
+                            >
+                                <LogOut size={14} />
+                            </button>
+                        </div>
+                    ) : (
+                        <button
+                            type="button"
+                            onClick={login}
+                            className="inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-1.5 rounded-full bg-white hover:bg-slate-100 text-slate-900 shadow transition"
+                        >
+                            <LogIn size={13} />
+                            Googleログインで同期
+                        </button>
+                    ))}
+            </div>
+
+            {error && (
+                <div className="max-w-lg mx-auto mb-3 text-xs font-bold text-rose-300 bg-rose-950/60 border border-rose-500/40 rounded-xl px-3.5 py-2">
+                    {error}
+                </div>
+            )}
 
             <header className="max-w-lg mx-auto flex justify-between items-center bg-slate-800 rounded-full px-5 py-2.5 shadow-md mb-6 border border-slate-700">
                 <div className="flex items-center gap-2">
@@ -138,9 +180,21 @@ export default function HomePage() {
                             Lv.{store.level} {levelTitle}
                         </div>
                     </div>
-                    <div className="w-9 h-9 rounded-full border-2 border-emerald-400 bg-slate-900 flex items-center justify-center text-lg">
-                        {store.profile.avatarEmoji || "🧭"}
-                    </div>
+                    {store.profile.avatarEmoji ? (
+                        <div className="w-9 h-9 rounded-full border-2 border-emerald-400 bg-slate-900 flex items-center justify-center text-lg">
+                            {store.profile.avatarEmoji}
+                        </div>
+                    ) : user?.photoURL ? (
+                        <img
+                            src={user.photoURL}
+                            alt="User"
+                            className="w-9 h-9 rounded-full border-2 border-emerald-400 object-cover"
+                        />
+                    ) : (
+                        <div className="w-9 h-9 rounded-full border-2 border-emerald-400 bg-slate-900 flex items-center justify-center text-lg">
+                            🧭
+                        </div>
+                    )}
                 </button>
             </header>
 
