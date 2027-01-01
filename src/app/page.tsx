@@ -159,7 +159,7 @@ export default function HomePage() {
                 <div className="flex items-center gap-2">
                     <Compass className="text-emerald-400" size={22} />
                     <h1 className="font-black text-white text-lg sm:text-xl">
-                        Step Social
+                        Step Syakai
                     </h1>
                 </div>
                 <button

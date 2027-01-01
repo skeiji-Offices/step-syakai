@@ -2,7 +2,7 @@ import rawScenes from "./socialScenes.json";
 import rawTimelines from "./timelineChallenges.json";
 import { SocialScene, SocialTerm, TimelineChallenge } from "@/types/social";
 
-export const SOCIAL_BASE_PATH = "/social";
+export const SOCIAL_BASE_PATH = "/syakai";
 
 function withBasePath(path: string): string {
   if (!path) return path;

@@ -16,7 +16,7 @@ const cspDirectives = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
-  basePath: "/social",
+  basePath: "/syakai",
   turbopack: {
     root: __dirname,
   },
@@ -24,7 +24,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/",
-        destination: "/social",
+        destination: "/syakai",
         basePath: false,
         permanent: false,
       },

@@ -100,7 +100,7 @@ export default function ProfileModal({
               <span className="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40">
                 <Sparkles size={13} />
                 {isFirstTime
-                  ? "ようこそ Step Social へ！"
+                  ? "ようこそ Step Syakai へ！"
                   : "プロフィール設定（全教科共通）"}
               </span>
               <h2 className="text-xl font-black text-white">
