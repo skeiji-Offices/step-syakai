@@ -1,0 +1,4211 @@
+[
+  {
+    "id": "geo-japan-shape",
+    "subject": "geography",
+    "subCategory": "日本のすがた・地形",
+    "levelLabel": "小5〜中1",
+    "eraOrRegion": "日本全体",
+    "titleJa": "日本の位置・領土と地形のひみつ",
+    "descriptionJa": "日本の領土・海から険しい山や川がつくる地形のひみつを探ろう！",
+    "imagePath": "/scenes/geo-north.jpg",
+    "storyJa": "日本は東経135度の標準時子午線が通り、北方領土を含む島々と広い排他的経済水域に囲まれた海洋国です。列島の中央にはフォッサマグナと呼ばれる大きなみぞと、日本アルプスの険しい山々が連なり、そこから流れ出す急な川が扇状地や河口の三角州をつくりました。さらに、山地が海に沈んでできた複雑なリアス海岸は、波が静かで養殖業などにいかされています。このように、プレートの動きと豊かな水が日本の多彩な地形と暮らしを生み出しているのです。",
+    "keyFlow": [
+      {
+        "step": "背景・位置",
+        "text": "日本は標準時子午線が通り、北方領土や広い排他的経済水域をもつ島国で、中央にはフォッサマグナと日本アルプスがある。"
+      },
+      {
+        "step": "地形の形成",
+        "text": "高い山から流れる急流がふもとに扇状地、河口に三角州をつくり、沈んだ山地がリアス海岸を生み出した。"
+      },
+      {
+        "step": "暮らしへのつながり",
+        "text": "水はけのよい扇状地では果樹栽培、平坦な三角州では稲作や街づくり、波静かなリアス海岸では養殖業がさかんになった。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-japan-shape:1",
+        "sceneId": "geo-japan-shape",
+        "subject": "geography",
+        "term": "北方領土",
+        "reading": "ほっぽうりょうど",
+        "acceptedAnswers": [
+          "北方領土",
+          "ほっぽうりょうど"
+        ],
+        "shortMeaning": "北海道北東にある日本固有の4つの島",
+        "clueJa": "択捉島や国後島など北海道のすぐ北東にある",
+        "whyItMattersJa": "日本固有の領土だがロシアが占拠しており、返還や平和条約の話し合いが続いている。",
+        "clozeSentenceJa": "歯舞群島・色丹島・国後島・択捉島の4島をまとめて_____といいます。",
+        "yearOrRegion": "北海道・日本の領土"
+      },
+      {
+        "id": "geo-japan-shape:2",
+        "sceneId": "geo-japan-shape",
+        "subject": "geography",
+        "term": "排他的経済水域",
+        "reading": "はいたてきけいざいすいいき",
+        "acceptedAnswers": [
+          "排他的経済水域",
+          "はいたてきけいざいすいいき",
+          "EEZ"
+        ],
+        "shortMeaning": "沿岸200海里内の資源を優先利用できる海",
+        "clueJa": "魚や海底資源をその国が優先してとれる水域",
+        "whyItMattersJa": "陸地は狭くても海の広さは世界6位となり、日本の漁業や海底資源開発を支えている。",
+        "clozeSentenceJa": "沿岸から200海里以内で水産資源や鉱産資源を優先的に利用できる範囲を_____といいます。",
+        "yearOrRegion": "日本全体・海の領域"
+      },
+      {
+        "id": "geo-japan-shape:3",
+        "sceneId": "geo-japan-shape",
+        "subject": "geography",
+        "term": "フォッサマグナ",
+        "reading": "ふぉっさまぐな",
+        "acceptedAnswers": [
+          "フォッサマグナ",
+          "ふぉっさまぐな",
+          "大地溝帯"
+        ],
+        "shortMeaning": "本州中央を南北に横切る大きなみぞ",
+        "clueJa": "糸魚川から静岡を結ぶ線より東側の広い地帯",
+        "whyItMattersJa": "本州の東西で地質や地形が大きく変わり、富士山など多くの火山や温泉が生まれた。",
+        "clozeSentenceJa": "本州の中央部を南北に横切る大きなみぞ（大地溝帯）を_____といいます。",
+        "yearOrRegion": "本州中央部・地形"
+      },
+      {
+        "id": "geo-japan-shape:4",
+        "sceneId": "geo-japan-shape",
+        "subject": "geography",
+        "term": "日本アルプス",
+        "reading": "にほんあるぷす",
+        "acceptedAnswers": [
+          "日本アルプス",
+          "にほんあるぷす"
+        ],
+        "shortMeaning": "本州中央にある飛騨・木曽・赤石の3山脈",
+        "clueJa": "標高3000m級の山が連なり日本の屋根と呼ばれる",
+        "whyItMattersJa": "本州の背骨となって東西の気候を分け、多くの急流の川の源流になっている。",
+        "clozeSentenceJa": "飛騨山脈・木曽山脈・赤石山脈の3つの山脈をまとめて_____といいます。",
+        "yearOrRegion": "中部地方・山脈"
+      },
+      {
+        "id": "geo-japan-shape:5",
+        "sceneId": "geo-japan-shape",
+        "subject": "geography",
+        "term": "扇状地",
+        "reading": "せんじょうち",
+        "acceptedAnswers": [
+          "扇状地",
+          "せんじょうち"
+        ],
+        "shortMeaning": "山のふもとに土砂が扇形にたまった地形",
+        "clueJa": "谷の出口から広がりりんごやももが育つ地形",
+        "whyItMattersJa": "つぶの大きい土砂で水はけがよいため、果樹園として広く利用されている。",
+        "clozeSentenceJa": "川が山地から平地へ出る谷の出口に、土砂が扇形に積もってできた地形を_____といいます。",
+        "yearOrRegion": "甲府盆地など・地形"
+      },
+      {
+        "id": "geo-japan-shape:6",
+        "sceneId": "geo-japan-shape",
+        "subject": "geography",
+        "term": "三角州",
+        "reading": "さんかくす",
+        "acceptedAnswers": [
+          "三角州",
+          "さんかくす",
+          "デルタ"
+        ],
+        "shortMeaning": "川の河口に細かい土砂がたまった平らな地形",
+        "clueJa": "川が海にそそぐ所に広がり水田や町ができる",
+        "whyItMattersJa": "平坦で水を得やすいため水田や大都市になりやすいが、水害への備えも大切になる。",
+        "clozeSentenceJa": "川の河口付近に細かい土砂が運ばれて積もり、できた平坦な地形を_____といいます。",
+        "yearOrRegion": "広島・東京など・地形"
+      },
+      {
+        "id": "geo-japan-shape:7",
+        "sceneId": "geo-japan-shape",
+        "subject": "geography",
+        "term": "リアス海岸",
+        "reading": "りあすかいがん",
+        "acceptedAnswers": [
+          "リアス海岸",
+          "りあすかいがん",
+          "リアス式海岸",
+          "りあすしきかいがん"
+        ],
+        "shortMeaning": "入り江とみさきが続くのこぎり状の海岸",
+        "clueJa": "三陸や志摩半島で見られる波が静かな入り江",
+        "whyItMattersJa": "波が静かでカキなどの養殖がさかんな一方、奥に行くほど津波が高くなりやすい。",
+        "clozeSentenceJa": "山地が沈んでできた、複雑に入り組んだのこぎりの歯のような海ぞいの地形を_____といいます。",
+        "yearOrRegion": "三陸・若狭湾・海岸地形"
+      },
+      {
+        "id": "geo-japan-shape:8",
+        "sceneId": "geo-japan-shape",
+        "subject": "geography",
+        "term": "標準時子午線",
+        "reading": "ひょうじゅんじしごせん",
+        "acceptedAnswers": [
+          "標準時子午線",
+          "ひょうじゅんじしごせん",
+          "東経135度",
+          "日本標準時子午線"
+        ],
+        "shortMeaning": "日本の時刻の基準になる東経135度の経線",
+        "clueJa": "兵庫県明石市を通る時計の基準となる線",
+        "whyItMattersJa": "日本中が同じ時刻で生活でき、世界の標準時より9時間進んでいる基準になる。",
+        "clozeSentenceJa": "兵庫県明石市を通る東経135度の経線は、日本の時刻の基準となる_____です。",
+        "yearOrRegion": "兵庫県明石市・日本の位置"
+      }
+    ]
+  },
+  {
+    "id": "geo-climate",
+    "subject": "geography",
+    "subCategory": "日本の気候と自然災害",
+    "levelLabel": "小5〜中1",
+    "eraOrRegion": "日本全体",
+    "titleJa": "四季・季節風と6つの気候区分",
+    "descriptionJa": "季節風や海流・地形が生み出す日本の四季と気候のちがいを解き明かそう！",
+    "imagePath": "/scenes/geo-south.jpg",
+    "storyJa": "日本には夏と冬で風向きが変わる季節風が吹き、初夏の梅雨をはさんで四季の変化がはっきりしています。まわりを暖流の黒潮と寒流の親潮が流れているうえ、列島の中央に高い山脈がそびえるため、地域ごとに気候が大きく分かれます。夏に雨が多い太平洋側の気候、冬に大雪が降る日本海側の気候、山地に囲まれ雨が少なく温暖な瀬戸内の気候、そして気温差が大きい中央高地の気候です。風・海・山の3つの組み合わせが、日本の豊かな自然と地域ごとの暮らしの違いをつくっています。",
+    "keyFlow": [
+      {
+        "step": "原因となる自然",
+        "text": "夏は南東・冬は北西から季節風が吹き、日本の沖合を暖流の黒潮と寒流の親潮が流れ、梅雨ももたらされる。"
+      },
+      {
+        "step": "山脈とのぶつかり",
+        "text": "湿った季節風が中央の山脈にぶつかり、雨や雪を降らせてから乾いた風となって反対側へ吹きおりる。"
+      },
+      {
+        "step": "気候の分かれ目",
+        "text": "夏に雨が多い太平洋側の気候、冬に雪が多い日本海側の気候、雨の少ない瀬戸内の気候、寒暖差が大きい中央高地の気候に分かれる。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-climate:1",
+        "sceneId": "geo-climate",
+        "subject": "geography",
+        "term": "季節風",
+        "reading": "きせつふう",
+        "acceptedAnswers": [
+          "季節風",
+          "きせつふう",
+          "モンスーン"
+        ],
+        "shortMeaning": "夏と冬で風向きが反対に変わる風",
+        "clueJa": "夏は太平洋、冬は大陸から日本列島に吹く風",
+        "whyItMattersJa": "山脈と組み合わさることで、太平洋側と日本海側の天気や降水量に大きな差を生む。",
+        "clozeSentenceJa": "夏は南東から、冬は北西から吹き、夏と冬で風向きが大きく変わる風を_____といいます。",
+        "yearOrRegion": "日本全体・風と気候"
+      },
+      {
+        "id": "geo-climate:2",
+        "sceneId": "geo-climate",
+        "subject": "geography",
+        "term": "梅雨",
+        "reading": "つゆ",
+        "acceptedAnswers": [
+          "梅雨",
+          "つゆ",
+          "ばいう"
+        ],
+        "shortMeaning": "初夏に北海道以外で続く長い雨の時期",
+        "clueJa": "6月から7月ごろに前線が停滞して雨が続く",
+        "whyItMattersJa": "田植えや夏の生活に必要な水をもたらす一方、終わりのころは集中豪雨に注意が必要。",
+        "clozeSentenceJa": "北海道を除く日本で、6月〜7月ごろに前線が停滞して曇りや雨の日が続く時期を_____といいます。",
+        "yearOrRegion": "北海道以外・初夏の気候"
+      },
+      {
+        "id": "geo-climate:3",
+        "sceneId": "geo-climate",
+        "subject": "geography",
+        "term": "太平洋側の気候",
+        "reading": "たいへいようがわのきこう",
+        "acceptedAnswers": [
+          "太平洋側の気候",
+          "たいへいようがわのきこう",
+          "太平洋側"
+        ],
+        "shortMeaning": "夏は雨が多く冬は晴れて乾燥する気候",
+        "clueJa": "東京や高知のように夏にむし暑く冬に晴天が続く",
+        "whyItMattersJa": "夏は南東の季節風が湿気をもたらし、冬は山脈を越えた乾いた風が吹くため起きる。",
+        "clozeSentenceJa": "夏は気温が高く雨や台風が多く、冬はからっと晴れた日が続く特徴をもつのが_____です。",
+        "yearOrRegion": "関東〜四国南岸・気候区分"
+      },
+      {
+        "id": "geo-climate:4",
+        "sceneId": "geo-climate",
+        "subject": "geography",
+        "term": "日本海側の気候",
+        "reading": "にほんかいがわのきこう",
+        "acceptedAnswers": [
+          "日本海側の気候",
+          "にほんかいがわのきこう",
+          "日本海側"
+        ],
+        "shortMeaning": "冬に北西の季節風で雪が多く降る気候",
+        "clueJa": "新潟や金沢のように冬の降水量・雪がとても多い",
+        "whyItMattersJa": "冬の大量の雪が、春の雪どけ水として豊かな稲作を支える一方、雪害への対策も育んだ。",
+        "clozeSentenceJa": "冬に北西の季節風が暖流から水蒸気を含み、山脈にぶつかって大雪を降らせるのが_____です。",
+        "yearOrRegion": "北陸〜東北西部・気候区分"
+      },
+      {
+        "id": "geo-climate:5",
+        "sceneId": "geo-climate",
+        "subject": "geography",
+        "term": "瀬戸内の気候",
+        "reading": "せとうちのきこう",
+        "acceptedAnswers": [
+          "瀬戸内の気候",
+          "せとうちのきこう",
+          "瀬戸内"
+        ],
+        "shortMeaning": "1年を通して温暖で雨が少なく晴れが多い気候",
+        "clueJa": "中国山地と四国山地に囲まれた内海沿いの地域",
+        "whyItMattersJa": "南北の山地に季節風がさえぎられて晴天が多いため、みかん栽培や塩づくりが栄えた。",
+        "clozeSentenceJa": "中国山地と四国山地に季節風をさえぎられ、年間を通して降水量が少なく温暖なのが_____です。",
+        "yearOrRegion": "瀬戸内海沿岸・気候区分"
+      },
+      {
+        "id": "geo-climate:6",
+        "sceneId": "geo-climate",
+        "subject": "geography",
+        "term": "中央高地の気候",
+        "reading": "ちゅうおうこうちのきこう",
+        "acceptedAnswers": [
+          "中央高地の気候",
+          "ちゅうおうこうちのきこう",
+          "中央高地",
+          "内陸性の気候"
+        ],
+        "shortMeaning": "標高が高く気温差が大きくて雨が少なめな気候",
+        "clueJa": "長野や甲府など海に面さない山間の地域に見られる",
+        "whyItMattersJa": "夏の涼しさと昼夜の気温差を生かし、高原野菜の栽培や果樹栽培がさかんに行われる。",
+        "clozeSentenceJa": "海から離れ標高も高いため、夏と冬・昼と夜の気温差が大きく降水量が少ないのが_____です。",
+        "yearOrRegion": "長野・山梨など・気候区分"
+      },
+      {
+        "id": "geo-climate:7",
+        "sceneId": "geo-climate",
+        "subject": "geography",
+        "term": "黒潮",
+        "reading": "くろしお",
+        "acceptedAnswers": [
+          "黒潮",
+          "くろしお",
+          "日本海流",
+          "にほんかいりゅう"
+        ],
+        "shortMeaning": "日本の南岸を北上するあたたかい海流",
+        "clueJa": "沖縄や太平洋岸沿いに北へ流れる日本海流",
+        "whyItMattersJa": "沿岸を温暖にするとともに、親潮とぶつかる三陸沖などに豊かな漁場をつくり出す。",
+        "clozeSentenceJa": "日本の太平洋岸を南から北へ流れる暖流（日本海流）を_____といいます。",
+        "yearOrRegion": "太平洋側・海流"
+      },
+      {
+        "id": "geo-climate:8",
+        "sceneId": "geo-climate",
+        "subject": "geography",
+        "term": "親潮",
+        "reading": "おやしお",
+        "acceptedAnswers": [
+          "親潮",
+          "おやしお",
+          "千島海流",
+          "ちしまかいりゅう"
+        ],
+        "shortMeaning": "北から南へ流れる栄養ゆたかな冷たい海流",
+        "clueJa": "千島列島沿いに南下しプランクトンが多い寒流",
+        "whyItMattersJa": "多くのプランクトンを運び、黒潮とぶつかる潮目が世界有数の好漁場になる。",
+        "clozeSentenceJa": "千島列島に沿って北から南へ流れる寒流（千島海流）を_____といいます。",
+        "yearOrRegion": "東北・北海道沖・海流"
+      }
+    ]
+  },
+  {
+    "id": "geo-hokkaido",
+    "subject": "geography",
+    "subCategory": "地方別・日本地理",
+    "levelLabel": "小5〜中2",
+    "eraOrRegion": "北海道地方",
+    "titleJa": "北海道の大地と酪農・畑作",
+    "descriptionJa": "広大な自然と開拓の知恵が生んだ、北海道の農業と文化を楽しく学ぼう！",
+    "imagePath": "/scenes/geo-north.jpg",
+    "storyJa": "古くから自然とともに暮らすアイヌ民族が文化を守ってきた北海道では、明治以降の開拓によって各地の気候に合った土地利用が進みました。中心都市の札幌がある石狩平野では泥炭地に良い土を入れる工夫で米づくりが広がり、日照に恵まれた十勝平野では土を守る輪作を取り入れた大規模な畑作が発展しました。一方、夏に濃い霧が出て冷涼な根釧台地では、広い牧草地を生かした酪農がさかんです。また、東部の知床は流氷がもたらす豊かな海と森の生態系が評価され、世界自然遺産に登録されています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "広大な土地と地域ごとの気候（雪の多さや夏の霧など）の違いがある"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "石狩平野の稲作、十勝平野の輪作による畑作、根釧台地の酪農が発展"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "札幌を中心に産業が栄え、アイヌ民族の文化や知床の自然も大切に守られている"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-hokkaido:1",
+        "sceneId": "geo-hokkaido",
+        "subject": "geography",
+        "term": "石狩平野",
+        "reading": "いしかりへいや",
+        "acceptedAnswers": [
+          "石狩平野",
+          "いしかりへいや"
+        ],
+        "shortMeaning": "北海道最大の米づくりがさかんな平野",
+        "clueJa": "札幌市があり泥炭地を改良して田にしたよ",
+        "whyItMattersJa": "川が運んだ土と客土などの土地改良により、寒い北海道でもおいしいお米の産地になりました。",
+        "clozeSentenceJa": "土地改良や品種改良が進んだ_____では、北海道で最もさかんに稲作が行われています。",
+        "yearOrRegion": "北海道・地形と農業"
+      },
+      {
+        "id": "geo-hokkaido:2",
+        "sceneId": "geo-hokkaido",
+        "subject": "geography",
+        "term": "十勝平野",
+        "reading": "とかちへいや",
+        "acceptedAnswers": [
+          "十勝平野",
+          "とかちへいや"
+        ],
+        "shortMeaning": "大規模な畑作がさかんな道東の平野",
+        "clueJa": "じゃがいも・小麦・てんさいの畑が広がる",
+        "whyItMattersJa": "晴れる日が多い気候と広い土地を生かし、大型機械を使った効率的な畑作で日本の食料を支えています。",
+        "clozeSentenceJa": "北海道の南東部に広がる_____では、じゃがいもやてんさいなどの大規模な畑作が行われています。",
+        "yearOrRegion": "北海道・地形と農業"
+      },
+      {
+        "id": "geo-hokkaido:3",
+        "sceneId": "geo-hokkaido",
+        "subject": "geography",
+        "term": "根釧台地",
+        "reading": "こんせんだいち",
+        "acceptedAnswers": [
+          "根釧台地",
+          "こんせんだいち"
+        ],
+        "shortMeaning": "冷涼で牧草地が広がる酪農のさかんな台地",
+        "clueJa": "夏の濃い霧で米が育ちにくく牛を育てる場所",
+        "whyItMattersJa": "夏も霧が多く涼しいため、米や畑作ではなく牧草を育てて乳牛を飼う農業へとつながりました。",
+        "clozeSentenceJa": "夏の濃い霧によって気温が上がりにくい_____では、広い草地を生かした農業がさかんです。",
+        "yearOrRegion": "北海道・地形と農業"
+      },
+      {
+        "id": "geo-hokkaido:4",
+        "sceneId": "geo-hokkaido",
+        "subject": "geography",
+        "term": "酪農",
+        "reading": "らくのう",
+        "acceptedAnswers": [
+          "酪農",
+          "らくのう"
+        ],
+        "shortMeaning": "乳牛を育てて生乳や乳製品をつくる農業",
+        "clueJa": "毎日飲む牛乳やチーズ・バターのもとになるよ",
+        "whyItMattersJa": "冷涼な気候に適した牧草と広い土地を生かすことで、北海道の生乳生産量は日本一になっています。",
+        "clozeSentenceJa": "根釧台地などの広い牧草地では、乳牛から生乳をしぼる_____がさかんに行われています。",
+        "yearOrRegion": "北海道・農業"
+      },
+      {
+        "id": "geo-hokkaido:5",
+        "sceneId": "geo-hokkaido",
+        "subject": "geography",
+        "term": "輪作",
+        "reading": "りんさく",
+        "acceptedAnswers": [
+          "輪作",
+          "りんさく"
+        ],
+        "shortMeaning": "同じ畑で異なる作物を順番に育てる方法",
+        "clueJa": "豆・麦・いもなどを毎年ローテーションする工夫",
+        "whyItMattersJa": "同じ作物を続けて植えることによる病気や養分不足を防ぎ、毎年安定した収穫を保つことができます。",
+        "clozeSentenceJa": "十勝平野の畑作では、連作障害を防ぐために違う作物を順番に作る_____が行われています。",
+        "yearOrRegion": "北海道・農業の工夫"
+      },
+      {
+        "id": "geo-hokkaido:6",
+        "sceneId": "geo-hokkaido",
+        "subject": "geography",
+        "term": "アイヌ民族",
+        "reading": "あいぬみんぞく",
+        "acceptedAnswers": [
+          "アイヌ民族",
+          "あいぬみんぞく",
+          "アイヌ"
+        ],
+        "shortMeaning": "北海道などで独自の文化を築いた先住民族",
+        "clueJa": "自然をカムイと敬い伝統の文様や踊りを伝える",
+        "whyItMattersJa": "明治以降の開拓で生活が大きく変わりましたが、北海道の地名や自然観など多様な文化が今も残ります。",
+        "clozeSentenceJa": "古くから北海道などで自然とともに暮らしてきた先住民族を_____といいます。",
+        "yearOrRegion": "北海道・歴史と文化"
+      },
+      {
+        "id": "geo-hokkaido:7",
+        "sceneId": "geo-hokkaido",
+        "subject": "geography",
+        "term": "札幌",
+        "reading": "さっぽろ",
+        "acceptedAnswers": [
+          "札幌",
+          "さっぽろ",
+          "札幌市",
+          "さっぽろし"
+        ],
+        "shortMeaning": "北海道の政治・経済・文化の中心都市",
+        "clueJa": "雪まつりや時計台があり道庁が置かれた街",
+        "whyItMattersJa": "明治時代の開拓使のもとで計画的に街がつくられ、道内各地を結ぶ交通と経済の拠点に発展しました。",
+        "clozeSentenceJa": "石狩平野に位置する_____は、北海道庁が置かれた道内最大の都市です。",
+        "yearOrRegion": "北海道・都市"
+      },
+      {
+        "id": "geo-hokkaido:8",
+        "sceneId": "geo-hokkaido",
+        "subject": "geography",
+        "term": "知床",
+        "reading": "しれとこ",
+        "acceptedAnswers": [
+          "知床",
+          "しれとこ",
+          "知床半島",
+          "しれとこはんとう"
+        ],
+        "shortMeaning": "世界自然遺産に登録された道東の半島",
+        "clueJa": "冬に流氷が接岸し豊かな生態系を守る半島",
+        "whyItMattersJa": "流氷が運ぶ栄養が海と森の命をつなぎ、貴重な野生動物が暮らす環境として世界自然遺産に選ばれました。",
+        "clozeSentenceJa": "北海道東部に突き出た_____は、流氷による豊かな自然が認められ世界自然遺産に登録されています。",
+        "yearOrRegion": "北海道・自然環境"
+      }
+    ]
+  },
+  {
+    "id": "geo-tohoku",
+    "subject": "geography",
+    "subCategory": "地方別・日本地理",
+    "levelLabel": "小5〜中2",
+    "eraOrRegion": "東北地方",
+    "titleJa": "東北地方の米づくりと伝統文化",
+    "descriptionJa": "山と海が生み出す東北の気候、お米やりんご、伝統のお祭りを探検しよう！",
+    "imagePath": "/scenes/geo-north.jpg",
+    "storyJa": "東北地方の中央を南北に走る奥羽山脈は、冬の雪や夏の冷たい風であるやませをさえぎり、日本海側と太平洋側で気候に大きな違いを生み出します。夏に日照に恵まれやすい日本海側の庄内平野ではおいしい米づくりが、青森県の津軽平野ではりんごの栽培がさかんになりました。一方、太平洋側の三陸海岸は複雑なリアス海岸で養殖がさかんなうえ、沖合に暖流と寒流がぶつかる潮目ができるため豊かな漁場になっています。こうした恵みの中で、中心都市の仙台をはじめ各地では、豊作や健康を願う東北三大祭りなどの伝統文化が今も大切に受け継がれています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "中央を走る奥羽山脈が季節風ややませを分け、沖合では暖流と寒流が出会う"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "日本海側では庄内平野の稲作や津軽平野のりんご栽培、太平洋側では三陸海岸の漁業が発展"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "仙台を中心に地域が結びつき、自然への感謝を込めた東北三大祭りが受け継がれている"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-tohoku:1",
+        "sceneId": "geo-tohoku",
+        "subject": "geography",
+        "term": "奥羽山脈",
+        "reading": "おううさんみゃく",
+        "acceptedAnswers": [
+          "奥羽山脈",
+          "おううさんみゃく"
+        ],
+        "shortMeaning": "東北地方の中央を南北に走る大山脈",
+        "clueJa": "東北の背骨となり東西の気候を分ける山々",
+        "whyItMattersJa": "冬の雪雲や夏の冷たい風をさえぎるため、日本海側と太平洋側の気候や農業に大きな違いが生まれます。",
+        "clozeSentenceJa": "東北地方の中央を南北に連なる_____は、日本海側と太平洋側の気候を分ける役割をしています。",
+        "yearOrRegion": "東北地方・地形"
+      },
+      {
+        "id": "geo-tohoku:2",
+        "sceneId": "geo-tohoku",
+        "subject": "geography",
+        "term": "やませ",
+        "reading": "やませ",
+        "acceptedAnswers": [
+          "やませ",
+          "山背"
+        ],
+        "shortMeaning": "夏に太平洋側から吹く冷たく湿った風",
+        "clueJa": "夏なのに気温が下がりお米の育ちを妨げる北東風",
+        "whyItMattersJa": "日照不足や低温による冷害を起こしやすいため、東北では寒さに強い米の品種改良が進められました。",
+        "clozeSentenceJa": "夏に東北地方の太平洋側へ吹き込み、冷害の原因になる冷たく湿った風を_____といいます。",
+        "yearOrRegion": "東北地方・気候"
+      },
+      {
+        "id": "geo-tohoku:3",
+        "sceneId": "geo-tohoku",
+        "subject": "geography",
+        "term": "庄内平野",
+        "reading": "しょうないへいや",
+        "acceptedAnswers": [
+          "庄内平野",
+          "しょうないへいや"
+        ],
+        "shortMeaning": "山形県にある日本有数の稲作がさかんな平野",
+        "clueJa": "最上川の下流に広がりおいしいお米が育つ場所",
+        "whyItMattersJa": "奥羽山脈がやませを防ぎ、最上川の豊かな水と肥えた土に恵まれたことで全国屈指の米どころになりました。",
+        "clozeSentenceJa": "山形県の日本海側、最上川の下流に広がる_____では、全国有数の稲作が行われています。",
+        "yearOrRegion": "東北地方・地形と農業"
+      },
+      {
+        "id": "geo-tohoku:4",
+        "sceneId": "geo-tohoku",
+        "subject": "geography",
+        "term": "津軽平野",
+        "reading": "つがるへいや",
+        "acceptedAnswers": [
+          "津軽平野",
+          "つがるへいや"
+        ],
+        "shortMeaning": "青森県にありりんご栽培がさかんな平野",
+        "clueJa": "真っ赤なりんごの生産が日本一の青森の平野",
+        "whyItMattersJa": "冷涼な気候と昼夜の寒暖差を生かし、甘みの強いりんごづくりで日本の果物生産をリードしています。",
+        "clozeSentenceJa": "青森県の西部に広がる_____では、涼しい気候を生かしたりんごの栽培がさかんです。",
+        "yearOrRegion": "東北地方・地形と農業"
+      },
+      {
+        "id": "geo-tohoku:5",
+        "sceneId": "geo-tohoku",
+        "subject": "geography",
+        "term": "三陸海岸",
+        "reading": "さんりくかいがん",
+        "acceptedAnswers": [
+          "三陸海岸",
+          "さんりくかいがん"
+        ],
+        "shortMeaning": "リアス海岸が続き養殖がさかんな太平洋側の海岸",
+        "clueJa": "ぎざぎざの湾でかきやわかめを育てる海岸",
+        "whyItMattersJa": "入り組んだ湾は波が穏やかで養殖に向く一方、津波が高くなりやすいため防潮堤などの防災も重要です。",
+        "clozeSentenceJa": "東北地方の太平洋側に広がる_____は、入り組んだリアス海岸を生かした養殖業がさかんです。",
+        "yearOrRegion": "東北地方・地形と漁業"
+      },
+      {
+        "id": "geo-tohoku:6",
+        "sceneId": "geo-tohoku",
+        "subject": "geography",
+        "term": "潮目",
+        "reading": "しおめ",
+        "acceptedAnswers": [
+          "潮目",
+          "しおめ",
+          "潮境",
+          "しおざかい"
+        ],
+        "shortMeaning": "暖流と寒流がぶつかり魚が多く集まる好漁場",
+        "clueJa": "黒潮と親潮が出会いさんまやかつおが集まる海",
+        "whyItMattersJa": "海流が交わる場所はプランクトンが豊富に発生するため、さまざまな魚が集まり豊かな漁業を支えます。",
+        "clozeSentenceJa": "三陸沖では暖流の黒潮と寒流の親潮がぶつかり、_____とよばれる豊かな漁場ができています。",
+        "yearOrRegion": "東北地方・海と漁業"
+      },
+      {
+        "id": "geo-tohoku:7",
+        "sceneId": "geo-tohoku",
+        "subject": "geography",
+        "term": "仙台",
+        "reading": "せんだい",
+        "acceptedAnswers": [
+          "仙台",
+          "せんだい",
+          "仙台市",
+          "せんだいし"
+        ],
+        "shortMeaning": "宮城県の県庁所在地で東北地方最大の都市",
+        "clueJa": "伊達政宗ゆかりの杜の都と呼ばれる東北の中心",
+        "whyItMattersJa": "新幹線や高速道路が集まる交通の要所であり、東北各地のビジネス・行政・大学などが集中しています。",
+        "clozeSentenceJa": "宮城県にある_____は、東北地方でただ一つの政令指定都市であり、政治や経済の中心です。",
+        "yearOrRegion": "東北地方・都市"
+      },
+      {
+        "id": "geo-tohoku:8",
+        "sceneId": "geo-tohoku",
+        "subject": "geography",
+        "term": "東北三大祭り",
+        "reading": "とうほくさんだいまつり",
+        "acceptedAnswers": [
+          "東北三大祭り",
+          "とうほくさんだいまつり",
+          "東北三大まつり"
+        ],
+        "shortMeaning": "ねぶた・竿燈・七夕の東北を代表する夏の祭り",
+        "clueJa": "青森・秋田・仙台で夏に開かれる有名なお祭り",
+        "whyItMattersJa": "厳しい自然の中で豊作や無病息災を願う人々の思いが受け継がれ、現在も多くの観光客をひきつけます。",
+        "clozeSentenceJa": "青森ねぶた祭・秋田竿燈まつり・仙台七夕まつりは、あわせて_____と呼ばれています。",
+        "yearOrRegion": "東北地方・伝統文化"
+      }
+    ]
+  },
+  {
+    "id": "geo-kanto",
+    "subject": "geography",
+    "subCategory": "地方別・日本地理",
+    "levelLabel": "小5〜中2",
+    "eraOrRegion": "関東地方",
+    "titleJa": "関東地方の大都市と近郊農業",
+    "descriptionJa": "日本最大の平野と大都市のくらし、工業や農業のつながりを探ろう！",
+    "imagePath": "/scenes/geo-central.jpg",
+    "storyJa": "関東地方には、利根川などが流れる日本最大の関東平野が広がり、交通の便がよいため多くの人が集まりました。東京湾のまわりでは、昔からある京浜工業地帯に加えて埋立地に京葉工業地域がつくられ、成田国際空港が世界の玄関口として活躍しています。大都市の近くでは新鮮な野菜をすぐ届けられる近郊農業がさかんになり、食生活を支えています。しかし、人口や建物が集中しすぎたことで、過密とドーナツ化現象やヒートアイランド現象などの都市問題も生まれています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "利根川がうるおす日本最大の関東平野に交通網が整い、人・産業・外国との窓口が東京周辺に集中した。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "京浜工業地帯や京葉工業地域、成田国際空港が発展し、大消費地に向けた近郊農業も盛んになった。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "集中が進みすぎた結果、過密とドーナツ化現象やヒートアイランド現象が起き、まちづくりの課題になっている。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-kanto:1",
+        "sceneId": "geo-kanto",
+        "subject": "geography",
+        "term": "関東平野",
+        "reading": "かんとうへいや",
+        "acceptedAnswers": [
+          "関東平野",
+          "かんとうへいや"
+        ],
+        "shortMeaning": "関東地方に広がる日本最大の平野",
+        "clueJa": "東京や埼玉など1都6県にまたがる広大な平地",
+        "whyItMattersJa": "広くて平らな土地が住宅や道路、工場をつくるのに適していたため、日本最大の都市圏が育ちました。",
+        "clozeSentenceJa": "東京から北関東にかけて広がる、日本で最も面積が広い平野を_____といいます。",
+        "yearOrRegion": "関東・地形"
+      },
+      {
+        "id": "geo-kanto:2",
+        "sceneId": "geo-kanto",
+        "subject": "geography",
+        "term": "利根川",
+        "reading": "とねがわ",
+        "acceptedAnswers": [
+          "利根川",
+          "とねがわ",
+          "坂東太郎"
+        ],
+        "shortMeaning": "日本一の流域面積をもつ関東の大河",
+        "clueJa": "「坂東太郎」ともよばれ、太平洋へ注ぐ大河",
+        "whyItMattersJa": "首都圏の人々の飲み水や農業・工業用水を支える一方で、かつては水害を防ぐ治水工事も進みました。",
+        "clozeSentenceJa": "群馬県から関東平野を横切って千葉県と茨城県の境へ流れる、流域面積日本一の川は_____です。",
+        "yearOrRegion": "関東・地形"
+      },
+      {
+        "id": "geo-kanto:3",
+        "sceneId": "geo-kanto",
+        "subject": "geography",
+        "term": "近郊農業",
+        "reading": "きんこうのうぎょう",
+        "acceptedAnswers": [
+          "近郊農業",
+          "きんこうのうぎょう"
+        ],
+        "shortMeaning": "大都市の近くで野菜などを育てる農業",
+        "clueJa": "とれたての野菜をトラックでその日のうちに都会へ",
+        "whyItMattersJa": "消費地に近い強みを生かし、輸送時間とコストをおさえて新鮮な野菜や花を大都市に供給できます。",
+        "clozeSentenceJa": "東京などの大消費地に近い場所の利点を生かし、新鮮な野菜や果物を出荷する農業を_____といいます。",
+        "yearOrRegion": "関東・農業"
+      },
+      {
+        "id": "geo-kanto:4",
+        "sceneId": "geo-kanto",
+        "subject": "geography",
+        "term": "京浜工業地帯",
+        "reading": "けいひんこうぎょうちたい",
+        "acceptedAnswers": [
+          "京浜工業地帯",
+          "けいひんこうぎょうちたい",
+          "京浜"
+        ],
+        "shortMeaning": "東京・川崎・横浜を中心に発達した工業地帯",
+        "clueJa": "東京と横浜の頭文字をとった、印刷や機械が盛んな地帯",
+        "whyItMattersJa": "大消費地と港に恵まれ早くから発展し、現在は大工場の移転後に情報・出版や先端技術が集まっています。",
+        "clozeSentenceJa": "東京から川崎・横浜にかけての東京湾西岸に広がり、出版・印刷業や機械工業が盛んな地域は_____です。",
+        "yearOrRegion": "関東・工業"
+      },
+      {
+        "id": "geo-kanto:5",
+        "sceneId": "geo-kanto",
+        "subject": "geography",
+        "term": "京葉工業地域",
+        "reading": "けいようこうぎょうちいき",
+        "acceptedAnswers": [
+          "京葉工業地域",
+          "けいようこうぎょうちいき",
+          "京葉"
+        ],
+        "shortMeaning": "千葉県の東京湾岸の埋立地に広がる工業地域",
+        "clueJa": "東京と千葉の古い呼び名を合わせた臨海部の工場群",
+        "whyItMattersJa": "戦後に浅瀬を埋め立てて大型タンカーが接岸できる港を造ったため、石油化学や鉄鋼業が発展しました。",
+        "clozeSentenceJa": "東京湾の東側にあたる千葉県の埋立地につくられ、石油化学工業や鉄鋼業が発達した地域を_____といいます。",
+        "yearOrRegion": "関東・工業"
+      },
+      {
+        "id": "geo-kanto:6",
+        "sceneId": "geo-kanto",
+        "subject": "geography",
+        "term": "過密とドーナツ化現象",
+        "reading": "かみつとどーなつかげんしょう",
+        "acceptedAnswers": [
+          "過密とドーナツ化現象",
+          "かみつとどーなつかげんしょう",
+          "ドーナツ化現象",
+          "過密"
+        ],
+        "shortMeaning": "都心の混雑と住む人の郊外移動が起きる現象",
+        "clueJa": "真ん中がすいて周りがふくらむ、お菓子に似た現象",
+        "whyItMattersJa": "地価の高い都心から人が郊外へ移ったため、昼と夜で人口が大きく変わり通勤混雑などを招きました。",
+        "clozeSentenceJa": "大都市に人口が集中しすぎて交通渋滞などが起きる問題と、地価の高い都心部から郊外へ住民が移る現象を_____といいます。",
+        "yearOrRegion": "関東・都市問題"
+      },
+      {
+        "id": "geo-kanto:7",
+        "sceneId": "geo-kanto",
+        "subject": "geography",
+        "term": "ヒートアイランド現象",
+        "reading": "ひーとあいらんどげんしょう",
+        "acceptedAnswers": [
+          "ヒートアイランド現象",
+          "ひーとあいらんどげんしょう",
+          "ヒートアイランド"
+        ],
+        "shortMeaning": "都市の中心部の気温が周囲より高くなる現象",
+        "clueJa": "アスファルトやエアコンの熱で街が「熱い島」に",
+        "whyItMattersJa": "緑地の減少や排熱が原因で熱帯夜が増えるため、屋上緑化や風の道をつくる対策が進められています。",
+        "clozeSentenceJa": "ビルやアスファルト、自動車の排熱などの影響で、都心部の気温が郊外に比べて高くなることを_____といいます。",
+        "yearOrRegion": "関東・都市問題"
+      },
+      {
+        "id": "geo-kanto:8",
+        "sceneId": "geo-kanto",
+        "subject": "geography",
+        "term": "成田国際空港",
+        "reading": "なりたこくさいくうこう",
+        "acceptedAnswers": [
+          "成田国際空港",
+          "なりたこくさいくうこう",
+          "成田空港",
+          "なりたくうこう"
+        ],
+        "shortMeaning": "千葉県にある日本最大の国際線の玄関口",
+        "clueJa": "世界中から多くの旅客機や貨物機が発着する千葉の空港",
+        "whyItMattersJa": "世界と首都圏を空路で直結しており、国際貿易額でも日本トップクラスの重要な物流拠点です。",
+        "clozeSentenceJa": "千葉県の北部にあり、世界各地と日本を結ぶ国際線や航空貨物の中心となっている空港は_____です。",
+        "yearOrRegion": "関東・交通"
+      }
+    ]
+  },
+  {
+    "id": "geo-chubu",
+    "subject": "geography",
+    "subCategory": "地方別・日本地理",
+    "levelLabel": "小5〜中2",
+    "eraOrRegion": "中部地方",
+    "titleJa": "中部地方の3地域とものづくり",
+    "descriptionJa": "3つの地域の自然を生かした農業と、日本一のものづくりを学ぼう！",
+    "imagePath": "/scenes/geo-central.jpg",
+    "storyJa": "中部地方は高い山脈がそびえるため、自然や気候が大きく異なる東海・中央高地・北陸の3つの地域に分かれています。北陸では冬の雪解け水を生かして越後平野で稲作が盛んなほか、豪雪地帯では白川郷の合掌造りのような知恵が受け継がれ、中央高地では夏の涼しさを生かした抑制栽培が行われています。一方、太平洋側の東海では温暖な気候を生かした促成栽培が見られ、静岡県を中心に東海工業地域が発達しました。さらに名古屋を中心とする濃尾平野周辺では自動車産業が急成長し、製造品出荷額が日本一の中京工業地帯が築かれています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "日本アルプスなどの高い山脈が季節風をさえぎり、東海・中央高地・北陸で気候や地形に大きな違いが生まれた。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "越後平野の米作り、中央高地の抑制栽培、東海の促成栽培、白川郷の合掌造りなど、気候に合った暮らしと農業が育った。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "濃尾平野の広大な土地と港・交通網を生かして中京工業地帯や東海工業地域が成長し、日本有数のものづくり地域になった。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-chubu:1",
+        "sceneId": "geo-chubu",
+        "subject": "geography",
+        "term": "東海・中央高地・北陸",
+        "reading": "とうかいちゅうおうこうちほくりく",
+        "acceptedAnswers": [
+          "東海・中央高地・北陸",
+          "とうかいちゅうおうこうちほくりく",
+          "東海中央高地北陸",
+          "とうかい・ちゅうおうこうち・ほくりく"
+        ],
+        "shortMeaning": "気候や地形で分けられる中部地方の3地域",
+        "clueJa": "太平洋側・内陸の山あい・日本海側の3つのエリア",
+        "whyItMattersJa": "高い山脈が冬の季節風などをさえぎるため、同じ地方でも気候や人々の暮らしが大きく異なります。",
+        "clozeSentenceJa": "中部地方は、太平洋側・内陸の高地・日本海側の気候の違いから、_____の3つの地域に分けられます。",
+        "yearOrRegion": "中部・気候と地域"
+      },
+      {
+        "id": "geo-chubu:2",
+        "sceneId": "geo-chubu",
+        "subject": "geography",
+        "term": "越後平野",
+        "reading": "えちごへいや",
+        "acceptedAnswers": [
+          "越後平野",
+          "えちごへいや"
+        ],
+        "shortMeaning": "信濃川が運んだ土砂でできた新潟県の平野",
+        "clueJa": "新潟県に広がり、コシヒカリなどの稲作が盛んな平野",
+        "whyItMattersJa": "豊富な雪解け水と信濃川の肥沃な土、夏の高い気温に恵まれ、日本有数の米どころになりました。",
+        "clozeSentenceJa": "日本一長い信濃川の下流に広がり、豊かな水を生かした稲作が盛んな新潟県の平野を_____といいます。",
+        "yearOrRegion": "中部・地形と農業"
+      },
+      {
+        "id": "geo-chubu:3",
+        "sceneId": "geo-chubu",
+        "subject": "geography",
+        "term": "抑制栽培",
+        "reading": "よくせいさいばい",
+        "acceptedAnswers": [
+          "抑制栽培",
+          "よくせいさいばい"
+        ],
+        "shortMeaning": "涼しい気候を生かして出荷時期を遅らせる栽培",
+        "clueJa": "夏でも涼しい長野県の高原でレタスなどを育てる工夫",
+        "whyItMattersJa": "他の産地で野菜が減る夏から秋に出荷できるため、高い値段で売れ、季節をずらして市場を支えます。",
+        "clozeSentenceJa": "中央高地の冷涼な気候を生かし、夏から秋にかけてレタスやキャベツなどの高原野菜を出荷する方法を_____といいます。",
+        "yearOrRegion": "中部・農業"
+      },
+      {
+        "id": "geo-chubu:4",
+        "sceneId": "geo-chubu",
+        "subject": "geography",
+        "term": "促成栽培",
+        "reading": "そくせいさいばい",
+        "acceptedAnswers": [
+          "促成栽培",
+          "そくせいさいばい"
+        ],
+        "shortMeaning": "暖かさやハウスを使い出荷時期を早める栽培",
+        "clueJa": "ビニールハウスなどで冬でも春夏の野菜を早く育てる",
+        "whyItMattersJa": "冬の暖かさを生かして旬より早く出荷することで、季節外れの高い需要にこたえて収入を増やせます。",
+        "clozeSentenceJa": "温暖な東海地方や高知平野などでビニールハウスを使い、通常より早い時期に野菜や果物を出荷する工夫を_____といいます。",
+        "yearOrRegion": "中部・農業"
+      },
+      {
+        "id": "geo-chubu:5",
+        "sceneId": "geo-chubu",
+        "subject": "geography",
+        "term": "中京工業地帯",
+        "reading": "ちゅうきょうこうぎょうちたい",
+        "acceptedAnswers": [
+          "中京工業地帯",
+          "ちゅうきょうこうぎょうちたい",
+          "中京"
+        ],
+        "shortMeaning": "名古屋を中心に自動車などが盛んな日本一の工業地帯",
+        "clueJa": "製造品出荷額が日本一で、自動車工場が集中する地帯",
+        "whyItMattersJa": "愛知県を中心に自動車や工作機械の関連工場が網の目のように集まり、日本の工業生産をリードしています。",
+        "clozeSentenceJa": "愛知県や三重県などに広がり、自動車などの機械工業が発達して製造品出荷額が日本一となっているのは_____です。",
+        "yearOrRegion": "中部・工業"
+      },
+      {
+        "id": "geo-chubu:6",
+        "sceneId": "geo-chubu",
+        "subject": "geography",
+        "term": "東海工業地域",
+        "reading": "とうかいこうぎょうちいき",
+        "acceptedAnswers": [
+          "東海工業地域",
+          "とうかいこうぎょうちいき",
+          "東海工業"
+        ],
+        "shortMeaning": "静岡県を中心にオートバイや楽器・紙が作られる地域",
+        "clueJa": "静岡県の富士や浜松などで製紙や楽器・二輪車が盛ん",
+        "whyItMattersJa": "東京と名古屋を結ぶ交通の要所にあり、富士山の豊富な水や伝統技術を生かした工業が育ちました。",
+        "clozeSentenceJa": "静岡県を中心に広がり、富士市周辺の製紙・パルプ工業や浜松市周辺の輸送用機械・楽器製造が盛んな地域を_____といいます。",
+        "yearOrRegion": "中部・工業"
+      },
+      {
+        "id": "geo-chubu:7",
+        "sceneId": "geo-chubu",
+        "subject": "geography",
+        "term": "濃尾平野",
+        "reading": "のうびへいや",
+        "acceptedAnswers": [
+          "濃尾平野",
+          "のうびへいや"
+        ],
+        "shortMeaning": "木曽三川の下流に広がる愛知・岐阜・三重の平野",
+        "clueJa": "名古屋市があり、かつて「輪中」が見られた大平野",
+        "whyItMattersJa": "木曽川など3本の大きな川が運んだ豊かな土地に大都市名古屋が育ち、中京工業地帯の土台となりました。",
+        "clozeSentenceJa": "木曽川・長良川・揖斐川の3つの川が運んだ土砂ででき、名古屋市などが位置する平野を_____といいます。",
+        "yearOrRegion": "中部・地形"
+      },
+      {
+        "id": "geo-chubu:8",
+        "sceneId": "geo-chubu",
+        "subject": "geography",
+        "term": "白川郷の合掌造り",
+        "reading": "しらかわごうのがっしょうづくり",
+        "acceptedAnswers": [
+          "白川郷の合掌造り",
+          "しらかわごうのがっしょうづくり",
+          "白川郷",
+          "合掌造り"
+        ],
+        "shortMeaning": "急な傾きの屋根をもつ岐阜県の世界遺産の集落",
+        "clueJa": "手を合わせたような急な屋根で重い雪を落とす家屋",
+        "whyItMattersJa": "豪雪に耐える急勾配のかやぶき屋根と、屋根裏で養蚕を行う工夫が評価され世界遺産に登録されました。",
+        "clozeSentenceJa": "岐阜県の山あいの豪雪地帯に残り、雪を落としやすい急な傾斜のかやぶき屋根が特徴の世界遺産は_____です。",
+        "yearOrRegion": "中部・くらしと文化"
+      }
+    ]
+  },
+  {
+    "id": "geo-kinki",
+    "subject": "geography",
+    "subCategory": "地方別・日本地理",
+    "levelLabel": "小5〜中2",
+    "eraOrRegion": "近畿地方",
+    "titleJa": "近畿地方の歴史都市と商工業",
+    "descriptionJa": "歴史ある古都の文化と、日本有数の商工業が息づく近畿の秘密を探ろう！",
+    "imagePath": "/scenes/geo-west.jpg",
+    "storyJa": "日本最大の湖である琵琶湖から流れる淀川は、広い大阪平野をつくり、人々の暮らしと産業を支える大切な水がめとなっています。豊富な水運と歴史的な商業の土台から、大阪湾岸には阪神工業地帯が広がり、東大阪市の高い技術をもつ中小工場や、世界とつながる神戸港が発展しました。一方で、京都や奈良では歴史的な町並みを守る景観保護が進められ、西陣織などの伝統的工芸品も受け継がれています。また、南部の紀伊山地では豊かな雨を生かした林業や果樹栽培が行われ、自然と歴史、産業が結びついています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "琵琶湖からの豊かな水と大阪平野の地形、古くからの都と商業の伝統が地域に根づいた。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "大阪湾沿いに阪神工業地帯や神戸港が発展し、京都・奈良では景観保護や伝統的工芸品が守られた。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "東大阪の中小工場の高い技術や紀伊山地の自然の恵みとともに、多様な近畿の産業が支えられている。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-kinki:1",
+        "sceneId": "geo-kinki",
+        "subject": "geography",
+        "term": "琵琶湖",
+        "reading": "びわこ",
+        "acceptedAnswers": [
+          "琵琶湖",
+          "びわこ"
+        ],
+        "shortMeaning": "滋賀県にある日本最大の面積をもつ湖",
+        "clueJa": "近畿の地図の中央に大きく広がる水がめ",
+        "whyItMattersJa": "淀川を通じて京阪神へ水を供給し、暮らしや農業・工業をささえる重要な水源だから。",
+        "clozeSentenceJa": "滋賀県にある_____は、日本最大の面積をもち、京阪神の人々の大切な水がめとなっています。",
+        "yearOrRegion": "滋賀県・自然"
+      },
+      {
+        "id": "geo-kinki:2",
+        "sceneId": "geo-kinki",
+        "subject": "geography",
+        "term": "大阪平野",
+        "reading": "おおさかへいや",
+        "acceptedAnswers": [
+          "大阪平野",
+          "おおさかへいや"
+        ],
+        "shortMeaning": "淀川などの川が運んだ土砂でできた近畿最大の平野",
+        "clueJa": "高層ビルや商店街、工場がぎっしり並ぶ西日本の中心地",
+        "whyItMattersJa": "川が運んだ広い土地と水運の便利さから、古くから「天下の台所」として商業が栄えたため。",
+        "clozeSentenceJa": "淀川や大和川が運んだ土砂でできた_____は、古くから商業が栄え、今も近畿地方の中心となっています。",
+        "yearOrRegion": "大阪府・地形"
+      },
+      {
+        "id": "geo-kinki:3",
+        "sceneId": "geo-kinki",
+        "subject": "geography",
+        "term": "阪神工業地帯",
+        "reading": "はんしんこうぎょうちたい",
+        "acceptedAnswers": [
+          "阪神工業地帯",
+          "はんしんこうぎょうちたい"
+        ],
+        "shortMeaning": "大阪から神戸の沿岸に広がる日本有数の工業地帯",
+        "clueJa": "大阪湾の海沿いに煙突や工場がずらりと並ぶ地域",
+        "whyItMattersJa": "大消費地と大きな港に近い強みを生かし、古くから日本のものづくりをリードしてきたため。",
+        "clozeSentenceJa": "大阪から神戸の沿岸に広がる_____では、金属や機械、化学などの工業や中小企業の生産がさかんです。",
+        "yearOrRegion": "大阪・兵庫・工業"
+      },
+      {
+        "id": "geo-kinki:4",
+        "sceneId": "geo-kinki",
+        "subject": "geography",
+        "term": "中小工場",
+        "reading": "ちゅうしょうこうじょう",
+        "acceptedAnswers": [
+          "中小工場",
+          "ちゅうしょうこうじょう",
+          "町工場",
+          "まちこうば"
+        ],
+        "shortMeaning": "働く人が比較的少なく高い技術をもつ小さな工場",
+        "clueJa": "東大阪の住宅街にも並ぶ高い技術をもつ町のものづくり",
+        "whyItMattersJa": "東大阪市などに集まり、ロケット部品から日用品まで高い技術で日本の産業を支えているため。",
+        "clozeSentenceJa": "大阪府の東大阪市には、すぐれた技術で精密な部品などを作る_____が多く集まっています。",
+        "yearOrRegion": "東大阪市・工業"
+      },
+      {
+        "id": "geo-kinki:5",
+        "sceneId": "geo-kinki",
+        "subject": "geography",
+        "term": "景観保護",
+        "reading": "けいかんほご",
+        "acceptedAnswers": [
+          "景観保護",
+          "けいかんほご",
+          "景観条例",
+          "けいかんじょうれい"
+        ],
+        "shortMeaning": "歴史的な町並みや自然の眺めを守るための取り組み",
+        "clueJa": "古都で建物の高さや看板の色をおさえるルール",
+        "whyItMattersJa": "京都や奈良の歴史ある寺社や町並みを壊さず、未来の世代や世界中の観光客へ残すため。",
+        "clozeSentenceJa": "京都や奈良などの古都では、建物の高さや色などを制限して歴史的な町並みを守る_____が行われています。",
+        "yearOrRegion": "京都・奈良・文化"
+      },
+      {
+        "id": "geo-kinki:6",
+        "sceneId": "geo-kinki",
+        "subject": "geography",
+        "term": "紀伊山地",
+        "reading": "きいさんち",
+        "acceptedAnswers": [
+          "紀伊山地",
+          "きいさんち"
+        ],
+        "shortMeaning": "紀伊半島に広がり、雨が多く林業がさかんな山地",
+        "clueJa": "近畿の南部にそびえ、杉の木やみかん畑が多い山々",
+        "whyItMattersJa": "暖かく雨が非常に多い気候を生かし、吉野杉などの林業やみかん・梅の栽培がさかんなため。",
+        "clozeSentenceJa": "奈良県や和歌山県に広がる_____では、豊かな雨を生かした林業や、斜面の果樹栽培がさかんです。",
+        "yearOrRegion": "紀伊半島・自然"
+      },
+      {
+        "id": "geo-kinki:7",
+        "sceneId": "geo-kinki",
+        "subject": "geography",
+        "term": "神戸港",
+        "reading": "こうべこう",
+        "acceptedAnswers": [
+          "神戸港",
+          "こうべこう",
+          "兵庫港"
+        ],
+        "shortMeaning": "人工島や深い海を生かして発展した日本の国際貿易港",
+        "clueJa": "大きなコンテナ船が並び世界とつながる兵庫の海",
+        "whyItMattersJa": "山が海に迫る地形で水深が深く、幕末の開港以来、西日本の海外貿易の玄関口となったため。",
+        "clozeSentenceJa": "六甲山地の土砂で人工島がつくられた_____は、古くから世界の国々と結ばれる国際貿易港です。",
+        "yearOrRegion": "兵庫県・交通貿易"
+      },
+      {
+        "id": "geo-kinki:8",
+        "sceneId": "geo-kinki",
+        "subject": "geography",
+        "term": "伝統的工芸品",
+        "reading": "でんとうてきこうげいひん",
+        "acceptedAnswers": [
+          "伝統的工芸品",
+          "でんとうてきこうげいひん",
+          "伝統工芸品",
+          "でんとうこうげいひん"
+        ],
+        "shortMeaning": "地域の自然や受け継がれた技で作られる歴史ある品",
+        "clueJa": "西陣織や清水焼など職人の手わざが光る美しい品",
+        "whyItMattersJa": "都の文化の中で職人の技が磨かれ、今も地域の誇りや観光の魅力として受け継がれているため。",
+        "clozeSentenceJa": "京都の西陣織や清水焼など、古くからの技術を受け継いで作られる品々は_____に指定されています。",
+        "yearOrRegion": "近畿各地・文化"
+      }
+    ]
+  },
+  {
+    "id": "geo-chugoku-shikoku",
+    "subject": "geography",
+    "subCategory": "地方別・日本地理",
+    "levelLabel": "小5〜中2",
+    "eraOrRegion": "中国・四国地方",
+    "titleJa": "中国・四国と瀬戸内海のつながり",
+    "descriptionJa": "2つの山地と瀬戸内海がつくる気候、橋で結ばれた暮らしを学ぼう！",
+    "imagePath": "/scenes/geo-west.jpg",
+    "storyJa": "東西に走る中国山地と四国山地が季節風をさえぎることで、冬の雪や鳥取砂丘を生み出す山陰、雨が少ない瀬戸内、冬も暖かい南四国という3つの気候が生まれます。雨の少ない讃岐平野では水不足に備えて多くのため池がつくられ、暖かい高知平野では冬の間に野菜を育てる促成栽培がさかんになりました。波が穏やかな瀬戸内海沿岸には石油化学や鉄鋼などの瀬戸内工業地域が広がり、本州四国連絡橋の開通によって人々の行き来や物流が便利になりました。一方で、山間部では若者が都市へ移り人口が減る過疎化が課題となっており、地域の魅力を生かす取り組みが続いています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "中国山地と四国山地が季節風をさえぎり、地域ごとに雨の量や気温が大きく異なる気候をつくった。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "讃岐平野のため池や高知平野の促成栽培など気候を生かした農業と、瀬戸内工業地域が発展した。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "本州四国連絡橋で都市との結びつきが強まった一方、山間部などでは過疎化への対策が進められている。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-chugoku-shikoku:1",
+        "sceneId": "geo-chugoku-shikoku",
+        "subject": "geography",
+        "term": "中国山地",
+        "reading": "ちゅうごくさんち",
+        "acceptedAnswers": [
+          "中国山地",
+          "ちゅうごくさんち"
+        ],
+        "shortMeaning": "中国地方の中央を東西に走るなだらかな山地",
+        "clueJa": "山陰と瀬戸内の気候を分けるなだらかな山並み",
+        "whyItMattersJa": "季節風をさえぎることで、日本海側の雪や、瀬戸内海側の晴れの多い気候を生み出すため。",
+        "clozeSentenceJa": "中国地方の中央を東西に走る_____は、山陰と瀬戸内の気候を分ける境目になっています。",
+        "yearOrRegion": "中国地方・地形"
+      },
+      {
+        "id": "geo-chugoku-shikoku:2",
+        "sceneId": "geo-chugoku-shikoku",
+        "subject": "geography",
+        "term": "四国山地",
+        "reading": "しこくさんち",
+        "acceptedAnswers": [
+          "四国山地",
+          "しこくさんち"
+        ],
+        "shortMeaning": "四国の中央を東西に走る高く険しい山地",
+        "clueJa": "太平洋からの湿った風を受け止める険しい山々",
+        "whyItMattersJa": "南からの湿った風を止めるため、南側は雨が多く、北の瀬戸内側は雨が少ない気候になる。",
+        "clozeSentenceJa": "四国の中央を東西に連なる_____は、太平洋側の多雨と瀬戸内海側の少雨を生み出しています。",
+        "yearOrRegion": "四国地方・地形"
+      },
+      {
+        "id": "geo-chugoku-shikoku:3",
+        "sceneId": "geo-chugoku-shikoku",
+        "subject": "geography",
+        "term": "瀬戸内工業地域",
+        "reading": "せとうちこうぎょうちいき",
+        "acceptedAnswers": [
+          "瀬戸内工業地域",
+          "せとうちこうぎょうちいき"
+        ],
+        "shortMeaning": "瀬戸内海沿岸に重化学工業が集まる工業地域",
+        "clueJa": "穏やかな海の埋め立て地に石油タンクが並ぶ沿岸",
+        "whyItMattersJa": "波が穏やかで大きな船が着岸しやすい利点を生かし、石油化学や鉄鋼業などが発展したため。",
+        "clozeSentenceJa": "穏やかな海沿いの埋め立て地に石油化学や鉄鋼などの工場が集まる地域を_____といいます。",
+        "yearOrRegion": "瀬戸内沿岸・工業"
+      },
+      {
+        "id": "geo-chugoku-shikoku:4",
+        "sceneId": "geo-chugoku-shikoku",
+        "subject": "geography",
+        "term": "本州四国連絡橋",
+        "reading": "ほんしゅうしこくれんらくきょう",
+        "acceptedAnswers": [
+          "本州四国連絡橋",
+          "ほんしゅうしこくれんらくきょう",
+          "本四連絡橋",
+          "連絡橋"
+        ],
+        "shortMeaning": "瀬戸内海をまたいで本州と四国を直接結ぶ橋",
+        "clueJa": "島から島へと海の上を渡る3ルートの大きな橋",
+        "whyItMattersJa": "フェリー頼みだった海の向こうと陸続きになり、物流や観光、通勤の結びつきが強まったため。",
+        "clozeSentenceJa": "瀬戸大橋やしまなみ海道など、本州と四国を3つのルートで結ぶ橋の総称を_____といいます。",
+        "yearOrRegion": "瀬戸内海・交通"
+      },
+      {
+        "id": "geo-chugoku-shikoku:5",
+        "sceneId": "geo-chugoku-shikoku",
+        "subject": "geography",
+        "term": "鳥取砂丘",
+        "reading": "とっとりさきゅう",
+        "acceptedAnswers": [
+          "鳥取砂丘",
+          "とっとりさきゅう"
+        ],
+        "shortMeaning": "日本海に面した日本有数の広大な海岸砂丘",
+        "clueJa": "ラクダや風紋が見られる山陰の広大な砂の丘",
+        "whyItMattersJa": "川が運んだ砂を冬の強い風と波が陸へ押し上げてでき、らっきょう栽培や観光に役立っている。",
+        "clozeSentenceJa": "千代川が運んだ砂と冬の強い季節風によってつくられた_____は、観光地や農業の場として有名です。",
+        "yearOrRegion": "鳥取県・自然観光"
+      },
+      {
+        "id": "geo-chugoku-shikoku:6",
+        "sceneId": "geo-chugoku-shikoku",
+        "subject": "geography",
+        "term": "ため池",
+        "reading": "ためいけ",
+        "acceptedAnswers": [
+          "ため池",
+          "ためいけ",
+          "溜池",
+          "溜め池"
+        ],
+        "shortMeaning": "雨が少なく川も短い土地で水を蓄える人工の池",
+        "clueJa": "香川県の平野に数えきれないほど点在する青い池",
+        "whyItMattersJa": "雨の少ない讃岐平野で稲作などの農業用水を確保するため、昔の人が工夫してたくさん造ったから。",
+        "clozeSentenceJa": "雨が少なく水不足になりやすい讃岐平野では、農業用の水をたくわえる_____が多く作られました。",
+        "yearOrRegion": "讃岐平野・農業"
+      },
+      {
+        "id": "geo-chugoku-shikoku:7",
+        "sceneId": "geo-chugoku-shikoku",
+        "subject": "geography",
+        "term": "過疎化",
+        "reading": "かそか",
+        "acceptedAnswers": [
+          "過疎化",
+          "かそか",
+          "過疎",
+          "かそ"
+        ],
+        "shortMeaning": "人口が大きく減り地域の暮らしを維持しにくくなること",
+        "clueJa": "山間の町でお年寄りが増え学校やお店が減る現象",
+        "whyItMattersJa": "山間部で人口が減るとバスや病院などの維持が難しくなり、地域おこしや移住支援が重要になるため。",
+        "clozeSentenceJa": "中国山地などの農山村で、若者が都市へ移り住むことで人口が急激に減る現象を_____といいます。",
+        "yearOrRegion": "中国山地など・社会"
+      },
+      {
+        "id": "geo-chugoku-shikoku:8",
+        "sceneId": "geo-chugoku-shikoku",
+        "subject": "geography",
+        "term": "促成栽培",
+        "reading": "そくせいさいばい",
+        "acceptedAnswers": [
+          "促成栽培",
+          "そくせいさいばい"
+        ],
+        "shortMeaning": "暖かい気候とハウスで野菜を早く育て出荷する農業",
+        "clueJa": "冬でもハウスの中でピーマンやなすを育てる工夫",
+        "whyItMattersJa": "冬でも暖かい高知平野の気候を生かし、野菜が少ない時期に高値で都市へ出荷できるため。",
+        "clozeSentenceJa": "黒潮の影響で冬も暖かい高知平野では、ビニールハウスで野菜を早く育てる_____がさかんです。",
+        "yearOrRegion": "高知平野・農業"
+      }
+    ]
+  },
+  {
+    "id": "geo-kyushu",
+    "subject": "geography",
+    "subCategory": "地方別・日本地理",
+    "levelLabel": "小5〜中2",
+    "eraOrRegion": "九州地方",
+    "titleJa": "九州・沖縄の火山と自然・産業",
+    "descriptionJa": "火山の恵みと工夫が生きる、南の島々の自然と産業を探検しよう！",
+    "imagePath": "/scenes/geo-south.jpg",
+    "storyJa": "九州地方には阿蘇山や桜島などの火山が多く、火山灰が積もったシラス台地や、地下の熱を使った地熱発電など、火山と結びついた自然と暮らしがあります。一方、筑後川が流れる筑紫平野では豊富な水を生かして稲作がさかんに行われ、かつて石炭と鉄鋼で栄えた北九州工業地帯は、現在エコタウンなどの環境産業へと変化しました。さらに九州各地では、きれいな水や空港の近さを生かしてIC工場が集まりシリコンアイランドとよばれました。南の沖縄県では、暖かい海に広がるサンゴ礁を生かした観光業が、地域の大切な産業になっています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "阿蘇山や桜島などの火山活動、筑後川の水、暖かい沖縄の海など豊かな自然環境がある。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "シラス台地の畑作や地熱発電、筑紫平野の稲作、IC工場集積など地域に合う産業が育つ。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "北九州工業地帯の環境産業への転換や沖縄の観光業も含め、自然を生かした発展が続く。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-kyushu:1",
+        "sceneId": "geo-kyushu",
+        "subject": "geography",
+        "term": "阿蘇山",
+        "reading": "あそさん",
+        "acceptedAnswers": [
+          "阿蘇山",
+          "あそさん",
+          "あそざん"
+        ],
+        "shortMeaning": "世界最大級のカルデラをもつ熊本県の火山",
+        "clueJa": "大きなカルデラの中で人が暮らす熊本の名山",
+        "whyItMattersJa": "巨大なカルデラでは農業や放牧、温泉観光が行われ、火山の恵みと共存する姿が学べる。",
+        "clozeSentenceJa": "熊本県にあり、噴火でできたくぼ地である世界最大級のカルデラをもつ火山を_____という。",
+        "yearOrRegion": "熊本県・自然"
+      },
+      {
+        "id": "geo-kyushu:2",
+        "sceneId": "geo-kyushu",
+        "subject": "geography",
+        "term": "桜島",
+        "reading": "さくらじま",
+        "acceptedAnswers": [
+          "桜島",
+          "さくらじま"
+        ],
+        "shortMeaning": "噴火が続き火山灰と暮らす鹿児島の活火山",
+        "clueJa": "噴火の灰を克灰袋に集めて暮らす鹿児島湾の山",
+        "whyItMattersJa": "火山灰を防ぐ防災の工夫と、火山灰の土で育つ特産の大根など自然への適応がわかる。",
+        "clozeSentenceJa": "鹿児島県の錦江湾にあり、たびたび噴火するため住民が火山灰対策をして暮らす活火山を_____という。",
+        "yearOrRegion": "鹿児島県・自然"
+      },
+      {
+        "id": "geo-kyushu:3",
+        "sceneId": "geo-kyushu",
+        "subject": "geography",
+        "term": "シラス台地",
+        "reading": "しらすだいち",
+        "acceptedAnswers": [
+          "シラス台地",
+          "しらすだいち"
+        ],
+        "shortMeaning": "火山灰が積もった水はけのよい南九州の台地",
+        "clueJa": "稲作よりさつまいもや茶、畜産がさかんな土地",
+        "whyItMattersJa": "水を通しやすい地質のため米作りが難しく、畑作や肉牛・豚などの畜産が発達した。",
+        "clozeSentenceJa": "鹿児島県や宮崎県南部に広がり、火山灰や軽石が積もってできた水はけのよい土地を_____という。",
+        "yearOrRegion": "南九州・農業"
+      },
+      {
+        "id": "geo-kyushu:4",
+        "sceneId": "geo-kyushu",
+        "subject": "geography",
+        "term": "筑紫平野",
+        "reading": "つくしへいや",
+        "acceptedAnswers": [
+          "筑紫平野",
+          "つくしへいや"
+        ],
+        "shortMeaning": "筑後川の水で稲作がさかんな九州最大の平野",
+        "clueJa": "クリークとよばれる水路や二毛作で米を育てる",
+        "whyItMattersJa": "温暖な気候と豊かな川の水、クリークの工夫により九州屈指の米どころとなっている。",
+        "clozeSentenceJa": "福岡県から佐賀県にかけて広がり、筑後川の水を利用して稲作や二毛作が行われる九州最大の平野を_____という。",
+        "yearOrRegion": "北部九州・農業"
+      },
+      {
+        "id": "geo-kyushu:5",
+        "sceneId": "geo-kyushu",
+        "subject": "geography",
+        "term": "北九州工業地帯",
+        "reading": "きたきゅうしゅうこうぎょうちたい",
+        "acceptedAnswers": [
+          "北九州工業地帯",
+          "きたきゅうしゅうこうぎょうちたい"
+        ],
+        "shortMeaning": "八幡製鉄所から始まり環境産業へ転換した地帯",
+        "clueJa": "筑豊炭田の石炭と鉄で栄え、いまはエコタウンに",
+        "whyItMattersJa": "石炭から石油への変化で一度衰退したが、自動車やリサイクル産業で再生を進めている。",
+        "clozeSentenceJa": "官営八幡製鉄所の建設をきっかけに日本の近代工業をささえ、現在は環境・自動車産業などが進む地域を_____という。",
+        "yearOrRegion": "福岡県・工業"
+      },
+      {
+        "id": "geo-kyushu:6",
+        "sceneId": "geo-kyushu",
+        "subject": "geography",
+        "term": "シリコンアイランド",
+        "reading": "しりこんあいらんど",
+        "acceptedAnswers": [
+          "シリコンアイランド",
+          "しりこんあいらんど",
+          "シリコン・アイランド"
+        ],
+        "shortMeaning": "IC工場が多く集まった九州の別名",
+        "clueJa": "きれいな水と空港の近さで集積回路工場が集結",
+        "whyItMattersJa": "軽くて小さいICは飛行機で運べるため、港だけでなく空港周辺にも工業が広がった。",
+        "clozeSentenceJa": "豊かな水や空港の交通の便を生かしてIC（集積回路）の工場が多く進出したことから、九州は_____とよばれた。",
+        "yearOrRegion": "九州各地・工業"
+      },
+      {
+        "id": "geo-kyushu:7",
+        "sceneId": "geo-kyushu",
+        "subject": "geography",
+        "term": "地熱発電",
+        "reading": "ちねつはつでん",
+        "acceptedAnswers": [
+          "地熱発電",
+          "ちねつはつでん"
+        ],
+        "shortMeaning": "地下のマグマの熱による蒸気で電気をつくる発電",
+        "clueJa": "大分県や熊本県など火山の多い地域でさかん",
+        "whyItMattersJa": "二酸化炭素をほとんど出さない再生可能エネルギーとして、火山の恵みを生かしている。",
+        "clozeSentenceJa": "火山の地下にあるマグマの熱で温められた蒸気を使ってタービンを回し、電気をつくる方法を_____という。",
+        "yearOrRegion": "大分県・熊本県・エネルギー"
+      },
+      {
+        "id": "geo-kyushu:8",
+        "sceneId": "geo-kyushu",
+        "subject": "geography",
+        "term": "サンゴ礁",
+        "reading": "さんごしょう",
+        "acceptedAnswers": [
+          "サンゴ礁",
+          "さんごしょう",
+          "珊瑚礁"
+        ],
+        "shortMeaning": "暖かい海に広がり沖縄の観光をささえる自然",
+        "clueJa": "黒潮が流れる美しい海でダイビング客に人気",
+        "whyItMattersJa": "沖縄の観光業をささえる大切な資源であり、赤土の流出を防ぐなど海の保全が重要になる。",
+        "clozeSentenceJa": "暖かい亜熱帯の気候と透明な海にめぐまれた沖縄県では、美しい_____を生かした観光業がさかんである。",
+        "yearOrRegion": "沖縄県・観光業"
+      }
+    ]
+  },
+  {
+    "id": "geo-agriculture-fishery",
+    "subject": "geography",
+    "subCategory": "日本の産業と貿易",
+    "levelLabel": "小5〜中2",
+    "eraOrRegion": "日本の産業",
+    "titleJa": "日本の食料自給率と農業・漁業の工夫",
+    "descriptionJa": "毎日の食卓をささえる日本の農業と漁業のヒミツと工夫を学ぼう！",
+    "imagePath": "/scenes/geo-north.jpg",
+    "storyJa": "食生活の変化などで日本の食料自給率が下がるなか、人手不足や気候の課題に立ち向かうため、農業や漁業でさまざまな工夫が進んでいます。農業では、寒さや病気に強い作物を生み出す品種改良や、ビニールハウスで季節をずらして育てる施設園芸農業、ドローンやICTを活用するスマート農業が広がっています。漁業でも、遠洋・沖合・沿岸漁業のうち200海里水域の影響で遠洋がへるなか、稚魚を放流する栽培漁業や、いけすで育てる養殖漁業が重要になりました。さらに、地元の新鮮な食べ物を地域で味わう地産地消の取り組みが、消費者と生産者をつないでいます。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "食生活の変化による食料自給率の低下や、農漁業の高齢化・200海里水域などの課題がある。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "品種改良・施設園芸農業・スマート農業や、栽培漁業・養殖漁業などの工夫が広がる。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "安定して安全な食料を届け、地産地消を通じて地域と食を未来へつなぐ力になっている。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-agriculture-fishery:1",
+        "sceneId": "geo-agriculture-fishery",
+        "subject": "geography",
+        "term": "食料自給率",
+        "reading": "しょくりょうじきゅうりつ",
+        "acceptedAnswers": [
+          "食料自給率",
+          "しょくりょうじきゅうりつ",
+          "自給率"
+        ],
+        "shortMeaning": "国内で消費する食料のうち国産が占める割合",
+        "clueJa": "日本はカロリーベースで40％を下回る水準",
+        "whyItMattersJa": "米の消費が減り肉やパンが増えたことで低下し、輸入に頼りすぎない工夫が求められている。",
+        "clozeSentenceJa": "国内で消費される食べ物のうち、国内で生産されたものがどれくらいあるかを示す割合を_____という。",
+        "yearOrRegion": "日本の食料・統計"
+      },
+      {
+        "id": "geo-agriculture-fishery:2",
+        "sceneId": "geo-agriculture-fishery",
+        "subject": "geography",
+        "term": "品種改良",
+        "reading": "ひんしゅかいりょう",
+        "acceptedAnswers": [
+          "品種改良",
+          "ひんしゅかいりょう"
+        ],
+        "shortMeaning": "寒さや病気に強くおいしい新しい種類をつくること",
+        "clueJa": "寒い北海道でもおいしい米が育つようになった",
+        "whyItMattersJa": "気候に合わない地域でも高い品質の農作物が育つようになり、安定した収穫につながる。",
+        "clozeSentenceJa": "作物などをかけ合わせて、寒さや病気に強く、味がよくて収穫量が多い新しい種類を生み出すことを_____という。",
+        "yearOrRegion": "日本各地・農業"
+      },
+      {
+        "id": "geo-agriculture-fishery:3",
+        "sceneId": "geo-agriculture-fishery",
+        "subject": "geography",
+        "term": "施設園芸農業",
+        "reading": "しせつえんげいのうぎょう",
+        "acceptedAnswers": [
+          "施設園芸農業",
+          "しせつえんげいのうぎょう",
+          "施設園芸"
+        ],
+        "shortMeaning": "ビニールハウスなどで温度を調節し育てる農業",
+        "clueJa": "宮崎県や高知県の促成栽培などで活躍する手法",
+        "whyItMattersJa": "出荷時期を早めたり遅らせたりでき、高い価格で売れる時期に合わせて収入を増やせる。",
+        "clozeSentenceJa": "ビニールハウスやガラス室の中で温度や水分を管理しながら、野菜や果物、花などを育てる方法を_____という。",
+        "yearOrRegion": "温暖・冷涼地域・農業"
+      },
+      {
+        "id": "geo-agriculture-fishery:4",
+        "sceneId": "geo-agriculture-fishery",
+        "subject": "geography",
+        "term": "栽培漁業",
+        "reading": "さいばいぎょぎょう",
+        "acceptedAnswers": [
+          "栽培漁業",
+          "さいばいぎょぎょう"
+        ],
+        "shortMeaning": "稚魚を育てて海に放流し成長させてからとる漁業",
+        "clueJa": "卵から育てた小さな魚を海へ放して増やす工夫",
+        "whyItMattersJa": "海の資源を取りすぎずに増やしながら利用できるため、つくり育てる漁業として重要である。",
+        "clozeSentenceJa": "卵をかえして育てた稚魚を海に放流し、自然の中で大きく成長したものを漁獲する取り組みを_____という。",
+        "yearOrRegion": "日本沿岸・漁業"
+      },
+      {
+        "id": "geo-agriculture-fishery:5",
+        "sceneId": "geo-agriculture-fishery",
+        "subject": "geography",
+        "term": "養殖漁業",
+        "reading": "ようしょくぎょぎょう",
+        "acceptedAnswers": [
+          "養殖漁業",
+          "ようしょくぎょぎょう",
+          "養殖"
+        ],
+        "shortMeaning": "いけすなどでえさを与えて収穫まで育てる漁業",
+        "clueJa": "ブリやマダイ、カキなどを囲いの中で育てる",
+        "whyItMattersJa": "天候に左右されにくく計画的に出荷でき、安定した水産物の供給をささえている。",
+        "clozeSentenceJa": "波の静かな湾内のいけすなどで、魚や貝にえさを与えて収穫する大きさまで管理して育てる方法を_____という。",
+        "yearOrRegion": "日本の海・漁業"
+      },
+      {
+        "id": "geo-agriculture-fishery:6",
+        "sceneId": "geo-agriculture-fishery",
+        "subject": "geography",
+        "term": "遠洋・沖合・沿岸漁業",
+        "reading": "えんよう・おきあい・えんがんぎょぎょう",
+        "acceptedAnswers": [
+          "遠洋・沖合・沿岸漁業",
+          "えんよう・おきあい・えんがんぎょぎょう",
+          "遠洋沖合沿岸漁業",
+          "えんようおきあいえんがんぎょぎょう",
+          "沿岸・沖合・遠洋漁業"
+        ],
+        "shortMeaning": "港からの距離や日数で分けた3つの海面漁業",
+        "clueJa": "船の大きさや海の遠さで呼び方が変わる分類",
+        "whyItMattersJa": "200海里水域の広がりで遠い海での漁が減り、日本の近くの海や育てる漁がより大切になった。",
+        "clozeSentenceJa": "日本の海で魚をとる漁業は、漁場の距離や操業日数によって_____の3種類に分けられる。",
+        "yearOrRegion": "日本周辺・世界の海・漁業"
+      },
+      {
+        "id": "geo-agriculture-fishery:7",
+        "sceneId": "geo-agriculture-fishery",
+        "subject": "geography",
+        "term": "地産地消",
+        "reading": "ちさんちしょう",
+        "acceptedAnswers": [
+          "地産地消",
+          "ちさんちしょう"
+        ],
+        "shortMeaning": "地元でとれた農水産物をその地域で消費すること",
+        "clueJa": "直売所や学校給食で地元の野菜を食べる動き",
+        "whyItMattersJa": "輸送のエネルギーを減らして新鮮な食べ物を届けられ、地域の農漁業の応援にもつながる。",
+        "clozeSentenceJa": "その地域で生産された農林水産物を、同じ地域の中で消費する取り組みを_____という。",
+        "yearOrRegion": "日本各地・食と農業"
+      },
+      {
+        "id": "geo-agriculture-fishery:8",
+        "sceneId": "geo-agriculture-fishery",
+        "subject": "geography",
+        "term": "スマート農業",
+        "reading": "すまーとのうぎょう",
+        "acceptedAnswers": [
+          "スマート農業",
+          "すまーとのうぎょう",
+          "スマート農法"
+        ],
+        "shortMeaning": "AIやロボット、ICTを活用する新しい農業",
+        "clueJa": "ドローンで農薬をまいたり自動で運転したりする",
+        "whyItMattersJa": "農家の高齢化や人手不足を補い、少ない労力で高品質な作物を育てられるようになる。",
+        "clozeSentenceJa": "ロボット技術やドローン、ICT（情報通信技術）などを活用して作業を効率化する新しい農業を_____という。",
+        "yearOrRegion": "日本各地・先端農業"
+      }
+    ]
+  },
+  {
+    "id": "geo-industry-trade",
+    "subject": "geography",
+    "subCategory": "日本の産業と貿易",
+    "levelLabel": "小5〜中2",
+    "eraOrRegion": "日本の産業",
+    "titleJa": "太平洋ベルトと日本の貿易・資源",
+    "descriptionJa": "日本の工場地帯や貿易のしくみ、これからのエネルギーと社会を楽しく探検しよう！",
+    "imagePath": "/scenes/geo-central.jpg",
+    "storyJa": "資源が少ない日本は、原料を輸入して製品を輸出する加工貿易を発展させ、海沿いに石油化学コンビナートなどが並ぶ太平洋ベルトを中心に経済成長をとげました。しかし、円高や人件費の安さを求めて企業が海外で現地生産を進めるようになると、国内の工場が減る産業の空洞化が問題になりました。そこで日本では、高度な技術を生かした先端技術産業へ力を移し、空港や高速道路の近くにも工場が広がっています。さらに現在では、環境を守る再生可能エネルギーの活用や、少子高齢化による人手不足への対応が大きな課題となっています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "資源に乏しい日本は臨海部の太平洋ベルトで石油化学コンビナートを築き、加工貿易で大きく成長しました。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "海外での現地生産が広がると国内で産業の空洞化が進み、国内では高付加価値の先端技術産業が重視されました。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "現在は環境負荷の少ない再生可能エネルギーの導入と、少子高齢化に伴う労働力不足への対策が急がれています。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-industry-trade:1",
+        "sceneId": "geo-industry-trade",
+        "subject": "geography",
+        "term": "太平洋ベルト",
+        "reading": "たいへいようべると",
+        "acceptedAnswers": [
+          "太平洋ベルト",
+          "たいへいようべると",
+          "太平洋べると"
+        ],
+        "shortMeaning": "関東から九州北部に連なる大工業地帯",
+        "clueJa": "海沿いに大工場が帯のように並ぶよ",
+        "whyItMattersJa": "港から原料を輸入し製品を輸出しやすいため、日本の工業生産を支えてきました。",
+        "clozeSentenceJa": "関東地方から瀬戸内を経て北九州まで帯状に連なる日本の中心的な工業地域を_____という。",
+        "yearOrRegion": "太平洋側・工業"
+      },
+      {
+        "id": "geo-industry-trade:2",
+        "sceneId": "geo-industry-trade",
+        "subject": "geography",
+        "term": "加工貿易",
+        "reading": "かこうぼうえき",
+        "acceptedAnswers": [
+          "加工貿易",
+          "かこうぼうえき"
+        ],
+        "shortMeaning": "原料を輸入し製品にして輸出する貿易",
+        "clueJa": "外国の材料から日本製の品を作るよ",
+        "whyItMattersJa": "鉱産資源やエネルギー資源が乏しい日本が、高い技術力で外貨を稼ぐ仕組みでした。",
+        "clozeSentenceJa": "日本のように原料や燃料を海外から買い、工場で製品を作って外国へ売る仕組みを_____という。",
+        "yearOrRegion": "日本全体・貿易"
+      },
+      {
+        "id": "geo-industry-trade:3",
+        "sceneId": "geo-industry-trade",
+        "subject": "geography",
+        "term": "産業の空洞化",
+        "reading": "さんぎょうのくうどうか",
+        "acceptedAnswers": [
+          "産業の空洞化",
+          "さんぎょうのくうどうか",
+          "空洞化",
+          "くうどうか"
+        ],
+        "shortMeaning": "工場の海外移転で国内生産が衰える現象",
+        "clueJa": "国内の工場が減って街がさびしくなるよ",
+        "whyItMattersJa": "企業が海外へ移ることで国内の雇用が減り、技術が受け継がれにくくなります。",
+        "clozeSentenceJa": "日本企業が海外へ工場を移した結果、国内の工場や働く場所が減っていく現象を_____という。",
+        "yearOrRegion": "日本全体・産業"
+      },
+      {
+        "id": "geo-industry-trade:4",
+        "sceneId": "geo-industry-trade",
+        "subject": "geography",
+        "term": "現地生産",
+        "reading": "げんちせいさん",
+        "acceptedAnswers": [
+          "現地生産",
+          "げんちせいさん"
+        ],
+        "shortMeaning": "企業が進出した外国で製品を作ること",
+        "clueJa": "売る国の近くに工場を建てて作るよ",
+        "whyItMattersJa": "貿易摩擦を防ぎつつ、安い人件費や為替の影響を抑えて製品を届けられます。",
+        "clozeSentenceJa": "日本の企業が貿易摩擦を避けたり費用を抑えたりするため、外国に工場を設けて製品を作ることを_____という。",
+        "yearOrRegion": "海外・企業活動"
+      },
+      {
+        "id": "geo-industry-trade:5",
+        "sceneId": "geo-industry-trade",
+        "subject": "geography",
+        "term": "石油化学コンビナート",
+        "reading": "せきゆかがくこんびなーと",
+        "acceptedAnswers": [
+          "石油化学コンビナート",
+          "せきゆかがくこんびなーと",
+          "コンビナート",
+          "こんびなーと"
+        ],
+        "shortMeaning": "パイプで結ばれた石油関連の工場群",
+        "clueJa": "海沿いに丸いタンクと太い管が並ぶよ",
+        "whyItMattersJa": "工場どうしをパイプで結ぶことで、燃料や原料を無駄なく効率よく利用できます。",
+        "clozeSentenceJa": "臨海部に製油所や関連工場が集まり、パイプラインで結ばれて製品を作る工場群を_____という。",
+        "yearOrRegion": "臨海部・重化学工業"
+      },
+      {
+        "id": "geo-industry-trade:6",
+        "sceneId": "geo-industry-trade",
+        "subject": "geography",
+        "term": "先端技術産業",
+        "reading": "せんたんぎじゅつさんぎょう",
+        "acceptedAnswers": [
+          "先端技術産業",
+          "せんたんぎじゅつさんぎょう",
+          "ハイテク産業",
+          "はいてくさんぎょう"
+        ],
+        "shortMeaning": "高い技術でICやロボットを作る産業",
+        "clueJa": "小さな部品を空港のそばで作る工場だよ",
+        "whyItMattersJa": "製品が小さく軽いため輸送しやすく、地方の空港や高速道路沿いに立地が広がりました。",
+        "clozeSentenceJa": "集積回路やロボットなど高度な知識を生かして付加価値の高い製品を作る工業を_____という。",
+        "yearOrRegion": "全国・ハイテク工業"
+      },
+      {
+        "id": "geo-industry-trade:7",
+        "sceneId": "geo-industry-trade",
+        "subject": "geography",
+        "term": "再生可能エネルギー",
+        "reading": "さいせいかのうえねるぎー",
+        "acceptedAnswers": [
+          "再生可能エネルギー",
+          "さいせいかのうえねるぎー",
+          "再エネ",
+          "さいえね"
+        ],
+        "shortMeaning": "太陽光や風力など枯渇しない自然の力",
+        "clueJa": "太陽や風の力でくり返し発電できるよ",
+        "whyItMattersJa": "二酸化炭素を出さず資源が尽きないため、地球温暖化対策として期待されています。",
+        "clozeSentenceJa": "太陽光・風力・地熱など、自然の力を利用してくり返し使える資源を_____という。",
+        "yearOrRegion": "日本全体・エネルギー"
+      },
+      {
+        "id": "geo-industry-trade:8",
+        "sceneId": "geo-industry-trade",
+        "subject": "geography",
+        "term": "少子高齢化",
+        "reading": "しょうしこうれいか",
+        "acceptedAnswers": [
+          "少子高齢化",
+          "しょうしこうれいか"
+        ],
+        "shortMeaning": "子どもが減り高齢者の割合が増える現象",
+        "clueJa": "若い人が減ってお年寄りが多くなるよ",
+        "whyItMattersJa": "働く人の減少や社会保障費の増加につながるため、産業や暮らしの工夫が必要です。",
+        "clozeSentenceJa": "生まれる子どもの数が減少し、人口に占めるお年寄りの割合が高まる変化を_____という。",
+        "yearOrRegion": "日本全体・人口と社会"
+      }
+    ]
+  },
+  {
+    "id": "geo-world-basics",
+    "subject": "geography",
+    "subCategory": "世界地理のきほん",
+    "levelLabel": "中1〜中2",
+    "eraOrRegion": "世界全体",
+    "titleJa": "六大陸・三大洋と世界の気候帯",
+    "descriptionJa": "地球のすがたや時刻のずれ、各地の気候のひみつを世界地図から読み解こう！",
+    "imagePath": "/scenes/geo-south.jpg",
+    "storyJa": "地球の表面は六大陸と三大洋に分かれており、位置を表す基準として緯度0度の赤道と本初子午線が引かれています。地球が西から東へ自転しているため、経度によって各地の時刻に時差が生まれます。また、緯度の違いなどで太陽の熱や雨の量が変わり、赤道付近の熱帯や雨が極端に少ない乾燥帯、日本が属する温帯などの気候帯が分布します。さらに高緯度に向かうと針葉樹林が広がる冷帯や、氷雪に覆われた寒帯へと移り変わり、気候の違いが人々の暮らしを大きく左右しています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "地球は六大陸と三大洋から成り、赤道と本初子午線を基準に緯度と経度で場所を表します。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "地球の自転により地域ごとに時差が生じ、太陽光の当たり方の違いで熱帯や乾燥帯などの気候が分かれます。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "温帯や冷帯・寒帯といった気候帯の特色に合わせて、世界中で多様な衣食住や産業が育まれています。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "geo-world-basics:1",
+        "sceneId": "geo-world-basics",
+        "subject": "geography",
+        "term": "六大陸",
+        "reading": "ろくたいりく",
+        "acceptedAnswers": [
+          "六大陸",
+          "ろくたいりく",
+          "6大陸"
+        ],
+        "shortMeaning": "地球上の大きくまとまった6つの陸地",
+        "clueJa": "ユーラシアやアフリカなど大きな陸地だよ",
+        "whyItMattersJa": "世界の陸地を大きく6つに分けて捉えることで、国や地域の位置関係を整理できます。",
+        "clozeSentenceJa": "ユーラシア・アフリカ・北アメリカ・南アメリカ・オーストラリア・南極のまとまりを_____という。",
+        "yearOrRegion": "世界全体・地形と区分"
+      },
+      {
+        "id": "geo-world-basics:2",
+        "sceneId": "geo-world-basics",
+        "subject": "geography",
+        "term": "三大洋",
+        "reading": "さんたいよう",
+        "acceptedAnswers": [
+          "三大洋",
+          "さんたいよう",
+          "3大洋"
+        ],
+        "shortMeaning": "太平洋・大西洋・インド洋の3つの海",
+        "clueJa": "地球の表面の約7割を占める広い海だよ",
+        "whyItMattersJa": "大陸どうしを隔てると同時に、船による貿易や気候の形成に大きな役割を果たします。",
+        "clozeSentenceJa": "地球上の海のうち特に広大な、太平洋・大西洋・インド洋の総称を_____という。",
+        "yearOrRegion": "世界全体・海洋区分"
+      },
+      {
+        "id": "geo-world-basics:3",
+        "sceneId": "geo-world-basics",
+        "subject": "geography",
+        "term": "赤道と本初子午線",
+        "reading": "せきどうとほんしょしごせん",
+        "acceptedAnswers": [
+          "赤道と本初子午線",
+          "せきどうとほんしょしごせん",
+          "赤道・本初子午線"
+        ],
+        "shortMeaning": "緯度0度と経度0度の基準となる線",
+        "clueJa": "地球儀で緯度と経度のスタートになる線だよ",
+        "whyItMattersJa": "この2本の線を基準にすることで、地球上のあらゆる場所を数値で正確に示せます。",
+        "clozeSentenceJa": "地球上の位置を表すため、緯度0度の線とロンドンを通る経度0度の線を合わせて_____という。",
+        "yearOrRegion": "世界全体・緯度と経度"
+      },
+      {
+        "id": "geo-world-basics:4",
+        "sceneId": "geo-world-basics",
+        "subject": "geography",
+        "term": "時差",
+        "reading": "じさ",
+        "acceptedAnswers": [
+          "時差",
+          "じさ"
+        ],
+        "shortMeaning": "経度の違いによって生じる時刻のずれ",
+        "clueJa": "日本が昼のときロンドンは朝や夜だよ",
+        "whyItMattersJa": "地球が1日に360度自転するため、経度15度ごとに1時間の時刻の差が生まれます。",
+        "clozeSentenceJa": "地球の自転により、経度が異なる地域どうしの間で生じる時刻のずれを_____という。",
+        "yearOrRegion": "世界全体・時刻と経度"
+      },
+      {
+        "id": "geo-world-basics:5",
+        "sceneId": "geo-world-basics",
+        "subject": "geography",
+        "term": "熱帯",
+        "reading": "ねったい",
+        "acceptedAnswers": [
+          "熱帯",
+          "ねったい"
+        ],
+        "shortMeaning": "一年中気温が高く降水量も多い気候帯",
+        "clueJa": "スコールが降りジャングルが広がる地域",
+        "whyItMattersJa": "高温多湿な環境のため、風通しのよい高床住居やバナナ・カカオなどの栽培が盛んです。",
+        "clozeSentenceJa": "赤道周辺の低緯度地域に分布し、一年中気温が高く雨量が多い気候帯を_____という。",
+        "yearOrRegion": "低緯度地域・世界の気候"
+      },
+      {
+        "id": "geo-world-basics:6",
+        "sceneId": "geo-world-basics",
+        "subject": "geography",
+        "term": "乾燥帯",
+        "reading": "かんそうたい",
+        "acceptedAnswers": [
+          "乾燥帯",
+          "かんそうたい"
+        ],
+        "shortMeaning": "雨が非常に少なく砂漠などが広がる気候",
+        "clueJa": "雨が少ない砂漠でラクダと暮らす地域",
+        "whyItMattersJa": "水を求めてオアシス農業や遊牧が行われ、日差しを防ぐ土壁の家などが工夫されました。",
+        "clozeSentenceJa": "一年を通じて降水量がきわめて少なく、砂漠や草原が広がる気候帯を_____という。",
+        "yearOrRegion": "中低緯度・世界の気候"
+      },
+      {
+        "id": "geo-world-basics:7",
+        "sceneId": "geo-world-basics",
+        "subject": "geography",
+        "term": "温帯",
+        "reading": "おんたい",
+        "acceptedAnswers": [
+          "温帯",
+          "おんたい"
+        ],
+        "shortMeaning": "四季の変化があり暮らしやすい温暖な気候",
+        "clueJa": "春夏秋冬があり日本もここに当てはまるよ",
+        "whyItMattersJa": "気候が穏やかで農業に適しているため、世界の多くの人口や都市がこの地域に集中しています。",
+        "clozeSentenceJa": "日本やヨーロッパの多くが属し、温暖で四季の変化がはっきり見られる気候帯を_____という。",
+        "yearOrRegion": "中緯度地域・世界の気候"
+      },
+      {
+        "id": "geo-world-basics:8",
+        "sceneId": "geo-world-basics",
+        "subject": "geography",
+        "term": "冷帯・寒帯",
+        "reading": "れいたい・かんたい",
+        "acceptedAnswers": [
+          "冷帯・寒帯",
+          "れいたい・かんたい",
+          "冷帯寒帯",
+          "れいたいかんたい"
+        ],
+        "shortMeaning": "冬の寒さが厳しい地域と氷雪の極寒地域",
+        "clueJa": "針葉樹の森や氷と雪の世界が広がる地域",
+        "whyItMattersJa": "厳しい寒さに対応するため、丸太を使った建物や毛皮の衣服、暖房設備が発達しました。",
+        "clozeSentenceJa": "冬の寒さが厳しく針葉樹林が広がる気候帯と、一年中低温で氷雪に覆われる気候帯を合わせて_____という。",
+        "yearOrRegion": "高緯度地域・世界の気候"
+      }
+    ]
+  },
+  {
+    "id": "hist-jomon-yayoi",
+    "subject": "history",
+    "subCategory": "原始・古代",
+    "levelLabel": "小6〜中1",
+    "eraOrRegion": "縄文・弥生時代",
+    "titleJa": "縄文のくらしから弥生の稲作へ",
+    "descriptionJa": "狩りや木の実のくらしから、お米作りと村のまとまりが生まれた時代をのぞいてみよう！",
+    "imagePath": "/scenes/hist-ancient.jpg",
+    "storyJa": "氷河時代が終わって暖かくなると、人々は竪穴住居で定住を始め、縄文土器で木の実を煮たり、食べかすを貝塚に残したりするくらしを三内丸山遺跡のような大きな村で続けました。やがて大陸から稲作が伝わると、お米を煮炊きする薄くて丈夫な弥生土器が使われ、収穫したお米をねずみや湿気から守る高床倉庫も作られました。お米や土地をめぐる争いが増えると、小さな村が集まって「クニ」ができ、邪馬台国の女王・卑弥呼が人々をまとめました。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "気候が暖かくなり、人々が狩りや採集をしながら同じ場所に定住するようになった。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "大陸から稲作が伝わり、弥生土器や高床倉庫を使った米づくりのくらしが広がった。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "米や土地をめぐる争いからクニが生まれ、邪馬台国の卑弥呼のように強いリーダーが現れた。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-jomon-yayoi:1",
+        "sceneId": "hist-jomon-yayoi",
+        "subject": "history",
+        "term": "縄文土器",
+        "reading": "じょうもんどき",
+        "acceptedAnswers": [
+          "縄文土器",
+          "じょうもんどき"
+        ],
+        "shortMeaning": "縄の文様があり厚手で黒っぽい土器",
+        "clueJa": "表面に縄を転がしたようなデコボコ模様があるよ",
+        "whyItMattersJa": "火にかけて煮炊きできるようになり、木の実や貝などの食べ物の幅が大きく広がった。",
+        "clozeSentenceJa": "縄の模様がつけられた厚手で黒っぽい_____を使い、人々は木の実や貝などを煮て食べました。",
+        "yearOrRegion": "約1万6000年前〜・縄文"
+      },
+      {
+        "id": "hist-jomon-yayoi:2",
+        "sceneId": "hist-jomon-yayoi",
+        "subject": "history",
+        "term": "竪穴住居",
+        "reading": "たてあなじゅうきょ",
+        "acceptedAnswers": [
+          "竪穴住居",
+          "たてあなじゅうきょ"
+        ],
+        "shortMeaning": "地面を掘り下げて柱と屋根をかけた家",
+        "clueJa": "地面をほって作る、冬暖かく夏涼しい昔の家だよ",
+        "whyItMattersJa": "移動生活をやめて同じ場所に住み続けられるようになり、村が育つ土台になった。",
+        "clozeSentenceJa": "地面を浅く掘り下げて柱を立て、草や土で屋根をふいた住まいは_____と呼ばれます。",
+        "yearOrRegion": "縄文・弥生時代"
+      },
+      {
+        "id": "hist-jomon-yayoi:3",
+        "sceneId": "hist-jomon-yayoi",
+        "subject": "history",
+        "term": "貝塚",
+        "reading": "かいづか",
+        "acceptedAnswers": [
+          "貝塚",
+          "かいづか"
+        ],
+        "shortMeaning": "食べた貝がらなどを捨てたゴミ捨て場",
+        "clueJa": "白い貝がらがいっぱい積もった昔のゴミ捨て場！",
+        "whyItMattersJa": "貝がらや動物の骨が残ることで、当時の人々が何を食べて暮らしていたかがわかる。",
+        "clozeSentenceJa": "食べたあとの貝がらや魚の骨、壊れた土器などが積み重なってできた場所は_____と呼ばれます。",
+        "yearOrRegion": "縄文時代"
+      },
+      {
+        "id": "hist-jomon-yayoi:4",
+        "sceneId": "hist-jomon-yayoi",
+        "subject": "history",
+        "term": "三内丸山遺跡",
+        "reading": "さんないまるやまいせき",
+        "acceptedAnswers": [
+          "三内丸山遺跡",
+          "さんないまるやまいせき",
+          "三内丸山"
+        ],
+        "shortMeaning": "青森県にある縄文時代の大規模な村の跡",
+        "clueJa": "青森県にある、高い木組みのやぐらが有名な村の跡",
+        "whyItMattersJa": "大型の建物や遠くの地域との交流の跡から、縄文時代の村が計画的に栄えていたとわかる。",
+        "clozeSentenceJa": "青森県で見つかった、大きな建物や多くの住居が並んでいた縄文時代の大規模な村の跡を_____といいます。",
+        "yearOrRegion": "縄文時代・青森県"
+      },
+      {
+        "id": "hist-jomon-yayoi:5",
+        "sceneId": "hist-jomon-yayoi",
+        "subject": "history",
+        "term": "弥生土器",
+        "reading": "やよいどき",
+        "acceptedAnswers": [
+          "弥生土器",
+          "やよいどき"
+        ],
+        "shortMeaning": "高温で焼かれた薄手で赤っぽい丈夫な土器",
+        "clueJa": "お米をたくのにぴったりな、うすくて赤茶色のうつわ",
+        "whyItMattersJa": "お米を炊いたり蓄えたりするのに適しており、稲作が広まるにつれて全国で使われた。",
+        "clozeSentenceJa": "縄文時代のものより高い温度で焼かれ、薄手で赤みがあり丈夫な_____はお米の煮炊きに使われました。",
+        "yearOrRegion": "紀元前ごろ〜3世紀・弥生"
+      },
+      {
+        "id": "hist-jomon-yayoi:6",
+        "sceneId": "hist-jomon-yayoi",
+        "subject": "history",
+        "term": "稲作",
+        "reading": "いなさく",
+        "acceptedAnswers": [
+          "稲作",
+          "いなさく",
+          "米づくり",
+          "こめづくり"
+        ],
+        "shortMeaning": "水田でお米を育てて収穫する農業",
+        "clueJa": "田んぼに水を引いて、お米を育てる作業だよ",
+        "whyItMattersJa": "食料を計画的に蓄えられるようになり、人口が増える一方で貧富の差や争いも生まれた。",
+        "clozeSentenceJa": "大陸から九州北部に伝わった水田での_____によって、人々は安定した食料を得られるようになりました。",
+        "yearOrRegion": "弥生時代・九州から拡大"
+      },
+      {
+        "id": "hist-jomon-yayoi:7",
+        "sceneId": "hist-jomon-yayoi",
+        "subject": "history",
+        "term": "高床倉庫",
+        "reading": "たかゆかそうこ",
+        "acceptedAnswers": [
+          "高床倉庫",
+          "たかゆかそうこ"
+        ],
+        "shortMeaning": "床を高くして湿気やねずみを防ぐ倉庫",
+        "clueJa": "長い柱の上にあって、はしごで登るお米の入れ物",
+        "whyItMattersJa": "収穫したお米を腐らせず大切に保存できたため、富をたくわえる力が生まれた。",
+        "clozeSentenceJa": "収穫したお米を湿気やねずみの害から守るため、柱で床を高く持ち上げて作った建物を_____といいます。",
+        "yearOrRegion": "弥生時代"
+      },
+      {
+        "id": "hist-jomon-yayoi:8",
+        "sceneId": "hist-jomon-yayoi",
+        "subject": "history",
+        "term": "卑弥呼",
+        "reading": "ひみこ",
+        "acceptedAnswers": [
+          "卑弥呼",
+          "ひみこ",
+          "邪馬台国の卑弥呼"
+        ],
+        "shortMeaning": "邪馬台国を治め中国に使いを送った女王",
+        "clueJa": "占いの力で多くのクニをまとめた邪馬台国の女王",
+        "whyItMattersJa": "中国の魏に使者を送って「親魏倭王」の称号を得て、大きな力を持っていたことがわかる。",
+        "clozeSentenceJa": "3世紀ごろに多くの小国を従えた邪馬台国を治め、中国の魏へ使いを送った女王を_____といいます。",
+        "yearOrRegion": "3世紀ごろ・弥生"
+      }
+    ]
+  },
+  {
+    "id": "hist-kofun-asuka",
+    "subject": "history",
+    "subCategory": "原始・古代",
+    "levelLabel": "小6〜中1",
+    "eraOrRegion": "古墳・飛鳥時代",
+    "titleJa": "古墳の時代と聖徳太子の国づくり",
+    "descriptionJa": "大きなお墓の時代から、聖徳太子たちが新しい国のしくみを作った物語を見てみよう！",
+    "imagePath": "/scenes/hist-ancient.jpg",
+    "storyJa": "弥生時代のクニぐにがまとまり、奈良盆地を中心に大和政権が生まれると、大王や豪族の力を示すために大仙古墳のような巨大な前方後円墳が作られました。このころ朝鮮半島からやって来た渡来人によって、漢字や仏教、須恵器などの進んだ技術や文化が日本に伝えられました。やがて豪族どうしの争いが激しくなると、聖徳太子は冠位十二階や十七条の憲法を定めて天皇中心の国づくりを進め、進んだ制度を学ぶために遣隋使を送りました。太子の死後、中大兄皇子らが蘇我氏を倒して大化の改新を行い、土地や人々を国が直接治めるしくみへと大きく変わっていきました。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "大和政権のもとで前方後円墳が作られ、渡来人から漢字や仏教などの文化が伝わった。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "聖徳太子が冠位十二階や十七条の憲法を定め、遣隋使を送って天皇中心の政治を目指した。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "太子の思いを受け継いだ大化の改新によって、国が土地と人々を直接治めるしくみが整った。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-kofun-asuka:1",
+        "sceneId": "hist-kofun-asuka",
+        "subject": "history",
+        "term": "前方後円墳",
+        "reading": "ぜんぽうこうえんふん",
+        "acceptedAnswers": [
+          "前方後円墳",
+          "ぜんぽうこうえんふん",
+          "大仙古墳",
+          "だいせんこふん"
+        ],
+        "shortMeaning": "四角と丸をつなげた鍵穴形の大きな古墳",
+        "clueJa": "上から見るとカギ穴の形をした、大仙古墳などの巨大なお墓",
+        "whyItMattersJa": "大王や豪族の権力の大きさと、多くの人々を動かす力があったことを示している。",
+        "clozeSentenceJa": "大阪府の大仙古墳に代表される、四角形と円形を組み合わせた鍵穴のような形の古墳を_____といいます。",
+        "yearOrRegion": "3世紀後半〜6世紀・古墳"
+      },
+      {
+        "id": "hist-kofun-asuka:2",
+        "sceneId": "hist-kofun-asuka",
+        "subject": "history",
+        "term": "大和政権",
+        "reading": "やまとせいけん",
+        "acceptedAnswers": [
+          "大和政権",
+          "やまとせいけん",
+          "ヤマト政権",
+          "大和朝廷"
+        ],
+        "shortMeaning": "大王を中心に豪族がまとまった奈良の政権",
+        "clueJa": "奈良県あたりを中心に日本をまとめ始めた大きな力の集まり",
+        "whyItMattersJa": "各地の豪族を従えて政治のしくみを整え、のちの日本の朝廷へとつながっていった。",
+        "clozeSentenceJa": "4世紀ごろに奈良盆地を中心に生まれ、大王を頂点として各地の豪族をまとめた政治のしくみを_____といいます。",
+        "yearOrRegion": "4世紀ごろ〜・古墳"
+      },
+      {
+        "id": "hist-kofun-asuka:3",
+        "sceneId": "hist-kofun-asuka",
+        "subject": "history",
+        "term": "渡来人",
+        "reading": "とらいじん",
+        "acceptedAnswers": [
+          "渡来人",
+          "とらいじん"
+        ],
+        "shortMeaning": "大陸や朝鮮半島から日本へ移り住んだ人々",
+        "clueJa": "海をわたって日本に漢字や焼き物を教えてくれた人たち",
+        "whyItMattersJa": "漢字や仏教、織物や須恵器の技術が伝わり、日本の文化や政治が大きく発展した。",
+        "clozeSentenceJa": "古墳時代に中国や朝鮮半島から海を渡って日本へ移り住み、漢字や仏教、進んだ技術を伝えた人々を_____といいます。",
+        "yearOrRegion": "4〜6世紀ごろ・古墳"
+      },
+      {
+        "id": "hist-kofun-asuka:4",
+        "sceneId": "hist-kofun-asuka",
+        "subject": "history",
+        "term": "聖徳太子",
+        "reading": "しょうとくたいし",
+        "acceptedAnswers": [
+          "聖徳太子",
+          "しょうとくたいし",
+          "厩戸王",
+          "うまやどのおう"
+        ],
+        "shortMeaning": "天皇中心の国づくりを進めた飛鳥時代の摂政",
+        "clueJa": "推古天皇を助けて、新しい国のルールや寺を作った人物",
+        "whyItMattersJa": "豪族の勝手な争いを抑え、仏教や中国の進んだ制度を取り入れて国の土台を固めた。",
+        "clozeSentenceJa": "推古天皇の摂政として政治を任され、豪族をおさえて天皇中心の国づくりを進めた人物は_____です。",
+        "yearOrRegion": "593年ごろ・飛鳥"
+      },
+      {
+        "id": "hist-kofun-asuka:5",
+        "sceneId": "hist-kofun-asuka",
+        "subject": "history",
+        "term": "冠位十二階",
+        "reading": "かんいじゅうにかい",
+        "acceptedAnswers": [
+          "冠位十二階",
+          "かんいじゅうにかい"
+        ],
+        "shortMeaning": "家柄ではなく才能や功績で役人を選ぶ制度",
+        "clueJa": "実力に応じて12色のぼうしで地位を分けたルール",
+        "whyItMattersJa": "生まれや家柄にとらわれず優秀な人材を登用することで、天皇を支える力を強めた。",
+        "clozeSentenceJa": "聖徳太子が603年に定めた、家柄ではなく個人の才能や功績によって12の位を授ける制度を_____といいます。",
+        "yearOrRegion": "603年・飛鳥"
+      },
+      {
+        "id": "hist-kofun-asuka:6",
+        "sceneId": "hist-kofun-asuka",
+        "subject": "history",
+        "term": "十七条の憲法",
+        "reading": "じゅうしちじょうのけんぽう",
+        "acceptedAnswers": [
+          "十七条の憲法",
+          "じゅうしちじょうのけんぽう",
+          "17条の憲法"
+        ],
+        "shortMeaning": "役人の心がまえや天皇に従う決まりを示した文",
+        "clueJa": "「和を以て貴しとなす」で始まる役人への17の教え",
+        "whyItMattersJa": "役人が仲良く協力し、仏教を敬って天皇の命令に従うべきだと示し、争いを防いだ。",
+        "clozeSentenceJa": "「和を大切にすること」や「天皇の命令に従うこと」など、役人が守るべき心がまえを記した決まりを_____といいます。",
+        "yearOrRegion": "604年・飛鳥"
+      },
+      {
+        "id": "hist-kofun-asuka:7",
+        "sceneId": "hist-kofun-asuka",
+        "subject": "history",
+        "term": "遣隋使",
+        "reading": "けんずいし",
+        "acceptedAnswers": [
+          "遣隋使",
+          "けんずいし"
+        ],
+        "shortMeaning": "中国の隋へ制度や文化を学びに行った使者",
+        "clueJa": "小野妹子らが中国の大国・隋へ渡った学びのチーム",
+        "whyItMattersJa": "隋と対等な立場でつきあいながら、法律や仏教など進んだ知識を持ち帰る役目を果たした。",
+        "clozeSentenceJa": "聖徳太子が小野妹子らを中国の王朝へ派遣し、進んだ政治のしくみや文化を取り入れようとした使者を_____といいます。",
+        "yearOrRegion": "607年など・飛鳥"
+      },
+      {
+        "id": "hist-kofun-asuka:8",
+        "sceneId": "hist-kofun-asuka",
+        "subject": "history",
+        "term": "大化の改新",
+        "reading": "たいかのかいしん",
+        "acceptedAnswers": [
+          "大化の改新",
+          "たいかのかいしん"
+        ],
+        "shortMeaning": "蘇我氏を倒し公地公民の政治を始めた改革",
+        "clueJa": "中大兄皇子と中臣鎌足が645年に始めた大きな政治改革",
+        "whyItMattersJa": "豪族が土地や人を支配するしくみをやめ、天皇中心の律令国家へ進むきっかけになった。",
+        "clozeSentenceJa": "645年に中大兄皇子らが蘇我氏を倒し、豪族の土地や人々を国が直接治めるように変えた政治改革を_____といいます。",
+        "yearOrRegion": "645年〜・飛鳥"
+      }
+    ]
+  },
+  {
+    "id": "hist-nara",
+    "subject": "history",
+    "subCategory": "古代",
+    "levelLabel": "小6〜中1",
+    "eraOrRegion": "奈良時代",
+    "titleJa": "平城京と奈良時代・天平文化",
+    "descriptionJa": "律令で国づくりを進め、大仏や国際色豊かな天平文化が花開いた奈良時代を探検しよう！",
+    "imagePath": "/scenes/hist-classical.jpg",
+    "storyJa": "大宝律令で国のきまりを整えた朝廷は、710年に唐の長安を手本にした平城京へ都を移し、遣唐使を送って進んだ制度や仏教を学びました。班田収授法では人々に口分田を与えて税を集めましたが、人口が増えて田が足りなくなると、743年に墾田永年私財法を出して開墾を進めたため、のちに私有地が広がっていきました。一方、疫病や飢きんが続くなか、聖武天皇は仏教の力で国を守ろうと東大寺の大仏をつくり、苦難を越えて来日した鑑真から正しい仏教の教えを学びました。こうして国際色豊かな天平文化が栄え、さまざまな人の思いを集めた万葉集や、シルクロードの宝物を納めた正倉院が今に伝えられています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "大宝律令と平城京で律令国家の基盤が整い、遣唐使を通じて唐の制度や仏教を積極的に取り入れた。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "口分田の不足から墾田永年私財法が出され、聖武天皇の大仏造立や鑑真の来日など天平文化が花開いた。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "土地の私有化が進む一方、万葉集や正倉院に象徴される国際色豊かな文化が日本の基礎を築いた。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-nara:1",
+        "sceneId": "hist-nara",
+        "subject": "history",
+        "term": "大宝律令",
+        "reading": "たいほうりつりょう",
+        "acceptedAnswers": [
+          "大宝律令",
+          "たいほうりつりょう"
+        ],
+        "shortMeaning": "701年に定められた、律令国家の基本となる国のきまり",
+        "clueJa": "刑罰の「律」と政治の「令」からなる701年の法律",
+        "whyItMattersJa": "天皇中心の政治や税のしくみが全国に整い、奈良時代へ続く律令国家の土台になった。",
+        "clozeSentenceJa": "唐の制度を手本にして701年に作られた、国のきまりを定めた法典を_____という。",
+        "yearOrRegion": "701年・飛鳥〜奈良"
+      },
+      {
+        "id": "hist-nara:2",
+        "sceneId": "hist-nara",
+        "subject": "history",
+        "term": "平城京",
+        "reading": "へいじょうきょう",
+        "acceptedAnswers": [
+          "平城京",
+          "へいじょうきょう"
+        ],
+        "shortMeaning": "710年に今の奈良市に造られた、碁盤の目状の大きな都",
+        "clueJa": "唐の長安を手本に奈良盆地へ移された710年の都",
+        "whyItMattersJa": "大きな都に政治と文化の中心が集まり、奈良時代の幕開けと天平文化の発展を支えた。",
+        "clozeSentenceJa": "710年に唐の長安を手本として今の奈良市に造られ、奈良時代の中心となった都を_____という。",
+        "yearOrRegion": "710年・奈良"
+      },
+      {
+        "id": "hist-nara:3",
+        "sceneId": "hist-nara",
+        "subject": "history",
+        "term": "遣唐使",
+        "reading": "けんとうし",
+        "acceptedAnswers": [
+          "遣唐使",
+          "けんとうし"
+        ],
+        "shortMeaning": "進んだ文化や制度を学ぶために唐へ送られた使節",
+        "clueJa": "嵐の海を命がけで渡り、中国から最新知識を持ち帰った",
+        "whyItMattersJa": "唐の法律・仏教・技術が日本へ伝わり、律令政治や国際色豊かな天平文化を育てた。",
+        "clozeSentenceJa": "中国の進んだ文化や政治のしくみを学ぶため、朝廷が唐へ派遣した使節を_____という。",
+        "yearOrRegion": "7〜9世紀・飛鳥〜平安"
+      },
+      {
+        "id": "hist-nara:4",
+        "sceneId": "hist-nara",
+        "subject": "history",
+        "term": "口分田",
+        "reading": "くぶんでん",
+        "acceptedAnswers": [
+          "口分田",
+          "くぶんでん"
+        ],
+        "shortMeaning": "班田収授法で6歳以上の人々に国から貸し与えられた田",
+        "clueJa": "死ぬと国に返した、公地公民のしくみで配られた田",
+        "whyItMattersJa": "人々から租などの税を確実に集めるためだったが、不足すると私有地を認める原因になった。",
+        "clozeSentenceJa": "班田収授法によって6歳以上の人々に国から貸し与えられ、死後に返した田を_____という。",
+        "yearOrRegion": "奈良時代・7〜8世紀"
+      },
+      {
+        "id": "hist-nara:5",
+        "sceneId": "hist-nara",
+        "subject": "history",
+        "term": "墾田永年私財法",
+        "reading": "こんでんえいねんしざいほう",
+        "acceptedAnswers": [
+          "墾田永年私財法",
+          "こんでんえいねんしざいほう"
+        ],
+        "shortMeaning": "新しく開墾した土地を永久に自分のものにできる法令",
+        "clueJa": "苦労して耕した田をずっと自分の土地にできた743年の法",
+        "whyItMattersJa": "貴族や寺社が大きな私有地（荘園）を広げるきっかけとなり、公地公民のしくみがくずれた。",
+        "clozeSentenceJa": "口分田の不足を補うため、743年に開墾地の永久私有を認めて出された法令を_____という。",
+        "yearOrRegion": "743年・奈良"
+      },
+      {
+        "id": "hist-nara:6",
+        "sceneId": "hist-nara",
+        "subject": "history",
+        "term": "聖武天皇",
+        "reading": "しょうむてんのう",
+        "acceptedAnswers": [
+          "聖武天皇",
+          "しょうむてんのう"
+        ],
+        "shortMeaning": "仏教で国を守るため東大寺の大仏をつくらせた天皇",
+        "clueJa": "全国に国分寺を建て、奈良の巨大な大仏づくりを命じた",
+        "whyItMattersJa": "災害や疫病への不安を仏教でしずめようとし、東大寺の大仏や天平文化を生み出す原動力になった。",
+        "clozeSentenceJa": "仏教の力で国を守ろうと国分寺や東大寺の大仏づくりを進めた奈良時代の天皇を_____という。",
+        "yearOrRegion": "743年ごろ・奈良"
+      },
+      {
+        "id": "hist-nara:7",
+        "sceneId": "hist-nara",
+        "subject": "history",
+        "term": "鑑真",
+        "reading": "がんじん",
+        "acceptedAnswers": [
+          "鑑真",
+          "がんじん"
+        ],
+        "shortMeaning": "失明を乗り越えて唐から来日し仏教の戒律を伝えた僧",
+        "clueJa": "5度の渡航失敗にも負けず来日し唐招提寺を建てた僧",
+        "whyItMattersJa": "日本に正しい仏教のルールを広め、医療の知識も伝えるなど奈良時代の文化を大きく高めた。",
+        "clozeSentenceJa": "日本からの招きに応じ、5度の失敗や失明を越えて唐から来日し唐招提寺を建てた僧を_____という。",
+        "yearOrRegion": "753年・奈良"
+      },
+      {
+        "id": "hist-nara:8",
+        "sceneId": "hist-nara",
+        "subject": "history",
+        "term": "万葉集",
+        "reading": "まんようしゅう",
+        "acceptedAnswers": [
+          "万葉集",
+          "まんようしゅう"
+        ],
+        "shortMeaning": "天皇から農民までの歌を収めた日本最古の和歌集",
+        "clueJa": "防人や農民の歌も漢字の音・訓を借りて記された和歌集",
+        "whyItMattersJa": "さまざまな身分の人の思いが歌に残り、国際色豊かな宝物を納めた正倉院とともに天平文化を伝える。",
+        "clozeSentenceJa": "奈良時代にまとめられた、天皇や貴族だけでなく防人や農民の歌も載る日本最古の和歌集を_____という。",
+        "yearOrRegion": "8世紀後半・奈良"
+      }
+    ]
+  },
+  {
+    "id": "hist-heian",
+    "subject": "history",
+    "subCategory": "古代",
+    "levelLabel": "小6〜中1",
+    "eraOrRegion": "平安時代",
+    "titleJa": "平安京の貴族と国風文化",
+    "descriptionJa": "みやびな貴族の暮らしと国風文化、そして武士の台頭へと移り変わる平安時代を学ぼう！",
+    "imagePath": "/scenes/hist-classical.jpg",
+    "storyJa": "794年、桓武天皇は仏教勢力から離れて新しい政治を行うため、今の京都に平安京を造って都を移しました。その後、894年に菅原道真の提案で遣唐使の廃止が決まると、日本の風土に合った国風文化が育ち、漢字から生まれたかな文字によって紫式部の源氏物語や清少納言の枕草子など名作が書かれました。政治では藤原道長が摂関政治で全盛期を築きましたが、やがて地方で力を付けた武士が都の争いを制して台頭します。こうして12世紀後半には平清盛が武士として初めて太政大臣になり、日宋貿易で豊かな富を築いて武士の時代への扉を開きました。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "桓武天皇が平安京へ都を移し、894年の遣唐使の廃止によって中国中心から日本独自の文化へと向かった。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "藤原道長の摂関政治が栄えるなか、かな文字を使った国風文化が開き、源氏物語や枕草子が書かれた。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "貴族政治が衰えると武士が力を伸ばし、平清盛が日宋貿易を進めて武士が政治を動かす時代へつながった。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-heian:1",
+        "sceneId": "hist-heian",
+        "subject": "history",
+        "term": "桓武天皇",
+        "reading": "かんむてんのう",
+        "acceptedAnswers": [
+          "桓武天皇",
+          "かんむてんのう"
+        ],
+        "shortMeaning": "794年に平安京へ都を移し新しい政治を進めた天皇",
+        "clueJa": "「鳴くよウグイス」794年に京都へ遷都した天皇",
+        "whyItMattersJa": "奈良の仏教勢力から離れて政治を立て直し、その後約400年続く平安時代を切り開いた。",
+        "clozeSentenceJa": "794年に都を京都の平安京へ移し、東北地方への支配も広げて新しい政治を進めた天皇を_____という。",
+        "yearOrRegion": "794年・平安"
+      },
+      {
+        "id": "hist-heian:2",
+        "sceneId": "hist-heian",
+        "subject": "history",
+        "term": "藤原道長",
+        "reading": "ふじわらのみちなが",
+        "acceptedAnswers": [
+          "藤原道長",
+          "ふじわらのみちなが"
+        ],
+        "shortMeaning": "摂関政治で最も栄え、強い権力をにぎった平安の貴族",
+        "clueJa": "娘を天皇のきさきにし「この世をば」と詠んだ貴族",
+        "whyItMattersJa": "摂政や関白として天皇に代わって政治を動かし、みやびな貴族文化が栄える頂点をつくった。",
+        "clozeSentenceJa": "娘を天皇のきさきにして外祖父となり、摂関政治の全盛期を築いた貴族を_____という。",
+        "yearOrRegion": "11世紀はじめ・平安"
+      },
+      {
+        "id": "hist-heian:3",
+        "sceneId": "hist-heian",
+        "subject": "history",
+        "term": "遣唐使の廃止",
+        "reading": "けんとうしのはいし",
+        "acceptedAnswers": [
+          "遣唐使の廃止",
+          "けんとうしのはいし",
+          "遣唐使の停止",
+          "けんとうしのていし"
+        ],
+        "shortMeaning": "894年に菅原道真の提案で唐への使節派遣をやめたこと",
+        "clueJa": "唐の衰えと航海の危険を理由に894年に決まった出来事",
+        "whyItMattersJa": "中国からの直接の輸入が減ったことで、日本の生活や季節感に合う国風文化が花開いた。",
+        "clozeSentenceJa": "894年、唐の衰えを理由に菅原道真の意見で決められた出来事を_____という。",
+        "yearOrRegion": "894年・平安"
+      },
+      {
+        "id": "hist-heian:4",
+        "sceneId": "hist-heian",
+        "subject": "history",
+        "term": "国風文化",
+        "reading": "こくふうぶんか",
+        "acceptedAnswers": [
+          "国風文化",
+          "こくふうぶんか"
+        ],
+        "shortMeaning": "日本の気候や暮らしに合わせて育った平安時代の貴族文化",
+        "clueJa": "寝殿造や十二単、やまと絵など日本らしさが光る文化",
+        "whyItMattersJa": "かな文字の文学や和風の住まい・服装が整い、今につながる日本文化の土台がつくられた。",
+        "clozeSentenceJa": "遣唐使の停止後、平安貴族の間で日本の風土や感性に合うように発展した文化を_____という。",
+        "yearOrRegion": "10〜11世紀・平安"
+      },
+      {
+        "id": "hist-heian:5",
+        "sceneId": "hist-heian",
+        "subject": "history",
+        "term": "かな文字",
+        "reading": "かなもじ",
+        "acceptedAnswers": [
+          "かな文字",
+          "かなもじ",
+          "仮名文字"
+        ],
+        "shortMeaning": "漢字をもとにして作られた、日本語の音を表す文字",
+        "clueJa": "平仮名や片仮名のように話し言葉を書きやすくした文字",
+        "whyItMattersJa": "日本語の感情や季節のうつろいを自由に書けるようになり、すぐれた物語や日記が生まれた。",
+        "clozeSentenceJa": "漢字を変形したり一部をとったりして作られ、平仮名や片仮名として広まった文字を_____という。",
+        "yearOrRegion": "9〜10世紀・平安"
+      },
+      {
+        "id": "hist-heian:6",
+        "sceneId": "hist-heian",
+        "subject": "history",
+        "term": "源氏物語",
+        "reading": "げんじものがたり",
+        "acceptedAnswers": [
+          "源氏物語",
+          "げんじものがたり"
+        ],
+        "shortMeaning": "紫式部が平安貴族の恋や生き方を描いた長編小説",
+        "clueJa": "光源氏を主人公に、紫式部がかなでつづった長編物語",
+        "whyItMattersJa": "かな文字による日本文学の最高峰として世界でも高く評価され、後の文学にも大きな影響を与えた。",
+        "clozeSentenceJa": "平安時代中期に紫式部がかな文字で書き、光源氏を主人公にした長編小説を_____という。",
+        "yearOrRegion": "11世紀はじめ・平安"
+      },
+      {
+        "id": "hist-heian:7",
+        "sceneId": "hist-heian",
+        "subject": "history",
+        "term": "枕草子",
+        "reading": "まくらのそうし",
+        "acceptedAnswers": [
+          "枕草子",
+          "まくらのそうし"
+        ],
+        "shortMeaning": "清少納言が四季や宮中の暮らしをつづった随筆",
+        "clueJa": "「春はあけぼの」で始まる、清少納言のするどい随筆",
+        "whyItMattersJa": "日本らしい季節の美意識を生き生きと伝え、源氏物語と並んで国風文化を代表する作品になった。",
+        "clozeSentenceJa": "「春はあけぼの」で始まり、清少納言が四季の美しさや宮中のようすを書いた随筆を_____という。",
+        "yearOrRegion": "1000年ごろ・平安"
+      },
+      {
+        "id": "hist-heian:8",
+        "sceneId": "hist-heian",
+        "subject": "history",
+        "term": "平清盛",
+        "reading": "たいらのきよもり",
+        "acceptedAnswers": [
+          "平清盛",
+          "たいらのきよもり"
+        ],
+        "shortMeaning": "武士で初めて太政大臣になり日宋貿易を進めた人物",
+        "clueJa": "神戸の港を整備して宋との貿易で栄えた平氏の棟梁",
+        "whyItMattersJa": "貴族中心の政治を終わらせ、日宋貿易の富や武士の力によって次の武家政権への道を開いた。",
+        "clozeSentenceJa": "武士として初めて太政大臣になり、大輪田泊を整備して日宋貿易に力を入れた人物を_____という。",
+        "yearOrRegion": "1167年ごろ・平安"
+      }
+    ]
+  },
+  {
+    "id": "hist-kamakura",
+    "subject": "history",
+    "subCategory": "中世",
+    "levelLabel": "小6〜中2",
+    "eraOrRegion": "鎌倉時代",
+    "titleJa": "武士の世の始まり！鎌倉幕府と元寇",
+    "descriptionJa": "武士が政治を動かし始めた鎌倉時代のしくみと、国を守った戦いを楽しく学ぼう！",
+    "imagePath": "/scenes/hist-samurai.jpg",
+    "storyJa": "平氏を倒した源頼朝は征夷大将軍に任命され、全国に守護と地頭を置いて御恩と奉公の主従関係で武士をまとめました。頼朝の死後に起きた承久の乱で幕府が勝利すると、執権の北条泰時は武士のルールをまとめた御成敗式目を定め、政治を安定させました。しかし、元寇の文永・弘安の役では御家人たちが命がけで戦ったものの新しい領地を得られず、幕府への不満が高まりました。一方で、不安な世の中で親鸞や道元らが広めた鎌倉仏教が人々の心に広がり、農業では二毛作と定期市が各地のくらしを豊かにしました。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "源頼朝が守護と地頭を置き、御恩と奉公で武士の政権を築く"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "承久の乱を経て御成敗式目が作られ、元寇や鎌倉仏教、二毛作と定期市が広がる"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "元寇後の恩賞不足で御家人の生活が苦しくなり、幕府の力が弱まっていく"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-kamakura:1",
+        "sceneId": "hist-kamakura",
+        "subject": "history",
+        "term": "源頼朝",
+        "reading": "みなもとのよりとも",
+        "acceptedAnswers": [
+          "源頼朝",
+          "みなもとのよりとも",
+          "頼朝",
+          "よりとも"
+        ],
+        "shortMeaning": "征夷大将軍となり鎌倉幕府を開いた武士",
+        "clueJa": "白い馬にまたがり鎌倉で武士を率いた初代将軍",
+        "whyItMattersJa": "貴族中心の政治から武士が国を治める時代への大きな転換点になった。",
+        "clozeSentenceJa": "平氏を倒した_____は、1192年に征夷大将軍に任命されて鎌倉幕府を確立しました。",
+        "yearOrRegion": "1192年・鎌倉"
+      },
+      {
+        "id": "hist-kamakura:2",
+        "sceneId": "hist-kamakura",
+        "subject": "history",
+        "term": "守護と地頭",
+        "reading": "しゅごとじとう",
+        "acceptedAnswers": [
+          "守護と地頭",
+          "しゅごとじとう",
+          "守護・地頭"
+        ],
+        "shortMeaning": "国ごとに置かれた軍事・警察と税の役職",
+        "clueJa": "治安を守る役と年貢を取り立てる役のペア",
+        "whyItMattersJa": "朝廷の支配下にあった地方の土地にも幕府の支配力を広げることができた。",
+        "clozeSentenceJa": "源頼朝は1185年に朝廷から許可を得て、全国に_____を置いて支配を広げました。",
+        "yearOrRegion": "1185年・鎌倉"
+      },
+      {
+        "id": "hist-kamakura:3",
+        "sceneId": "hist-kamakura",
+        "subject": "history",
+        "term": "御恩と奉公",
+        "reading": "ごおんとほうこう",
+        "acceptedAnswers": [
+          "御恩と奉公",
+          "ごおんとほうこう",
+          "御恩・奉公"
+        ],
+        "shortMeaning": "将軍が土地を保障し御家人が戦う主従関係",
+        "clueJa": "土地の権利をもらう代わりに命がけで忠誠を尽くす",
+        "whyItMattersJa": "土地を通じた固い信頼で武士団がまとまり、幕府の強い軍事力を支えた。",
+        "clozeSentenceJa": "将軍と御家人は、領地の保護と軍役を約束し合う_____というきずなで結ばれていました。",
+        "yearOrRegion": "鎌倉時代"
+      },
+      {
+        "id": "hist-kamakura:4",
+        "sceneId": "hist-kamakura",
+        "subject": "history",
+        "term": "承久の乱",
+        "reading": "じょうきゅうのらん",
+        "acceptedAnswers": [
+          "承久の乱",
+          "じょうきゅうのらん"
+        ],
+        "shortMeaning": "後鳥羽上皇が幕府を倒そうとして敗れた戦い",
+        "clueJa": "京都の上皇が兵を挙げ、北条政子の演説で幕府が勝つ",
+        "whyItMattersJa": "朝廷に対する幕府の優位が決定的になり、京都に六波羅探題が置かれた。",
+        "clozeSentenceJa": "1221年の_____に勝利した鎌倉幕府は、朝廷を監視するため六波羅探題を置きました。",
+        "yearOrRegion": "1221年・京都〜鎌倉"
+      },
+      {
+        "id": "hist-kamakura:5",
+        "sceneId": "hist-kamakura",
+        "subject": "history",
+        "term": "御成敗式目",
+        "reading": "ごせいばいしきもく",
+        "acceptedAnswers": [
+          "御成敗式目",
+          "ごせいばいしきもく",
+          "貞永式目",
+          "じょうえいしきもく"
+        ],
+        "shortMeaning": "北条泰時が定めた最初の武家法",
+        "clueJa": "武士の社会で争いを公平にさばくための51か条",
+        "whyItMattersJa": "慣習や道理にもとづく裁判の基準ができ、江戸時代まで武士の法の手本となった。",
+        "clozeSentenceJa": "執権の北条泰時は、武士の道理や慣習をもとに裁判の基準となる_____を制定しました。",
+        "yearOrRegion": "1232年・鎌倉"
+      },
+      {
+        "id": "hist-kamakura:6",
+        "sceneId": "hist-kamakura",
+        "subject": "history",
+        "term": "元寇",
+        "reading": "げんこう",
+        "acceptedAnswers": [
+          "元寇",
+          "げんこう",
+          "文永・弘安の役",
+          "ぶんえいこうあんのえき"
+        ],
+        "shortMeaning": "元と高麗の連合軍が日本に攻めてきた戦い",
+        "clueJa": "博多湾に石築地を築き、暴風雨にも助けられた防衛戦",
+        "whyItMattersJa": "防衛には成功したが御家人に十分な恩賞を出せず、幕府の信頼が揺らいだ。",
+        "clozeSentenceJa": "文永の役と弘安の役の2度にわたり、大帝国が日本へ攻め寄せた戦いを_____といいます。",
+        "yearOrRegion": "1274年・1281年・九州北部"
+      },
+      {
+        "id": "hist-kamakura:7",
+        "sceneId": "hist-kamakura",
+        "subject": "history",
+        "term": "鎌倉仏教",
+        "reading": "かまくらぶっきょう",
+        "acceptedAnswers": [
+          "鎌倉仏教",
+          "かまくらぶっきょう",
+          "鎌倉新仏教"
+        ],
+        "shortMeaning": "親鸞や道元らが庶民や武士に広げた新しい教え",
+        "clueJa": "難しい修行だけでなく、念仏や座禅で救われると説く",
+        "whyItMattersJa": "戦乱や災害が続く中、わかりやすい教えが武士や農民の心の支えになった。",
+        "clozeSentenceJa": "法然・親鸞・日蓮・道元らによって武士や民衆に広まった新しい仏教を_____といいます。",
+        "yearOrRegion": "12〜13世紀・全国"
+      },
+      {
+        "id": "hist-kamakura:8",
+        "sceneId": "hist-kamakura",
+        "subject": "history",
+        "term": "二毛作と定期市",
+        "reading": "にもうさくとていきいち",
+        "acceptedAnswers": [
+          "二毛作と定期市",
+          "にもうさくとていきいち",
+          "二毛作・定期市",
+          "二毛作"
+        ],
+        "shortMeaning": "年に2度の作物づくりと決まった日に開く市",
+        "clueJa": "米と麦を同じ田で育て、月に数回品物を売り買いする",
+        "whyItMattersJa": "農業の生産力が上がって余った作物が売買され、商業や貨幣経済が発展した。",
+        "clozeSentenceJa": "鎌倉時代には農業や商業が発達し、米と麦を同じ田で作る工夫や月に数回開かれる取引の場である_____が広がりました。",
+        "yearOrRegion": "鎌倉時代・西日本中心"
+      }
+    ]
+  },
+  {
+    "id": "hist-muromachi",
+    "subject": "history",
+    "subCategory": "中世",
+    "levelLabel": "小6〜中2",
+    "eraOrRegion": "室町時代",
+    "titleJa": "室町幕府の文化と下剋上の波",
+    "descriptionJa": "華やかな文化が花開いた室町時代から、実力で成り上がる戦国の世への流れを探ろう！",
+    "imagePath": "/scenes/hist-samurai.jpg",
+    "storyJa": "鎌倉幕府を倒した後に室町幕府を開いた足利尊氏のあと、3代将軍の足利義満は南北朝を統一し、金閣に代表される北山文化を栄えさせました。義満は明との勘合貿易も始めて幕府の財政をうるおし、一方では座と馬借が活躍して各地の商業や交通が活発になりました。しかし8代将軍の足利義政は銀閣など東山文化を育てたものの政治の混乱をおさえられず、将軍のあとつぎ争いから応仁の乱が起きてしまいます。長い戦いで幕府の力が弱まると、借金の帳消しを求める土一揆が広がり、実力のある下の者が上の者を倒す下剋上の戦国時代へと移っていきました。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "足利尊氏が室町幕府を開き、足利義満が南北朝統一と勘合貿易で全盛期を築く"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "北山・東山文化や座と馬借が発展する一方、足利義政の時代に応仁の乱が起きる"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "幕府の権威が落ちて土一揆が多発し、下剋上の風潮から戦国時代へ突入する"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-muromachi:1",
+        "sceneId": "hist-muromachi",
+        "subject": "history",
+        "term": "足利尊氏",
+        "reading": "あしかがたかうじ",
+        "acceptedAnswers": [
+          "足利尊氏",
+          "あしかがたかうじ",
+          "尊氏",
+          "たかうじ"
+        ],
+        "shortMeaning": "京都に室町幕府を開いた初代将軍",
+        "clueJa": "後醍醐天皇と対立し、京都で武士の政権を始めた",
+        "whyItMattersJa": "朝廷のある京都に幕府を置いたことで、武家文化と公家文化が交わり始めた。",
+        "clozeSentenceJa": "鎌倉幕府を倒すのに活躍した_____は、1338年に征夷大将軍となり室町幕府を開きました。",
+        "yearOrRegion": "1338年・京都"
+      },
+      {
+        "id": "hist-muromachi:2",
+        "sceneId": "hist-muromachi",
+        "subject": "history",
+        "term": "足利義満",
+        "reading": "あしかがよしみつ",
+        "acceptedAnswers": [
+          "足利義満",
+          "あしかがよしみつ",
+          "義満",
+          "よしみつ"
+        ],
+        "shortMeaning": "南北朝を統一し金閣を建てた3代将軍",
+        "clueJa": "黄金に輝く3階建ての建物と北山文化の中心人物",
+        "whyItMattersJa": "半世紀以上続いた南北朝の分裂を終わらせ、幕府の力を最も高めた。",
+        "clozeSentenceJa": "室町幕府の3代将軍_____は、1392年に南北朝を統一し、京都に金閣を建てて北山文化を栄えさせました。",
+        "yearOrRegion": "1392年ごろ・京都"
+      },
+      {
+        "id": "hist-muromachi:3",
+        "sceneId": "hist-muromachi",
+        "subject": "history",
+        "term": "勘合貿易",
+        "reading": "かんごうぼうえき",
+        "acceptedAnswers": [
+          "勘合貿易",
+          "かんごうぼうえき",
+          "日明貿易",
+          "にちみんぼうえき"
+        ],
+        "shortMeaning": "明と室町幕府が合札を使って行った貿易",
+        "clueJa": "海賊と区別するため割符の証明書を持ち寄って交易",
+        "whyItMattersJa": "銅銭や生糸が日本に入り、国内の商業や文化が発展するきっかけになった。",
+        "clozeSentenceJa": "足利義満は倭寇と区別する合い札を用いて、明との間で_____を始めました。",
+        "yearOrRegion": "1404年〜・日本と明"
+      },
+      {
+        "id": "hist-muromachi:4",
+        "sceneId": "hist-muromachi",
+        "subject": "history",
+        "term": "足利義政",
+        "reading": "あしかがよしまさ",
+        "acceptedAnswers": [
+          "足利義政",
+          "あしかがよしまさ",
+          "義政",
+          "よしまさ"
+        ],
+        "shortMeaning": "銀閣を建て東山文化を育てた8代将軍",
+        "clueJa": "わび・さびを大切にする東山文化を好んだ将軍",
+        "whyItMattersJa": "政治の混乱の中で生まれた東山文化は、茶の湯や生け花など今の日本文化のもとになった。",
+        "clozeSentenceJa": "室町幕府の8代将軍_____は、政治よりも文化に力を注ぎ、銀閣を建てて東山文化を生み出しました。",
+        "yearOrRegion": "15世紀後半・京都"
+      },
+      {
+        "id": "hist-muromachi:5",
+        "sceneId": "hist-muromachi",
+        "subject": "history",
+        "term": "応仁の乱",
+        "reading": "おうにんのらん",
+        "acceptedAnswers": [
+          "応仁の乱",
+          "おうにんのらん"
+        ],
+        "shortMeaning": "将軍のあとつぎ争いから起きた11年間の大乱",
+        "clueJa": "京都のまちが焼け野原になり、全国へ戦いが広がる",
+        "whyItMattersJa": "幕府や守護大名の権威が大きく低下し、戦国時代が始まる直接のきっかけになった。",
+        "clozeSentenceJa": "1467年に将軍や管領の後継者争いから始まった_____は、約11年も続き京都を荒廃させました。",
+        "yearOrRegion": "1467〜1477年・京都"
+      },
+      {
+        "id": "hist-muromachi:6",
+        "sceneId": "hist-muromachi",
+        "subject": "history",
+        "term": "下剋上",
+        "reading": "げこくじょう",
+        "acceptedAnswers": [
+          "下剋上",
+          "げこくじょう",
+          "下克上"
+        ],
+        "shortMeaning": "下の立場の者が実力で上の者を倒すこと",
+        "clueJa": "身分や家柄ではなく実力で主君を追い落とす風潮",
+        "whyItMattersJa": "古い支配のしくみがくずれ、各地で戦国大名が自分の国を治めるようになった。",
+        "clozeSentenceJa": "応仁の乱のあと、実力のある下の者が上の者を倒して地位をうばう_____の風潮が全国に広がりました。",
+        "yearOrRegion": "15世紀末〜戦国時代"
+      },
+      {
+        "id": "hist-muromachi:7",
+        "sceneId": "hist-muromachi",
+        "subject": "history",
+        "term": "土一揆",
+        "reading": "つちいっき",
+        "acceptedAnswers": [
+          "土一揆",
+          "つちいっき",
+          "徳政一揆",
+          "とくせいいっき",
+          "正長の土一揆"
+        ],
+        "shortMeaning": "農民や馬借が借金の帳消しを求めて起こした争い",
+        "clueJa": "苦しい農民たちが団結して「徳政令を出せ」と迫る",
+        "whyItMattersJa": "村の自治組織である惣が育ち、民衆が力を合わせて幕府や領主に立ち向かった。",
+        "clozeSentenceJa": "正長の年などに、農民や運送業者が団結して徳政令を要求し、土倉や酒屋を襲った動きを_____といいます。",
+        "yearOrRegion": "1428年〜・畿内中心"
+      },
+      {
+        "id": "hist-muromachi:8",
+        "sceneId": "hist-muromachi",
+        "subject": "history",
+        "term": "座と馬借",
+        "reading": "ざとばしゃく",
+        "acceptedAnswers": [
+          "座と馬借",
+          "ざとばしゃく",
+          "座・馬借"
+        ],
+        "shortMeaning": "商工業者の同業者組合と、馬で荷を運ぶ人々",
+        "clueJa": "販売を独占するグループと、荷物輸送のプロ集団",
+        "whyItMattersJa": "商品の流通が活発になって都市が栄え、運送業者は一揆でも大きな力を発揮した。",
+        "clozeSentenceJa": "室町時代には、寺社や公家の保護を受けて営業を独占した組織と、物資を運んだ運送業者である_____が活躍しました。",
+        "yearOrRegion": "室町時代・京都・近江など"
+      }
+    ]
+  },
+  {
+    "id": "hist-sengoku-azuchi",
+    "subject": "history",
+    "subCategory": "中世〜近世",
+    "levelLabel": "小6〜中2",
+    "eraOrRegion": "戦国・安土桃山時代",
+    "titleJa": "戦国の三英傑と天下統一",
+    "descriptionJa": "戦国の世を勝ちぬき、日本がひとつにまとまるまでの大ドラマをたどろう！",
+    "imagePath": "/scenes/hist-samurai.jpg",
+    "storyJa": "1543年の種子島への鉄砲伝来と、1549年のフランシスコ・ザビエルによるキリスト教伝来をきっかけに、日本の戦いや貿易は大きく変化した。鉄砲をいち早く戦いに取り入れた織田信長は、楽市・楽座で商業を自由にして財力を高め、天下統一への道を開いた。信長の後を継いだ豊臣秀吉は、全国統一を果たすと、太閤検地と刀狩を行って武士と農民の身分を分け、安定した支配の土台をつくった。こうした力の集まりを背景に、姫路城の豪華さと千利休のわび茶に代表される力強い桃山文化が花開いた。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "種子島への鉄砲伝来とザビエルの来日をきっかけに、戦術や南蛮貿易が広がり戦国大名の力関係が変わった。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "織田信長が楽市・楽座で経済を活性化し、続く豊臣秀吉が天下統一を成し遂げて太閤検地と刀狩を進めた。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "武士と農民の身分が分かれて世が安定し、千利休の茶の湯や姫路城などの力強い桃山文化が栄えた。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-sengoku-azuchi:1",
+        "sceneId": "hist-sengoku-azuchi",
+        "subject": "history",
+        "term": "鉄砲伝来",
+        "reading": "てっぽうでんらい",
+        "acceptedAnswers": [
+          "鉄砲伝来",
+          "てっぽうでんらい",
+          "鉄砲の伝来",
+          "てっぽうのでんらい"
+        ],
+        "shortMeaning": "種子島にポルトガル人が火縄銃を伝えたこと",
+        "clueJa": "1543年、南の島に船で届いた新しい武器",
+        "whyItMattersJa": "集団で撃つ新しい戦い方が広まり、城の造りや天下統一のスピードを大きく変えた。",
+        "clozeSentenceJa": "1543年、種子島に漂着したポルトガル人が新しい武器をもたらした出来事を_____という。",
+        "yearOrRegion": "1543年・戦国時代"
+      },
+      {
+        "id": "hist-sengoku-azuchi:2",
+        "sceneId": "hist-sengoku-azuchi",
+        "subject": "history",
+        "term": "フランシスコ・ザビエル",
+        "reading": "ふらんしすこざびえる",
+        "acceptedAnswers": [
+          "フランシスコ・ザビエル",
+          "ふらんしすこざびえる",
+          "ザビエル",
+          "ざびえる"
+        ],
+        "shortMeaning": "日本に初めてキリスト教を伝えた宣教師",
+        "clueJa": "1549年に鹿児島へ上陸し、教義を広めた宣教師",
+        "whyItMattersJa": "キリスト教とともにヨーロッパの学問や文化が伝わり、南蛮貿易が盛んになるきっかけとなった。",
+        "clozeSentenceJa": "1549年、鹿児島に上陸して日本に初めてキリスト教を伝えたイエズス会の宣教師は_____である。",
+        "yearOrRegion": "1549年・戦国時代"
+      },
+      {
+        "id": "hist-sengoku-azuchi:3",
+        "sceneId": "hist-sengoku-azuchi",
+        "subject": "history",
+        "term": "織田信長",
+        "reading": "おだのぶなが",
+        "acceptedAnswers": [
+          "織田信長",
+          "おだのぶなが",
+          "信長",
+          "のぶなが"
+        ],
+        "shortMeaning": "鉄砲を活かし天下統一へ道を開いた戦国大名",
+        "clueJa": "長篠の戦いや安土城で知られる尾張の武将",
+        "whyItMattersJa": "古い決まりを打ち破って経済や軍事を新しくし、バラバラだった日本をまとめる土台を築いた。",
+        "clozeSentenceJa": "長篠の戦いで鉄砲を活用し、室町幕府を滅ぼして天下統一へ突き進んだ戦国大名は_____である。",
+        "yearOrRegion": "1570年代・安土桃山"
+      },
+      {
+        "id": "hist-sengoku-azuchi:4",
+        "sceneId": "hist-sengoku-azuchi",
+        "subject": "history",
+        "term": "楽市・楽座",
+        "reading": "らくいちらくざ",
+        "acceptedAnswers": [
+          "楽市・楽座",
+          "らくいちらくざ",
+          "楽市楽座",
+          "らくいち・らくざ"
+        ],
+        "shortMeaning": "市場の税や同業組合の独占をなくした商業政策",
+        "clueJa": "だれでも自由にお店を開ける城下町のルール",
+        "whyItMattersJa": "商売の自由を認めることで多くの人と物が城下町に集まり、大名の豊かな財源になった。",
+        "clozeSentenceJa": "織田信長は、城下町で市場の税を免除し、商人の独占をなくす_____を行って商業を盛んにした。",
+        "yearOrRegion": "1577年ごろ・安土桃山"
+      },
+      {
+        "id": "hist-sengoku-azuchi:5",
+        "sceneId": "hist-sengoku-azuchi",
+        "subject": "history",
+        "term": "豊臣秀吉",
+        "reading": "とよとみひでよし",
+        "acceptedAnswers": [
+          "豊臣秀吉",
+          "とよとみひでよし",
+          "秀吉",
+          "ひでよし"
+        ],
+        "shortMeaning": "信長の後を継ぎ全国を統一した天下人",
+        "clueJa": "大坂城を築き、ついに全国をまとめた人物",
+        "whyItMattersJa": "約100年続いた戦乱を終わらせ、検地や身分制度の改革によって次の時代への道をつくった。",
+        "clozeSentenceJa": "本能寺の変の後に明智光秀を倒し、1590年に全国統一を成し遂げた人物は_____である。",
+        "yearOrRegion": "1590年・安土桃山"
+      },
+      {
+        "id": "hist-sengoku-azuchi:6",
+        "sceneId": "hist-sengoku-azuchi",
+        "subject": "history",
+        "term": "太閤検地",
+        "reading": "たいこうけんち",
+        "acceptedAnswers": [
+          "太閤検地",
+          "たいこうけんち",
+          "検地",
+          "けんち"
+        ],
+        "shortMeaning": "全国統一の基準で田畑の面積や収穫量を測った調査",
+        "clueJa": "同じものさしとますで田畑を測り直した大調査",
+        "whyItMattersJa": "土地の収穫量を米の量で正しく測り、年貢を確実に集める仕組みを整えた。",
+        "clozeSentenceJa": "豊臣秀吉が全国で同じ基準のますやものさしを使い、田畑の広さと収穫量を調べた政策を_____という。",
+        "yearOrRegion": "1582年〜・安土桃山"
+      },
+      {
+        "id": "hist-sengoku-azuchi:7",
+        "sceneId": "hist-sengoku-azuchi",
+        "subject": "history",
+        "term": "刀狩",
+        "reading": "かたながり",
+        "acceptedAnswers": [
+          "刀狩",
+          "かたながり",
+          "刀狩り",
+          "刀狩令"
+        ],
+        "shortMeaning": "農民から武器を取り上げて一揆を防いだ政策",
+        "clueJa": "農民の武器を集めて大仏のくぎに変えた命令",
+        "whyItMattersJa": "武器を持つ武士と農業に専念する農民の身分を分ける兵農分離が進み、一揆が減った。",
+        "clozeSentenceJa": "豊臣秀吉が農民から武器を取り上げて反乱を防ぎ、武士と農民の区別をはっきりさせた政策を_____という。",
+        "yearOrRegion": "1588年・安土桃山"
+      },
+      {
+        "id": "hist-sengoku-azuchi:8",
+        "sceneId": "hist-sengoku-azuchi",
+        "subject": "history",
+        "term": "桃山文化",
+        "reading": "ももやまぶんか",
+        "acceptedAnswers": [
+          "桃山文化",
+          "ももやまぶんか",
+          "安土桃山文化",
+          "あづちももやまぶんか"
+        ],
+        "shortMeaning": "織田・豊臣時代の豪華で力強い文化",
+        "clueJa": "白いお城や金のふすま絵と、静かな茶の湯の時代",
+        "whyItMattersJa": "権力者の豪華な好みと千利休のわび茶が並び立ち、現代に続く日本文化の象徴を生んだ。",
+        "clozeSentenceJa": "白鷺城とも呼ばれる姫路城や狩野永徳の障壁画、千利休の茶の湯などに代表される文化を_____という。",
+        "yearOrRegion": "16世紀後半・安土桃山"
+      }
+    ]
+  },
+  {
+    "id": "hist-edo-politics",
+    "subject": "history",
+    "subCategory": "近世",
+    "levelLabel": "小6〜中2",
+    "eraOrRegion": "江戸時代前期",
+    "titleJa": "江戸幕府のしくみと鎖国の時代",
+    "descriptionJa": "約260年も続いた江戸の平和な世の中を支えた、巧みな政治と町人文化を探ろう！",
+    "imagePath": "/scenes/hist-modern.jpg",
+    "storyJa": "1600年の関ヶ原の戦いに勝利した徳川家康は、江戸に幕府を開いて大名に領地を治めさせる幕藩体制を整えた。幕府は武家諸法度と参勤交代で大名の反乱を防ぎ、農村でも五人組をつくらせて年貢の納入や暮らしを監視した。さらに、キリスト教の広がりを防ぐため鎖国を進め、ヨーロッパとの貿易は長崎の出島でのオランダとのみに限った。こうした長い平和と経済の発展の中で、松尾芭蕉の俳諧や近松門左衛門の人形浄瑠璃など、町人が主役の元禄文化が栄えた。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "徳川家康が関ヶ原の戦いに勝って江戸幕府を開き、将軍と大名が全国を治める幕藩体制をスタートさせた。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "幕府は武家諸法度と参勤交代や五人組で国内を統制し、キリスト教禁止のために鎖国を行って貿易を出島などに限った。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "約260年続く平和の中で商業や都市が発展し、松尾芭蕉や近松門左衛門らが活躍する元禄文化が生まれた。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-edo-politics:1",
+        "sceneId": "hist-edo-politics",
+        "subject": "history",
+        "term": "関ヶ原の戦い",
+        "reading": "せきがはらのたたかい",
+        "acceptedAnswers": [
+          "関ヶ原の戦い",
+          "せきがはらのたたかい",
+          "関ケ原の戦い"
+        ],
+        "shortMeaning": "徳川家康が石田三成を破り天下を取った決戦",
+        "clueJa": "1600年、岐阜県で東軍と西軍がぶつかった大決戦",
+        "whyItMattersJa": "この勝利で全国の勢力図が塗り替わり、徳川氏が日本を治める江戸時代が始まる決定打となった。",
+        "clozeSentenceJa": "1600年、東軍の徳川家康と西軍の石田三成が天下を争い、家康が勝利した大きな合戦を_____という。",
+        "yearOrRegion": "1600年・安土桃山"
+      },
+      {
+        "id": "hist-edo-politics:2",
+        "sceneId": "hist-edo-politics",
+        "subject": "history",
+        "term": "徳川家康",
+        "reading": "とくがわいえやす",
+        "acceptedAnswers": [
+          "徳川家康",
+          "とくがわいえやす",
+          "家康",
+          "いえやす"
+        ],
+        "shortMeaning": "1603年に江戸幕府を開いた初代将軍",
+        "clueJa": "江戸を拠点に、長く続く武士の政治を始めた人物",
+        "whyItMattersJa": "戦乱の世を完全に終わらせ、260年以上続く安定した政治の仕組みを築いた。",
+        "clozeSentenceJa": "1603年に朝廷から征夷大将軍に任命され、江戸に幕府を開いた人物は_____である。",
+        "yearOrRegion": "1603年・江戸時代前期"
+      },
+      {
+        "id": "hist-edo-politics:3",
+        "sceneId": "hist-edo-politics",
+        "subject": "history",
+        "term": "幕藩体制",
+        "reading": "ばくはんたいせい",
+        "acceptedAnswers": [
+          "幕藩体制",
+          "ばくはんたいせい"
+        ],
+        "shortMeaning": "幕府と大名の藩が協力して全国を治める仕組み",
+        "clueJa": "将軍と各地の大名が組んで国を治める仕組み",
+        "whyItMattersJa": "将軍が土地を与える代わりに大名に忠誠を誓わせることで、強い中央の支配を保った。",
+        "clozeSentenceJa": "江戸時代に、将軍を中心とする幕府と各地の大名の藩が結びついて全国を支配した仕組みを_____という。",
+        "yearOrRegion": "17世紀初頭・江戸時代前期"
+      },
+      {
+        "id": "hist-edo-politics:4",
+        "sceneId": "hist-edo-politics",
+        "subject": "history",
+        "term": "武家諸法度と参勤交代",
+        "reading": "ぶけしょはっととさんきんこうたい",
+        "acceptedAnswers": [
+          "武家諸法度と参勤交代",
+          "ぶけしょはっととさんきんこうたい",
+          "武家諸法度・参勤交代"
+        ],
+        "shortMeaning": "大名を取り締まる法と1年おきの江戸住まいの制度",
+        "clueJa": "大名にきびしい決まりと江戸への往復をさせた策",
+        "whyItMattersJa": "大名に多くの旅費や滞在費を使わせることで反乱の力を弱め、交通や街道の発達にもつながった。",
+        "clozeSentenceJa": "江戸幕府は、大名のきまりと1年おきに江戸と領地を行き来させる制度である_____で大名を統制した。",
+        "yearOrRegion": "1615〜1635年・江戸時代前期"
+      },
+      {
+        "id": "hist-edo-politics:5",
+        "sceneId": "hist-edo-politics",
+        "subject": "history",
+        "term": "鎖国",
+        "reading": "さこく",
+        "acceptedAnswers": [
+          "鎖国",
+          "さこく"
+        ],
+        "shortMeaning": "キリスト教を禁じ外国との交流や貿易を限った政策",
+        "clueJa": "日本人の海外行き来を禁じ、貿易を絞った政策",
+        "whyItMattersJa": "外国の宗教による反乱を防ぎ、幕府が貿易の利益を独占する一方で、独自の文化が育つ背景になった。",
+        "clozeSentenceJa": "キリスト教の禁止や貿易の独占を目的に、江戸幕府が1639年ごろまでに完成させた対外政策を_____という。",
+        "yearOrRegion": "1639年完成・江戸時代前期"
+      },
+      {
+        "id": "hist-edo-politics:6",
+        "sceneId": "hist-edo-politics",
+        "subject": "history",
+        "term": "出島",
+        "reading": "でじま",
+        "acceptedAnswers": [
+          "出島",
+          "でじま",
+          "長崎の出島"
+        ],
+        "shortMeaning": "長崎に造られオランダ人が住み貿易を行った人工島",
+        "clueJa": "長崎の海を埋め立てて造られた扇形の人工島",
+        "whyItMattersJa": "海外との窓口を狭く限定しながらも、オランダを通じてヨーロッパの医学や知識が日本に届いた。",
+        "clozeSentenceJa": "江戸時代の長崎で、オランダ人を住まわせて西洋との唯一の貿易の場とされた扇形の人工島を_____という。",
+        "yearOrRegion": "1636年完成・長崎"
+      },
+      {
+        "id": "hist-edo-politics:7",
+        "sceneId": "hist-edo-politics",
+        "subject": "history",
+        "term": "五人組",
+        "reading": "ごにんぐみ",
+        "acceptedAnswers": [
+          "五人組",
+          "ごにんぐみ"
+        ],
+        "shortMeaning": "農民同士で年貢や犯罪を見張り合わせた5戸ほどの組",
+        "clueJa": "近所の数軒で連帯責任を負わせた江戸の仕組み",
+        "whyItMattersJa": "村の中で互いに監視し助け合わせることで、年貢を確実に納めさせて反乱を防いだ。",
+        "clozeSentenceJa": "江戸時代、農民に年貢を確実に納めさせたり犯罪を防いだりするため、近所の数戸で作らせた連帯責任の組織を_____という。",
+        "yearOrRegion": "17世紀・江戸時代"
+      },
+      {
+        "id": "hist-edo-politics:8",
+        "sceneId": "hist-edo-politics",
+        "subject": "history",
+        "term": "元禄文化",
+        "reading": "げんろくぶんか",
+        "acceptedAnswers": [
+          "元禄文化",
+          "げんろくぶんか"
+        ],
+        "shortMeaning": "17世紀末ごろ上方を中心に栄えた町人の文化",
+        "clueJa": "大阪や京都の町人が楽しんだ俳諧や歌舞伎の時代",
+        "whyItMattersJa": "経済力をつけた町人が主役となり、俳諧や浮世絵、人形浄瑠璃など庶民に身近な芸術が広がった。",
+        "clozeSentenceJa": "17世紀末から18世紀初め、上方を中心に栄え、松尾芭蕉や近松門左衛門らが活躍した町人中心の文化を_____という。",
+        "yearOrRegion": "17世紀末〜18世紀初め・上方"
+      }
+    ]
+  },
+  {
+    "id": "hist-edo-reforms",
+    "subject": "history",
+    "subCategory": "近世",
+    "levelLabel": "小6〜中2",
+    "eraOrRegion": "江戸時代中〜後期",
+    "titleJa": "三大改革と江戸の町人・化政文化",
+    "descriptionJa": "江戸の財政ピンチに挑んだ三大改革と、町人たちが花開かせた豊かな文化を学ぼう！",
+    "imagePath": "/scenes/hist-modern.jpg",
+    "storyJa": "江戸時代中期、幕府の財政が悪化すると、8代将軍の徳川吉宗が享保の改革を進め、続く田沼意次は株仲間を認めるなど商業を活かした政治を行いました。この時代には蘭学が広まって『解体新書』が訳され、わいろ政治や天明のききんを経て松平定信が寛政の改革を行ったのち、伊能忠敬による全国測量も始まりました。19世紀前半には江戸の町人を中心に葛飾北斎らが活躍する化政文化が栄えましたが、天保のききんによる苦しみから大塩平八郎の乱が起きて幕府の権威がゆらぎます。危機感を抱いた水野忠邦はきびしい天保の改革で立て直しをはかりましたが、人々の反発を受けて約2年で失敗に終わりました。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "財政悪化や飢饉を解決するため、吉宗・田沼・松平定信らが政治改革を重ねた。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "江戸で町人中心の化政文化や蘭学・測量が発展する一方、大塩平八郎の乱が起きた。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "水野忠邦の天保の改革も失敗し、幕府の支配力は弱まって幕末の動乱へと向かった。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-edo-reforms:1",
+        "sceneId": "hist-edo-reforms",
+        "subject": "history",
+        "term": "享保の改革",
+        "reading": "きょうほうのかいかく",
+        "acceptedAnswers": [
+          "享保の改革",
+          "きょうほうのかいかく"
+        ],
+        "shortMeaning": "徳川吉宗が行った財政再建の政治改革",
+        "clueJa": "8代将軍が目安箱や上げ米などで財政を立て直した",
+        "whyItMattersJa": "幕府の財政を立て直すため、のちに寛政・天保へと続く三大改革の最初のモデルとなった。",
+        "clozeSentenceJa": "8代将軍の徳川吉宗が、目安箱の設置や新田開発などで幕府の財政再建をめざした改革を_____といいます。",
+        "yearOrRegion": "1716年〜・江戸中期"
+      },
+      {
+        "id": "hist-edo-reforms:2",
+        "sceneId": "hist-edo-reforms",
+        "subject": "history",
+        "term": "田沼意次",
+        "reading": "たぬまおきつぐ",
+        "acceptedAnswers": [
+          "田沼意次",
+          "たぬまおきつぐ",
+          "田沼",
+          "たぬま"
+        ],
+        "shortMeaning": "株仲間を認め商業重視の政治を行った老中",
+        "clueJa": "商人の組合から税を集め、長崎貿易も進めた人物",
+        "whyItMattersJa": "米だけでなく商業や貿易から税収を得ようとしたが、わいろ政治の批判や飢饉で失脚した。",
+        "clozeSentenceJa": "18世紀後半に老中となり、株仲間を公認して税金を集めるなど商業を重視した政治を進めた人物は_____です。",
+        "yearOrRegion": "1772年〜・江戸中期"
+      },
+      {
+        "id": "hist-edo-reforms:3",
+        "sceneId": "hist-edo-reforms",
+        "subject": "history",
+        "term": "寛政の改革",
+        "reading": "かんせいのかいかく",
+        "acceptedAnswers": [
+          "寛政の改革",
+          "かんせいのかいかく"
+        ],
+        "shortMeaning": "松平定信が行ったきびしい倹約の改革",
+        "clueJa": "松平定信が飢饉にそなえて米を蓄えさせた改革",
+        "whyItMattersJa": "天明の飢饉後に松平定信が農村や武士を救おうとしたが、厳しすぎて人々の不満を招いた。",
+        "clozeSentenceJa": "老中の松平定信が、囲米や棄捐令を出して天明の飢饉や武士の借金問題に対処しようとした政治改革を_____といいます。",
+        "yearOrRegion": "1787年〜・江戸後期"
+      },
+      {
+        "id": "hist-edo-reforms:4",
+        "sceneId": "hist-edo-reforms",
+        "subject": "history",
+        "term": "化政文化",
+        "reading": "かせいぶんか",
+        "acceptedAnswers": [
+          "化政文化",
+          "かせいぶんか"
+        ],
+        "shortMeaning": "19世紀前半に江戸の町人中心で栄えた文化",
+        "clueJa": "葛飾北斎の浮世絵や寺子屋が江戸で広がった時代",
+        "whyItMattersJa": "寺子屋で読み書きが広まったことで、江戸の庶民が浮世絵や小説・俳諧を広く楽しんだ。",
+        "clozeSentenceJa": "19世紀前半に江戸の町人を中心に栄え、葛飾北斎の『富嶽三十六景』や十返舎一九の小説が生まれた文化を_____といいます。",
+        "yearOrRegion": "19世紀前半・江戸後期"
+      },
+      {
+        "id": "hist-edo-reforms:5",
+        "sceneId": "hist-edo-reforms",
+        "subject": "history",
+        "term": "蘭学",
+        "reading": "らんがく",
+        "acceptedAnswers": [
+          "蘭学",
+          "らんがく"
+        ],
+        "shortMeaning": "オランダ語を通して西洋の科学を学ぶ学問",
+        "clueJa": "杉田玄白らが『解体新書』を訳して広まった学問",
+        "whyItMattersJa": "鎖国の中でも長崎の出島を通じ、日本の人々が西洋の医学や天文学を学ぶ道を開いた。",
+        "clozeSentenceJa": "杉田玄白や前野良沢が『解体新書』を翻訳したことで盛んになった、オランダ語で西洋の学問を学ぶことを_____といいます。",
+        "yearOrRegion": "1774年ごろ・江戸中期"
+      },
+      {
+        "id": "hist-edo-reforms:6",
+        "sceneId": "hist-edo-reforms",
+        "subject": "history",
+        "term": "伊能忠敬",
+        "reading": "いのうただたか",
+        "acceptedAnswers": [
+          "伊能忠敬",
+          "いのうただたか",
+          "伊能",
+          "いのう"
+        ],
+        "shortMeaning": "全国を歩いて測量し日本地図のもとを作った人",
+        "clueJa": "55歳から17年かけて歩測などで地図を作った",
+        "whyItMattersJa": "西洋の測量術を学んで正確な日本地図の基礎を築き、日本の国土の姿を初めて明らかにした。",
+        "clozeSentenceJa": "1800年から日本全国を歩いて測量し、きわめて正確な日本地図（大日本沿海輿地全図）のもとを作った人物は_____です。",
+        "yearOrRegion": "1800年〜・江戸後期"
+      },
+      {
+        "id": "hist-edo-reforms:7",
+        "sceneId": "hist-edo-reforms",
+        "subject": "history",
+        "term": "大塩平八郎の乱",
+        "reading": "おおしおへいはちろうのらん",
+        "acceptedAnswers": [
+          "大塩平八郎の乱",
+          "おおしおへいはちろうのらん",
+          "大塩の乱",
+          "おおしおのらん"
+        ],
+        "shortMeaning": "大坂で飢えた人々を救うため起きた反乱",
+        "clueJa": "1837年、元幕府の役人が大坂で起こした武装蜂起",
+        "whyItMattersJa": "幕府の元役人が飢饉の無策に怒って反乱を起こしたため、全国に広がり幕府の権威を揺るがした。",
+        "clozeSentenceJa": "1837年、天保の飢饉で苦しむ人々を救おうと、元大坂町奉行所の役人が大坂で起こした反乱を_____といいます。",
+        "yearOrRegion": "1837年・江戸後期"
+      },
+      {
+        "id": "hist-edo-reforms:8",
+        "sceneId": "hist-edo-reforms",
+        "subject": "history",
+        "term": "天保の改革",
+        "reading": "てんぽうのかいかく",
+        "acceptedAnswers": [
+          "天保の改革",
+          "てんぽうのかいかく"
+        ],
+        "shortMeaning": "水野忠邦が行った三大改革の最後の改革",
+        "clueJa": "水野忠邦が株仲間の解散や倹約を命じた改革",
+        "whyItMattersJa": "反乱や外国船の接近に危機感を抱き急いで統制を強めたが、反発で失敗し幕府の衰退が深まった。",
+        "clozeSentenceJa": "1841年に老中の水野忠邦が株仲間の解散や人返しの法などを進めたものの、強い反発により約2年で失敗した改革を_____といいます。",
+        "yearOrRegion": "1841年〜・江戸後期"
+      }
+    ]
+  },
+  {
+    "id": "hist-bakumatsu",
+    "subject": "history",
+    "subCategory": "近世〜近代",
+    "levelLabel": "小6〜中2",
+    "eraOrRegion": "幕末",
+    "titleJa": "黒船来航から幕末・大政奉還へ",
+    "descriptionJa": "黒船の衝撃から開国、そして江戸幕府が終わって新しい日本が始まるまでをたどろう！",
+    "imagePath": "/scenes/hist-modern.jpg",
+    "storyJa": "1853年のペリー来航をきっかけに、幕府は翌年に日米和親条約を結んで鎖国を終え、さらに1858年には貿易を始める日米修好通商条約を結びました。しかし、この条約は領事裁判権を認めて関税自主権がない不平等条約だったうえ、物価上昇などで暮らしが苦しくなり、幕府への不満が高まりました。こうした中で坂本龍馬の仲立ちによって薩長同盟が結ばれると倒幕の動きが強まり、15代将軍の徳川慶喜は大政奉還を行って政権を朝廷に返しました。その後、新政府が王政復古の大号令を発して幕府の廃止を宣言したことで旧幕府軍との戊辰戦争が起き、勝利した新政府によって近代国家づくりが始まりました。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "ペリー来航後の開国と不平等条約による経済の混乱で、幕府への不満や倒幕運動が高まった。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "薩長同盟を背景に徳川慶喜が大政奉還を行い、朝廷側が王政復古の大号令を発した。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "旧幕府軍との戊辰戦争に勝った新政府が発足し、明治維新の近代化へとつながった。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-bakumatsu:1",
+        "sceneId": "hist-bakumatsu",
+        "subject": "history",
+        "term": "ペリー来航",
+        "reading": "ぺりーらいこう",
+        "acceptedAnswers": [
+          "ペリー来航",
+          "ぺりーらいこう",
+          "黒船来航",
+          "くろふねらいこう"
+        ],
+        "shortMeaning": "1853年にアメリカの艦隊が浦賀に来たできごと",
+        "clueJa": "蒸気で動く黒い軍艦4隻が浦賀沖に現れた衝撃",
+        "whyItMattersJa": "圧倒的な軍事力の差を見せつけられたことで、長く続いた鎖国が終わる大きなきっかけとなった。",
+        "clozeSentenceJa": "1853年、アメリカ大統領の国書をたずさえた黒船の艦隊が浦賀に姿を現し、日本に開国を求めたできごとを_____といいます。",
+        "yearOrRegion": "1853年・幕末"
+      },
+      {
+        "id": "hist-bakumatsu:2",
+        "sceneId": "hist-bakumatsu",
+        "subject": "history",
+        "term": "日米和親条約",
+        "reading": "にちべいわしんじょうやく",
+        "acceptedAnswers": [
+          "日米和親条約",
+          "にちべいわしんじょうやく"
+        ],
+        "shortMeaning": "下田と箱館を開港し鎖国を終えた条約",
+        "clueJa": "燃料や食料の補給のために2つの港を開いた約束",
+        "whyItMattersJa": "貿易はまだ認めなかったものの、200年以上続いた鎖国が終わり日本の開国が決まった。",
+        "clozeSentenceJa": "1854年、江戸幕府がアメリカと結び、下田と箱館の2港を開くことなどを決めて鎖国を終えた条約を_____といいます。",
+        "yearOrRegion": "1854年・幕末"
+      },
+      {
+        "id": "hist-bakumatsu:3",
+        "sceneId": "hist-bakumatsu",
+        "subject": "history",
+        "term": "日米修好通商条約",
+        "reading": "にちべいしゅうこうつうしょうじょうやく",
+        "acceptedAnswers": [
+          "日米修好通商条約",
+          "にちべいしゅうこうつうしょうじょうやく"
+        ],
+        "shortMeaning": "5つの港でアメリカとの貿易を始めた条約",
+        "clueJa": "井伊直弼が天皇の許可なく調印した貿易の約束",
+        "whyItMattersJa": "外国との本格的な貿易が始まったが、天皇の許可を得ず結んだため幕府への反発が広がった。",
+        "clozeSentenceJa": "1858年、大老の井伊直弼が天皇の許可を得ないままハリスと結び、5つの港を開いて貿易を始めた条約を_____といいます。",
+        "yearOrRegion": "1858年・幕末"
+      },
+      {
+        "id": "hist-bakumatsu:4",
+        "sceneId": "hist-bakumatsu",
+        "subject": "history",
+        "term": "不平等条約",
+        "reading": "ふびょうどうじょうやく",
+        "acceptedAnswers": [
+          "不平等条約",
+          "ふびょうどうじょうやく"
+        ],
+        "shortMeaning": "日本に不利な条件が含まれた外国との条約",
+        "clueJa": "領事裁判権を認め、関税自主権がない片務的な内容",
+        "whyItMattersJa": "外国人に日本の法が及ばず関税も自由に決められないため、明治時代の条約改正が悲願となった。",
+        "clozeSentenceJa": "日本が欧米5か国と結んだ通商の協定は、領事裁判権を認め関税自主権がない_____でした。",
+        "yearOrRegion": "1858年〜・幕末"
+      },
+      {
+        "id": "hist-bakumatsu:5",
+        "sceneId": "hist-bakumatsu",
+        "subject": "history",
+        "term": "薩長同盟",
+        "reading": "さっちょうどうめい",
+        "acceptedAnswers": [
+          "薩長同盟",
+          "さっちょうどうめい"
+        ],
+        "shortMeaning": "幕府を倒すため薩摩藩と長州藩が結んだ同盟",
+        "clueJa": "坂本龍馬の仲立ちで対立していた2藩が手を組んだ",
+        "whyItMattersJa": "有力な2つの雄藩が協力したことで倒幕派の力が一気に強まり、江戸幕府の終わりを早めた。",
+        "clozeSentenceJa": "1866年、土佐藩出身の坂本龍馬らの仲立ちにより、対立していた薩摩藩と長州藩が幕府を倒すために結んだ協力を_____といいます。",
+        "yearOrRegion": "1866年・幕末"
+      },
+      {
+        "id": "hist-bakumatsu:6",
+        "sceneId": "hist-bakumatsu",
+        "subject": "history",
+        "term": "大政奉還",
+        "reading": "たいせいほうかん",
+        "acceptedAnswers": [
+          "大政奉還",
+          "たいせいほうかん"
+        ],
+        "shortMeaning": "15代将軍・徳川慶喜が政権を朝廷に返したこと",
+        "clueJa": "二条城で徳川慶喜が政治の権利を手放した決断",
+        "whyItMattersJa": "徳川家が260年以上続いた武家政権の終わりを受け入れ、朝廷中心の新しい政治へ道が開かれた。",
+        "clozeSentenceJa": "1867年、15代将軍の徳川慶喜が京都の二条城で政治を行う権利を朝廷に返上したできごとを_____といいます。",
+        "yearOrRegion": "1867年・幕末"
+      },
+      {
+        "id": "hist-bakumatsu:7",
+        "sceneId": "hist-bakumatsu",
+        "subject": "history",
+        "term": "王政復古の大号令",
+        "reading": "おうせいふっこのだいごうれい",
+        "acceptedAnswers": [
+          "王政復古の大号令",
+          "おうせいふっこのだいごうれい",
+          "王政復古",
+          "おうせいふっこ"
+        ],
+        "shortMeaning": "幕府を廃止し天皇中心の政治を始めた宣言",
+        "clueJa": "薩摩や長州らが江戸幕府の終わりを告げた宣言",
+        "whyItMattersJa": "徳川家から領地や政治の力を完全に取り上げたため、旧幕府側の反発を招き内戦へ発展した。",
+        "clozeSentenceJa": "1867年12月、薩摩・長州などが中心となって江戸幕府を廃止し、天皇を中心とする新政府の設立を宣言したことを_____といいます。",
+        "yearOrRegion": "1867年・幕末"
+      },
+      {
+        "id": "hist-bakumatsu:8",
+        "sceneId": "hist-bakumatsu",
+        "subject": "history",
+        "term": "戊辰戦争",
+        "reading": "ぼしんせんそう",
+        "acceptedAnswers": [
+          "戊辰戦争",
+          "ぼしんせんそう"
+        ],
+        "shortMeaning": "新政府軍と旧幕府軍が戦った国内の大きな戦争",
+        "clueJa": "鳥羽・伏見から五稜郭まで続いた新旧の戦い",
+        "whyItMattersJa": "新政府軍が勝利したことで江戸は東京と改められ、明治政府による統一国家づくりが本格化した。",
+        "clozeSentenceJa": "1868年の鳥羽・伏見の戦いから翌年の箱館の五稜郭での戦いまで、新政府軍と旧幕府軍が戦った内戦を_____といいます。",
+        "yearOrRegion": "1868年〜1869年・幕末〜明治初期"
+      }
+    ]
+  },
+  {
+    "id": "hist-meiji-reform",
+    "subject": "history",
+    "subCategory": "近代",
+    "levelLabel": "小6〜中3",
+    "eraOrRegion": "明治時代前期",
+    "titleJa": "明治維新と近代日本のスタート",
+    "descriptionJa": "江戸の世が終わり、日本が近代国家へ生まれ変わる大改革を見てみよう！",
+    "imagePath": "/scenes/hist-modern.jpg",
+    "storyJa": "明治政府は「五箇条の御誓文」で新しい政治の方針を示し、版籍奉還と廃藩置県で藩をなくして中央集権国家の土台をつくりました。欧米列強に対抗するため「富国強兵・殖産興業」をかかげ、官営の富岡製糸場をつくって産業を育てるとともに、学制・徴兵令・地租改正で教育・軍隊・税制を一気に近代化しました。こうした改革にともなって洋風のくらしや考え方を取り入れる文明開化が広がり、社会や人々の生活も大きく変わりました。一方で政府の中心が薩摩・長州などに偏ることに反発した板垣退助らが自由民権運動を起こし、その高まりを受けてついに大日本帝国憲法と帝国議会が生まれました。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "五箇条の御誓文を掲げた新政府が、版籍奉還と廃藩置県で全国の支配体制を固めた。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "富国強兵・殖産興業のもと富岡製糸場や学制・徴兵令・地租改正を進め、文明開化が広がった。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "藩閥政治を批判する自由民権運動が高まり、大日本帝国憲法と帝国議会の成立へつながった。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-meiji-reform:1",
+        "sceneId": "hist-meiji-reform",
+        "subject": "history",
+        "term": "五箇条の御誓文",
+        "reading": "ごかじょうのごせいもん",
+        "acceptedAnswers": [
+          "五箇条の御誓文",
+          "ごかじょうのごせいもん",
+          "五か条の御誓文"
+        ],
+        "shortMeaning": "明治新政府が示した5か条の基本方針",
+        "clueJa": "「広く会議を興し…」で始まる明治最初の約束",
+        "whyItMattersJa": "新しい政治の目標を国内外に宣言し、開国と近代化へ進む日本の方向を決めた。",
+        "clozeSentenceJa": "1868年、明治天皇が神々に誓う形で新しい政治の方針を示した宣言を_____といいます。",
+        "yearOrRegion": "1868年・明治"
+      },
+      {
+        "id": "hist-meiji-reform:2",
+        "sceneId": "hist-meiji-reform",
+        "subject": "history",
+        "term": "版籍奉還と廃藩置県",
+        "reading": "はんせきほうかんとはいはんちけん",
+        "acceptedAnswers": [
+          "版籍奉還と廃藩置県",
+          "はんせきほうかんとはいはんちけん",
+          "廃藩置県",
+          "版籍奉還"
+        ],
+        "shortMeaning": "藩をなくし全国に府県を置いた統一改革",
+        "clueJa": "大名の領地を返させ、地方の仕組みを変えた",
+        "whyItMattersJa": "旧大名の支配を終わらせて、中央政府が全国を直接治める近代国家の土台ができた。",
+        "clozeSentenceJa": "新政府が土地と人民を返還させ、旧大名の領地を新しい行政区画に改めた2つの改革を_____といいます。",
+        "yearOrRegion": "1869〜1871年・明治"
+      },
+      {
+        "id": "hist-meiji-reform:3",
+        "sceneId": "hist-meiji-reform",
+        "subject": "history",
+        "term": "富国強兵・殖産興業",
+        "reading": "ふこくきょうへい・しょくさんこうぎょう",
+        "acceptedAnswers": [
+          "富国強兵・殖産興業",
+          "ふこくきょうへい・しょくさんこうぎょう",
+          "富国強兵",
+          "殖産興業"
+        ],
+        "shortMeaning": "産業と軍備を強めて近代化をめざす方針",
+        "clueJa": "欧米列強に追いつくためのスローガンと政策",
+        "whyItMattersJa": "欧米から独立を守るため、近代的な工場や鉄道をつくり経済と軍事力を急いで高めた。",
+        "clozeSentenceJa": "欧米に負けない強い国をつくるため、明治政府が近代産業を育てながら軍備を整えた基本方針を_____といいます。",
+        "yearOrRegion": "明治時代前期"
+      },
+      {
+        "id": "hist-meiji-reform:4",
+        "sceneId": "hist-meiji-reform",
+        "subject": "history",
+        "term": "富岡製糸場",
+        "reading": "とみおかせいしじょう",
+        "acceptedAnswers": [
+          "富岡製糸場",
+          "とみおかせいしじょう",
+          "富岡製糸所"
+        ],
+        "shortMeaning": "群馬県に建てられた政府直営の模範工場",
+        "clueJa": "赤レンガの建物で女工さんが生糸を作った",
+        "whyItMattersJa": "西洋の機械で高品質な生糸を大量生産し、輸出を増やして日本の近代化を支えた。",
+        "clozeSentenceJa": "1872年に群馬県で操業を始め、フランスから技術を取り入れて生糸の生産を広げた官営工場を_____といいます。",
+        "yearOrRegion": "1872年・群馬"
+      },
+      {
+        "id": "hist-meiji-reform:5",
+        "sceneId": "hist-meiji-reform",
+        "subject": "history",
+        "term": "学制・徴兵令・地租改正",
+        "reading": "がくせい・ちょうへいれい・ちそかいせい",
+        "acceptedAnswers": [
+          "学制・徴兵令・地租改正",
+          "がくせい・ちょうへいれい・ちそかいせい",
+          "学制徴兵令地租改正",
+          "地租改正"
+        ],
+        "shortMeaning": "教育・兵役・税制を改めた明治の三大改革",
+        "clueJa": "小学校・満20歳の兵役・地価の3％の税",
+        "whyItMattersJa": "国民の学びと兵役を義務づけ、現金による安定した税収入で近代国家の予算を確保した。",
+        "clozeSentenceJa": "明治政府が1872年から1873年にかけて行った学校制度・兵役制度・土地税制の三大改革を_____といいます。",
+        "yearOrRegion": "1872〜1873年・明治"
+      },
+      {
+        "id": "hist-meiji-reform:6",
+        "sceneId": "hist-meiji-reform",
+        "subject": "history",
+        "term": "文明開化",
+        "reading": "ぶんめいかいか",
+        "acceptedAnswers": [
+          "文明開化",
+          "ぶんめいかいか"
+        ],
+        "shortMeaning": "欧米の文化や生活様式が広がった変化",
+        "clueJa": "ざんぎり頭やレンガ造りの街、牛鍋が流行",
+        "whyItMattersJa": "鉄道や新聞・太陽暦などが広まり、江戸時代までのくらしや意識が近代的に変わった。",
+        "clozeSentenceJa": "明治時代のはじめ、洋服や洋食、鉄道やガス灯など欧米の生活や文化が取り入れられた風潮を_____といいます。",
+        "yearOrRegion": "明治時代前期"
+      },
+      {
+        "id": "hist-meiji-reform:7",
+        "sceneId": "hist-meiji-reform",
+        "subject": "history",
+        "term": "自由民権運動",
+        "reading": "じゆうみんけんうんどう",
+        "acceptedAnswers": [
+          "自由民権運動",
+          "じゆうみんけんうんどう",
+          "板垣退助"
+        ],
+        "shortMeaning": "国会開設や憲法制定を求めた国民の運動",
+        "clueJa": "板垣退助らが「国民の選ぶ議会」を訴えた",
+        "whyItMattersJa": "藩閥政治に反対する声が全国に広がり、政府に国会開設と憲法制定を約束させた。",
+        "clozeSentenceJa": "1874年に板垣退助らが民撰議院設立の建白書を出し、議会の開設や憲法の制定を求めた動きを_____といいます。",
+        "yearOrRegion": "1874年〜・明治"
+      },
+      {
+        "id": "hist-meiji-reform:8",
+        "sceneId": "hist-meiji-reform",
+        "subject": "history",
+        "term": "大日本帝国憲法と帝国議会",
+        "reading": "だいにっぽんていこくけんぽうとていこくぎかい",
+        "acceptedAnswers": [
+          "大日本帝国憲法と帝国議会",
+          "だいにっぽんていこくけんぽうとていこくぎかい",
+          "だいにほんていこくけんぽうとていこくぎかい",
+          "大日本帝国憲法"
+        ],
+        "shortMeaning": "アジア初の近代憲法と国民参加の議会",
+        "clueJa": "伊藤博文が作成し1889年発布・翌年開設",
+        "whyItMattersJa": "日本がアジア初の立憲国家となり、不平等条約の改正へ向けた国際的信用を得た。",
+        "clozeSentenceJa": "1889年に発布されたアジア初の近代的な国の基本法と、翌1890年に開かれた国民代表の話し合いの場を_____といいます。",
+        "yearOrRegion": "1889〜1890年・明治"
+      }
+    ]
+  },
+  {
+    "id": "hist-meiji-wars",
+    "subject": "history",
+    "subCategory": "近代",
+    "levelLabel": "小6〜中3",
+    "eraOrRegion": "明治時代後期",
+    "titleJa": "日清・日露戦争と条約改正",
+    "descriptionJa": "戦争と外交をへて、日本が世界の強国と対等に並び立つまでをたどろう！",
+    "imagePath": "/scenes/hist-modern.jpg",
+    "storyJa": "明治政府は不平等条約の改正をめざし、まず1894年に外務大臣の陸奥宗光が領事裁判権の撤廃に成功しました。同じ年に朝鮮をめぐる対立から始まった日清戦争と下関条約で多額の賠償金を得た日本は、それを元手に八幡製鉄所を建て、軽工業から重工業へと広がる産業革命を進めました。やがてロシアの南下に備えて日英同盟を結んだ日本は、日露戦争とポーツマス条約をへて大陸への進出を強め、1910年には韓国併合を行いました。こうして国力と国際的地位を高めた日本は、1911年に小村寿太郎が関税自主権の回復を達成し、念願の対等な条約を完成させました。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "陸奥宗光が領事裁判権を撤廃した1894年、朝鮮をめぐって日清戦争が起き、下関条約が結ばれた。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "賠償金で八幡製鉄所を建て産業革命が進み、日英同盟ののち日露戦争とポーツマス条約をむかえた。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "韓国併合で大陸支配を広げる一方、1911年に小村寿太郎が関税自主権を回復し条約改正を成し遂げた。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-meiji-wars:1",
+        "sceneId": "hist-meiji-wars",
+        "subject": "history",
+        "term": "陸奥宗光",
+        "reading": "むつむねみつ",
+        "acceptedAnswers": [
+          "陸奥宗光",
+          "むつむねみつ"
+        ],
+        "shortMeaning": "領事裁判権の撤廃に成功した外務大臣",
+        "clueJa": "1894年にイギリスとの条約改正を実現した人物",
+        "whyItMattersJa": "日本が国内で外国人を裁けるようになり、幕末以来の不平等条約の半分を解消した。",
+        "clozeSentenceJa": "1894年に日英通商航海条約を結び、領事裁判権の撤廃に成功した外務大臣は_____です。",
+        "yearOrRegion": "1894年・明治"
+      },
+      {
+        "id": "hist-meiji-wars:2",
+        "sceneId": "hist-meiji-wars",
+        "subject": "history",
+        "term": "日清戦争と下関条約",
+        "reading": "にっしんせんそうとしものせきじょうやく",
+        "acceptedAnswers": [
+          "日清戦争と下関条約",
+          "にっしんせんそうとしものせきじょうやく",
+          "日清戦争",
+          "下関条約"
+        ],
+        "shortMeaning": "清に勝利し賠償金や台湾を得た講和",
+        "clueJa": "朝鮮をめぐって戦い、1895年に山口県で講和",
+        "whyItMattersJa": "多額の賠償金で重工業や軍備が急速に進み、日本のアジアでの立場が大きく変わった。",
+        "clozeSentenceJa": "1894年に朝鮮をめぐって清と戦った出来事と、1895年に山口県で結ばれた講和を_____といいます。",
+        "yearOrRegion": "1894〜1895年・明治"
+      },
+      {
+        "id": "hist-meiji-wars:3",
+        "sceneId": "hist-meiji-wars",
+        "subject": "history",
+        "term": "八幡製鉄所",
+        "reading": "やはたせいてつじょ",
+        "acceptedAnswers": [
+          "八幡製鉄所",
+          "やはたせいてつじょ",
+          "やわたせいてつじょ"
+        ],
+        "shortMeaning": "賠償金で福岡県に建てた官営の鉄工場",
+        "clueJa": "筑豊炭田の近くに造られた重工業の象徴",
+        "whyItMattersJa": "鉄道のレールや船・兵器に必要な鉄を国産化できるようになり、重工業が大きく伸びた。",
+        "clozeSentenceJa": "1901年に清からの賠償金を元手として福岡県に設立され、日本の重工業の中心となった官営工場を_____といいます。",
+        "yearOrRegion": "1901年・福岡"
+      },
+      {
+        "id": "hist-meiji-wars:4",
+        "sceneId": "hist-meiji-wars",
+        "subject": "history",
+        "term": "日英同盟",
+        "reading": "にちえいどうめい",
+        "acceptedAnswers": [
+          "日英同盟",
+          "にちえいどうめい"
+        ],
+        "shortMeaning": "ロシアに対抗するためイギリスと結んだ同盟",
+        "clueJa": "1902年に世界の強国と手を結んだ外交の転換点",
+        "whyItMattersJa": "当時世界最強のイギリスから支援や資金を得やすくなり、ロシアと戦う備えが整った。",
+        "clozeSentenceJa": "1902年に日本とイギリスがロシアの南下に備えて結んだ軍事的な協力関係を_____といいます。",
+        "yearOrRegion": "1902年・明治"
+      },
+      {
+        "id": "hist-meiji-wars:5",
+        "sceneId": "hist-meiji-wars",
+        "subject": "history",
+        "term": "日露戦争とポーツマス条約",
+        "reading": "にちろせんそうとぽーつますじょうやく",
+        "acceptedAnswers": [
+          "日露戦争とポーツマス条約",
+          "にちろせんそうとぽーつますじょうやく",
+          "日露戦争",
+          "ポーツマス条約"
+        ],
+        "shortMeaning": "ロシアとの戦いとアメリカ仲介の講和",
+        "clueJa": "1904年に始まり賠償金なしで終わった戦い",
+        "whyItMattersJa": "日本は朝鮮や満州の利権を得て列強の仲間入りをしたが、賠償金がなく国民の不満も出た。",
+        "clozeSentenceJa": "1904年に満州や朝鮮をめぐってロシアと戦った出来事と、1905年にアメリカの仲介で結ばれた講和を_____といいます。",
+        "yearOrRegion": "1904〜1905年・明治"
+      },
+      {
+        "id": "hist-meiji-wars:6",
+        "sceneId": "hist-meiji-wars",
+        "subject": "history",
+        "term": "小村寿太郎",
+        "reading": "こむらじゅたろう",
+        "acceptedAnswers": [
+          "小村寿太郎",
+          "こむらじゅたろう"
+        ],
+        "shortMeaning": "関税自主権の回復を成し遂げた外務大臣",
+        "clueJa": "1911年に不平等条約の改正を完成させた人物",
+        "whyItMattersJa": "外国製品に日本が自分で関税を決められるようになり、ついに欧米と完全な対等になった。",
+        "clozeSentenceJa": "1911年にアメリカなどとの条約を改め、関税自主権の完全回復に成功した外務大臣は_____です。",
+        "yearOrRegion": "1911年・明治"
+      },
+      {
+        "id": "hist-meiji-wars:7",
+        "sceneId": "hist-meiji-wars",
+        "subject": "history",
+        "term": "韓国併合",
+        "reading": "かんこくへいごう",
+        "acceptedAnswers": [
+          "韓国併合",
+          "かんこくへいごう"
+        ],
+        "shortMeaning": "1910年に韓国を日本の植民地とした出来事",
+        "clueJa": "朝鮮総督府を置き、朝鮮半島を直接支配した",
+        "whyItMattersJa": "日本語教育や同化政策が進められ、朝鮮の人々による独立運動や歴史的な対立を生んだ。",
+        "clozeSentenceJa": "1910年に日本が朝鮮半島の国を植民地とし、朝鮮総督府を置いて直接支配を始めた出来事を_____といいます。",
+        "yearOrRegion": "1910年・明治"
+      },
+      {
+        "id": "hist-meiji-wars:8",
+        "sceneId": "hist-meiji-wars",
+        "subject": "history",
+        "term": "産業革命",
+        "reading": "さんぎょうかくめい",
+        "acceptedAnswers": [
+          "産業革命",
+          "さんぎょうかくめい",
+          "日本の産業革命"
+        ],
+        "shortMeaning": "軽工業から重工業へ広がった機械化の変化",
+        "clueJa": "綿糸や生糸から鉄鋼・造船へと工業が発展",
+        "whyItMattersJa": "工場での大量生産が進み資本主義が発達した一方、低い賃金や公害などの問題も起きた。",
+        "clozeSentenceJa": "明治時代の後半に製糸・紡績などの軽工業から製鉄・造船などの重工業へと機械生産が大きく広がった変化を_____といいます。",
+        "yearOrRegion": "明治時代中期〜後期"
+      }
+    ]
+  },
+  {
+    "id": "hist-taisho-showa",
+    "subject": "history",
+    "subCategory": "近代",
+    "levelLabel": "中2〜中3",
+    "eraOrRegion": "大正〜昭和戦前",
+    "titleJa": "大正デモクラシーと二つの世界大戦",
+    "descriptionJa": "民主主義の広がりから世界大戦へ。激動の時代を因果の線でつなごう！",
+    "imagePath": "/scenes/hist-modern.jpg",
+    "storyJa": "第一次世界大戦後の平和を願う国際連盟の発足や、日本国内の大正デモクラシーを背景に、1925年に普通選挙法と治安維持法が同時に成立しました。しかし1929年の世界恐慌が日本を直撃すると、軍部の力が強まり、満州事変と国際連盟脱退によって日本は国際社会で孤立していきます。やがて日中戦争と国家総動員法によって国中が戦争体制へ組み込まれ、アメリカなどとの太平洋戦争へと突入しました。激しい戦火の末、1945年に日本はポツダム宣言を受け入れて降伏し、新しい時代を迎えることになります。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "第一次世界大戦後に国際連盟や大正デモクラシーが広がり、普通選挙法と治安維持法が成立した。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "世界恐慌の打撃から軍部が台頭し、満州事変と国際連盟脱退、さらに日中戦争と国家総動員法へ進んだ。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "資源をめぐる対立から太平洋戦争が始まり、1945年のポツダム宣言受諾で戦前の時代が終結した。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-taisho-showa:1",
+        "sceneId": "hist-taisho-showa",
+        "subject": "history",
+        "term": "第一次世界大戦",
+        "reading": "だいいちじせかいたいせん",
+        "acceptedAnswers": [
+          "第一次世界大戦",
+          "だいいちじせかいたいせん",
+          "第1次世界大戦"
+        ],
+        "shortMeaning": "1914〜18年のヨーロッパ中心の世界規模の戦争",
+        "clueJa": "1914年に始まり、戦車や飛行機も使われた総力戦",
+        "whyItMattersJa": "日本は連合国側で参戦して好景気となり、戦後の国際協調の動きへつながりました。",
+        "clozeSentenceJa": "1914年、ヨーロッパの対立から始まった_____に、日本は日英同盟を理由に連合国側で参戦しました。",
+        "yearOrRegion": "1914〜1918年・大正"
+      },
+      {
+        "id": "hist-taisho-showa:2",
+        "sceneId": "hist-taisho-showa",
+        "subject": "history",
+        "term": "国際連盟",
+        "reading": "こくさいれんめい",
+        "acceptedAnswers": [
+          "国際連盟",
+          "こくさいれんめい"
+        ],
+        "shortMeaning": "1920年設立の世界初の国際平和機構",
+        "clueJa": "スイスのジュネーブに本部があり、日本も常任理事国に",
+        "whyItMattersJa": "平和を守るため発足しましたが、米の不参加や軍事的制裁力の不足という課題がありました。",
+        "clozeSentenceJa": "第一次世界大戦後の1920年、アメリカ大統領ウィルソンの提案などを受けて平和維持のための_____が設立されました。",
+        "yearOrRegion": "1920年設立・大正"
+      },
+      {
+        "id": "hist-taisho-showa:3",
+        "sceneId": "hist-taisho-showa",
+        "subject": "history",
+        "term": "大正デモクラシー",
+        "reading": "たいしょうでもくらしー",
+        "acceptedAnswers": [
+          "大正デモクラシー",
+          "たいしょうでもくらしー"
+        ],
+        "shortMeaning": "政党政治や普通選挙を求めた民主化の動き",
+        "clueJa": "吉野作造の民本主義や原敬の本格的政党内閣が登場",
+        "whyItMattersJa": "国民の政治参加を求める声が高まり、政党政治の定着や普通選挙の実現を後押ししました。",
+        "clozeSentenceJa": "護憲運動や民本主義を背景に、議会や政党による政治を求める_____の風潮が高まりました。",
+        "yearOrRegion": "1910〜20年代・大正"
+      },
+      {
+        "id": "hist-taisho-showa:4",
+        "sceneId": "hist-taisho-showa",
+        "subject": "history",
+        "term": "普通選挙法と治安維持法",
+        "reading": "ふつうせんきょほうとちあんいじほう",
+        "acceptedAnswers": [
+          "普通選挙法と治安維持法",
+          "ふつうせんきょほうとちあんいじほう",
+          "普通選挙法・治安維持法"
+        ],
+        "shortMeaning": "男子の選挙権拡大と社会主義の取り締まり法",
+        "clueJa": "1925年に同時に成立した「アメとムチ」の2つの法律",
+        "whyItMattersJa": "満25歳以上の男子が投票できるようになった一方、政府批判や社会主義への監視も強まりました。",
+        "clozeSentenceJa": "1925年、納税額に関係なく満25歳以上の男子に投票権を認める一方、社会主義運動などを取り締まる_____が成立しました。",
+        "yearOrRegion": "1925年・大正"
+      },
+      {
+        "id": "hist-taisho-showa:5",
+        "sceneId": "hist-taisho-showa",
+        "subject": "history",
+        "term": "世界恐慌",
+        "reading": "せかいきょうこう",
+        "acceptedAnswers": [
+          "世界恐慌",
+          "せかいきょうこう"
+        ],
+        "shortMeaning": "1929年に米国発で各地へ広がった深刻な大不況",
+        "clueJa": "NYの株価大暴落が引き金となり失業者が急増",
+        "whyItMattersJa": "日本にも波及して不況が深刻化し、政治への不満から軍部が力を伸ばすきっかけとなりました。",
+        "clozeSentenceJa": "1929年10月、ニューヨークの株価大暴落をきっかけに各地へ広がった大不況を_____といいます。",
+        "yearOrRegion": "1929年・昭和戦前"
+      },
+      {
+        "id": "hist-taisho-showa:6",
+        "sceneId": "hist-taisho-showa",
+        "subject": "history",
+        "term": "満州事変と国際連盟脱退",
+        "reading": "まんしゅうじへんとこくさいれんめいだったい",
+        "acceptedAnswers": [
+          "満州事変と国際連盟脱退",
+          "まんしゅうじへんとこくさいれんめいだったい",
+          "満州事変・国際連盟脱退"
+        ],
+        "shortMeaning": "中国東北部占領と平和機構からの離脱",
+        "clueJa": "柳条湖事件から始まりリットン調査団の報告で対立",
+        "whyItMattersJa": "日本の大陸進出に世界が反発し、平和を守る枠組みから外れて日本は孤立を深めました。",
+        "clozeSentenceJa": "1931年の柳条湖事件に始まる_____を経て、日本は国際社会から孤立していきました。",
+        "yearOrRegion": "1931〜1933年・昭和戦前"
+      },
+      {
+        "id": "hist-taisho-showa:7",
+        "sceneId": "hist-taisho-showa",
+        "subject": "history",
+        "term": "日中戦争と国家総動員法",
+        "reading": "にっちゅうせんそうとこっかそうどういんほう",
+        "acceptedAnswers": [
+          "日中戦争と国家総動員法",
+          "にっちゅうせんそうとこっかそうどういんほう",
+          "日中戦争・国家総動員法"
+        ],
+        "shortMeaning": "中国との全面戦争と戦時下の国民・物資動員法",
+        "clueJa": "盧溝橋事件が発端となり、議会なしで人々を動員",
+        "whyItMattersJa": "長期化した戦いに備え、暮らしの自由が制限されて国全体が総力戦の体制に入りました。",
+        "clozeSentenceJa": "1937年の盧溝橋事件を機に始まった_____の制定により、日本は総力戦の体制へと進みました。",
+        "yearOrRegion": "1937〜1938年・昭和戦前"
+      },
+      {
+        "id": "hist-taisho-showa:8",
+        "sceneId": "hist-taisho-showa",
+        "subject": "history",
+        "term": "太平洋戦争とポツダム宣言",
+        "reading": "たいへいようせんそうとぽつだむせんげん",
+        "acceptedAnswers": [
+          "太平洋戦争とポツダム宣言",
+          "たいへいようせんそうとぽつだむせんげん",
+          "太平洋戦争・ポツダム宣言"
+        ],
+        "shortMeaning": "米英などとの戦いと連合国からの降伏勧告",
+        "clueJa": "真珠湾攻撃で開戦し、原爆投下などを経て8月終戦",
+        "whyItMattersJa": "アジア各地や日本国内に甚大な被害をもたらし、その受諾によって戦後の新しい日本が始まりました。",
+        "clozeSentenceJa": "1941年の真珠湾攻撃で始まった_____の受諾によって、日本は1945年8月に終戦を迎えました。",
+        "yearOrRegion": "1941〜1945年・昭和戦前"
+      }
+    ]
+  },
+  {
+    "id": "hist-postwar",
+    "subject": "history",
+    "subCategory": "現代",
+    "levelLabel": "小6〜中3",
+    "eraOrRegion": "戦後〜現代",
+    "titleJa": "戦後の民主化・高度経済成長から現代へ",
+    "descriptionJa": "焼け跡から民主化、高度成長へ！現代につながる戦後の歩みをたどろう。",
+    "imagePath": "/scenes/geo-central.jpg",
+    "storyJa": "敗戦後の日本はGHQと五大改革による農地改革や財閥解体で民主化を進め、国民主権・基本的人権の尊重・平和主義を三原則とする日本国憲法のもとで再出発しました。1951年にサンフランシスコ平和条約と日米安全保障条約を結んで主権を回復すると、1956年の国際連合加盟を経て国際社会へ復帰します。やがて東京オリンピックに象徴される高度経済成長で暮らしが豊かになった一方、深刻な公害問題と環境庁の設立を機に環境を守る意識も高まりました。その後、1972年の沖縄返還と冷戦終結という大きな節目を迎え、日本は平和と国際協調を重視する現代社会へと歩みを進めています。",
+    "keyFlow": [
+      {
+        "step": "背景・原因",
+        "text": "敗戦後、GHQと五大改革や日本国憲法によって民主化が進み、サンフランシスコ平和条約と日米安全保障条約、国際連合加盟で国際社会に復帰した。"
+      },
+      {
+        "step": "できごと・特徴",
+        "text": "技術革新や東京オリンピックを機に高度経済成長を遂げた一方、公害問題と環境庁の設置など課題への対策も進んだ。"
+      },
+      {
+        "step": "結果・つながり",
+        "text": "1972年の沖縄返還と冷戦終結を経て、日本は平和と環境・国際協調を大切にする現代の社会を築いている。"
+      }
+    ],
+    "terms": [
+      {
+        "id": "hist-postwar:1",
+        "sceneId": "hist-postwar",
+        "subject": "history",
+        "term": "GHQと五大改革",
+        "reading": "じーえいちきゅーとごだいかいかく",
+        "acceptedAnswers": [
+          "GHQと五大改革",
+          "じーえいちきゅーとごだいかいかく",
+          "五大改革",
+          "ごだいかいかく"
+        ],
+        "shortMeaning": "占領軍司令部と農地改革・財閥解体など民主化指令",
+        "clueJa": "マッカーサーが命じた農地改革や財閥解体、男女同権",
+        "whyItMattersJa": "女性参政権の実現や小作農の減少を促し、戦前の軍国主義から民主的な社会へ生まれ変わりました。",
+        "clozeSentenceJa": "戦後の日本を占領した連合国軍の司令部と民主化指令である_____により、農地改革や財閥解体が進みました。",
+        "yearOrRegion": "1945年〜・昭和戦後"
+      },
+      {
+        "id": "hist-postwar:2",
+        "sceneId": "hist-postwar",
+        "subject": "history",
+        "term": "日本国憲法",
+        "reading": "にほんこくけんぽう",
+        "acceptedAnswers": [
+          "日本国憲法",
+          "にほんこくけんぽう",
+          "にっぽんこくけんぽう"
+        ],
+        "shortMeaning": "国民主権・基本的人権の尊重・平和主義を掲げる最高法規",
+        "clueJa": "1946年11月3日に公布され、翌年5月3日に施行",
+        "whyItMattersJa": "三原則によって国民一人ひとりの権利と平和が守られ、現代の日本の土台となっています。",
+        "clozeSentenceJa": "国民主権・基本的人権の尊重・平和主義を三原則とする_____が、1946年に公布されました。",
+        "yearOrRegion": "1946年公布・昭和戦後"
+      },
+      {
+        "id": "hist-postwar:3",
+        "sceneId": "hist-postwar",
+        "subject": "history",
+        "term": "サンフランシスコ平和条約",
+        "reading": "さんふらんしすこへいわじょうやく",
+        "acceptedAnswers": [
+          "サンフランシスコ平和条約",
+          "さんふらんしすこへいわじょうやく"
+        ],
+        "shortMeaning": "1951年に結び日本の独立を回復した条約",
+        "clueJa": "吉田茂首相らが米で48か国と調印し主権を取り戻す",
+        "whyItMattersJa": "占領が終わり日本は独立国となりましたが、ソ連や中国などは加わらず沖縄も米統治下に残りました。",
+        "clozeSentenceJa": "1951年9月、吉田茂首相らが連合国48か国と結んだ_____の発効により、日本は独立を回復しました。",
+        "yearOrRegion": "1951年調印・昭和戦後"
+      },
+      {
+        "id": "hist-postwar:4",
+        "sceneId": "hist-postwar",
+        "subject": "history",
+        "term": "日米安全保障条約",
+        "reading": "にちべいあんぜんほしょうじょうやく",
+        "acceptedAnswers": [
+          "日米安全保障条約",
+          "にちべいあんぜんほしょうじょうやく",
+          "日米安保条約",
+          "にちべいあんぽじょうやく"
+        ],
+        "shortMeaning": "独立後も米軍が日本に駐留することを定めた条約",
+        "clueJa": "平和条約と同じ日に結ばれ、日本国内に米軍基地を残す",
+        "whyItMattersJa": "冷戦の中で日本が西側陣営の一員として防衛協力を行う軸となり、1960年に改定されました。",
+        "clozeSentenceJa": "1951年にサンフランシスコ平和条約と同日に結ばれた_____により、独立後も日本に米軍が駐留することになりました。",
+        "yearOrRegion": "1951年調印・昭和戦後"
+      },
+      {
+        "id": "hist-postwar:5",
+        "sceneId": "hist-postwar",
+        "subject": "history",
+        "term": "国際連合加盟",
+        "reading": "こくさいれんごうかめい",
+        "acceptedAnswers": [
+          "国際連合加盟",
+          "こくさいれんごうかめい",
+          "国連加盟",
+          "こくれんかめい"
+        ],
+        "shortMeaning": "1956年に日本が世界の平和機構の一員になること",
+        "clueJa": "日ソ共同宣言で国交回復したのちに認められた",
+        "whyItMattersJa": "ソ連との国交回復が突破口となり、戦後の日本が80番目の加盟国として国際社会に本格復帰しました。",
+        "clozeSentenceJa": "1956年に日ソ共同宣言でソ連と国交を回復した日本は、同年の_____によって国際社会への復帰を果たしました。",
+        "yearOrRegion": "1956年・昭和戦後"
+      },
+      {
+        "id": "hist-postwar:6",
+        "sceneId": "hist-postwar",
+        "subject": "history",
+        "term": "高度経済成長",
+        "reading": "こうどけいざいせいちょう",
+        "acceptedAnswers": [
+          "高度経済成長",
+          "こうどけいざいせいちょう"
+        ],
+        "shortMeaning": "1950〜70年代の年約10%の急速な経済発展",
+        "clueJa": "1964年の東京オリンピックや東海道新幹線開業が象徴",
+        "whyItMattersJa": "テレビや冷蔵庫などの家電が家庭に普及し暮らしが豊かになった一方、都市集中や過疎化も進みました。",
+        "clozeSentenceJa": "1950年代半ばから約20年間続いた_____の中で、1964年に東京オリンピックが開かれ東海道新幹線も開業しました。",
+        "yearOrRegion": "1950〜70年代・昭和"
+      },
+      {
+        "id": "hist-postwar:7",
+        "sceneId": "hist-postwar",
+        "subject": "history",
+        "term": "公害問題と環境庁",
+        "reading": "こうがいもんだいとかんきょうちょう",
+        "acceptedAnswers": [
+          "公害問題と環境庁",
+          "こうがいもんだいとかんきょうちょう",
+          "公害と環境庁"
+        ],
+        "shortMeaning": "産業による健康被害の深刻化と国の環境対策機関",
+        "clueJa": "水俣病や四日市ぜんそくを機に1971年に発足",
+        "whyItMattersJa": "四大公害病などの教訓から法律や行政機関が整えられ、経済発展と自然保護の両立が重視されました。",
+        "clozeSentenceJa": "急激な工業化に伴って広がった_____（1971年発足）の取り組みにより、国の健康被害や自然を守る対策が本格化しました。",
+        "yearOrRegion": "1960〜71年・昭和"
+      },
+      {
+        "id": "hist-postwar:8",
+        "sceneId": "hist-postwar",
+        "subject": "history",
+        "term": "沖縄返還と冷戦終結",
+        "reading": "おきなわへんかんとれいせんしゅうけつ",
+        "acceptedAnswers": [
+          "沖縄返還と冷戦終結",
+          "おきなわへんかんとれいせんしゅうけつ",
+          "沖縄返還・冷戦終結"
+        ],
+        "shortMeaning": "1972年の本土復帰と米ソ東西対立の終わり",
+        "clueJa": "佐藤栄作首相の実現した復帰と1989年のマルタ会談",
+        "whyItMattersJa": "戦後の領土や東西対立という大きな課題が転機を迎え、国際協力や平和を築く現代へとつながりました。",
+        "clozeSentenceJa": "1972年に実現した_____（1989年のマルタ会談などによる東西対立の終わり）は、戦後史の大きな節目となりました。",
+        "yearOrRegion": "1972〜1991年・現代"
+      }
+    ]
+  }
+]

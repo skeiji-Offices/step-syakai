@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0F172A;
+  --foreground: #F8FAFC;
+}
+
+@theme {
+  --color-brand-emerald: #10B981;
+  --color-brand-amber: #F59E0B;
+  --color-brand-sky: #0EA5E9;
+  --color-brand-rose: #F43F5E;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+}
+
+.btn-primary {
+  @apply bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 px-6 rounded-full shadow-lg transition-transform hover:scale-[1.02] active:scale-95 text-center;
+  box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.35);
+}
+
+.btn-amber {
+  @apply bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3 px-6 rounded-full shadow-lg transition-transform hover:scale-[1.02] active:scale-95 text-center;
+  box-shadow: 0 4px 14px 0 rgba(245, 158, 11, 0.35);
+}
+
+.btn-secondary {
+  @apply bg-sky-600 hover:bg-sky-500 text-white font-bold py-3 px-6 rounded-full shadow-lg transition-transform hover:scale-[1.02] active:scale-95 text-center;
+}
