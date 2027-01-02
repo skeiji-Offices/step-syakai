@@ -1,4 +1,4 @@
-export type SocialSubject = "geography" | "history";
+export type SocialSubject = "geography" | "history" | "civics";
 
 export interface KeyFlowStep {
     step: string;

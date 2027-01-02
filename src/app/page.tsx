@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import {
     Flame,
@@ -9,7 +9,9 @@ import {
     CalendarDays,
     ChevronRight,
     Map,
+    Globe2,
     Landmark,
+    Scale,
     History,
     Pencil,
     CalendarClock,
@@ -18,20 +20,23 @@ import {
     LogIn,
     LogOut,
     CloudCheck,
+    MapPin,
 } from "lucide-react";
 import {
     ALL_SOCIAL_TERMS,
+    CIVICS_SCENES,
     GEOGRAPHY_SCENES,
     HISTORY_SCENES,
+    JAPAN_GEO_SCENES,
     SOCIAL_SCENES,
     TIMELINE_CHALLENGES,
+    WORLD_GEO_SCENES,
 } from "@/data/socialData";
 import { getLevelTitle, isTermDue } from "@/lib/socialProgress";
 import { useSocialAuth } from "@/contexts/SocialAuthContext";
 import ProfileModal from "@/components/ProfileModal";
 
 export default function HomePage() {
-    const router = useRouter();
     const {
         user,
         authLoading,
@@ -55,10 +60,13 @@ export default function HomePage() {
         const histDone = HISTORY_SCENES.filter(
             (s) => !!store.completedScenes[s.id]
         ).length;
+        const civDone = CIVICS_SCENES.filter(
+            (s) => !!store.completedScenes[s.id]
+        ).length;
         const tlDone = TIMELINE_CHALLENGES.filter(
             (t) => !!store.completedTimelines[t.id]
         ).length;
-        return { dueCount, geoDone, histDone, tlDone };
+        return { dueCount, geoDone, histDone, civDone, tlDone };
     }, [store]);
 
     const levelTitle = getLevelTitle(store.level);
@@ -224,12 +232,8 @@ export default function HomePage() {
                         </div>
                     </div>
 
-                    <button
-                        onClick={() =>
-                            router.push(
-                                stats.dueCount > 0 ? "/study?mode=due" : "/study"
-                            )
-                        }
+                    <Link
+                        href={stats.dueCount > 0 ? "/study?mode=due" : "/study"}
                         className={`flex-1 rounded-2xl border p-4 flex flex-col justify-center items-center gap-1 transition ${
                             stats.dueCount > 0
                                 ? "bg-sky-900/30 border-sky-400/60 hover:bg-sky-900/50 cursor-pointer"
@@ -252,39 +256,39 @@ export default function HomePage() {
                             {stats.dueCount}
                             <span className="text-xs ml-1 font-normal">語</span>
                         </div>
-                    </button>
+                    </Link>
                 </div>
 
-                {/* Primary Entry: Geography & History Scene Study */}
+                {/* Primary Entry Cards: Geography, History, Civics, World Drill, Blank Map, Timeline */}
                 <motion.div
                     initial={{ scale: 0.96, opacity: 0 }}
                     animate={{ scale: 1, opacity: 1 }}
                     className="space-y-3"
                 >
-                    <button
-                        onClick={() => router.push("/study?subject=geography")}
+                    <Link
+                        href="/study?subject=geography"
                         className="w-full text-left bg-gradient-to-r from-emerald-950/90 via-slate-800 to-slate-800 hover:from-emerald-900/90 rounded-2xl border border-emerald-500/50 p-5 flex items-center justify-between gap-4 shadow-lg transition group"
                     >
                         <div className="space-y-1">
                             <div className="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
                                 <Map size={12} />
-                                日本地理（{stats.geoDone}/{GEOGRAPHY_SCENES.length}シーン）
+                                地理・日本{JAPAN_GEO_SCENES.length}＋世界{WORLD_GEO_SCENES.length}（{stats.geoDone}/{GEOGRAPHY_SCENES.length}）
                             </div>
                             <div className="font-black text-lg text-white">
-                                地理シーン学習 × まとめテスト
+                                地理（日本＋世界）シーン学習
                             </div>
                             <div className="text-xs text-slate-400">
-                                全地方の自然・農業・工業を因果ストーリーで覚えてテスト！
+                                日本の全地方から世界6州の自然・気候・産業まで因果で覚える！
                             </div>
                         </div>
                         <ChevronRight
                             className="text-emerald-400 group-hover:translate-x-1 transition-transform shrink-0"
                             size={24}
                         />
-                    </button>
+                    </Link>
 
-                    <button
-                        onClick={() => router.push("/study?subject=history")}
+                    <Link
+                        href="/study?subject=history"
                         className="w-full text-left bg-gradient-to-r from-amber-950/80 via-slate-800 to-slate-800 hover:from-amber-900/80 rounded-2xl border border-amber-500/50 p-5 flex items-center justify-between gap-4 shadow-lg transition group"
                     >
                         <div className="space-y-1">
@@ -303,10 +307,91 @@ export default function HomePage() {
                             className="text-amber-400 group-hover:translate-x-1 transition-transform shrink-0"
                             size={24}
                         />
-                    </button>
+                    </Link>
 
-                    <button
-                        onClick={() => router.push("/timeline")}
+                    <Link
+                        href="/study?subject=civics"
+                        className="w-full text-left bg-gradient-to-r from-indigo-950/90 via-slate-800 to-slate-800 hover:from-indigo-900/90 rounded-2xl border border-indigo-500/50 p-5 flex items-center justify-between gap-4 shadow-lg transition group"
+                    >
+                        <div className="space-y-1">
+                            <div className="flex items-center gap-1.5 flex-wrap">
+                                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-400/30">
+                                    <Scale size={12} />
+                                    公民（{stats.civDone}/{CIVICS_SCENES.length}シーン）
+                                </span>
+                                <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-rose-500 text-white">
+                                    NEW
+                                </span>
+                            </div>
+                            <div className="font-black text-lg text-white">
+                                公民シーン学習（政治・経済・国際）
+                            </div>
+                            <div className="text-xs text-slate-400">
+                                憲法・三権分立・選挙・市場・金融・円高円安・国連＆SDGsを完全攻略！
+                            </div>
+                        </div>
+                        <ChevronRight
+                            className="text-indigo-400 group-hover:translate-x-1 transition-transform shrink-0"
+                            size={24}
+                        />
+                    </Link>
+
+                    <Link
+                        href="/world"
+                        className="w-full text-left bg-gradient-to-r from-teal-950/90 via-slate-800 to-slate-800 hover:from-teal-900/90 rounded-2xl border border-teal-500/50 p-5 flex items-center justify-between gap-4 shadow-lg transition group"
+                    >
+                        <div className="space-y-1">
+                            <div className="flex items-center gap-1.5 flex-wrap">
+                                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-500/20 text-teal-300 border border-teal-400/30">
+                                    <Globe2 size={12} />
+                                    12都市SVG雨温図 × 時差無限道場
+                                </span>
+                                <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-rose-500 text-white">
+                                    NEW
+                                </span>
+                            </div>
+                            <div className="font-black text-lg text-white">
+                                世界地理・雨温図＆時差ドリル
+                            </div>
+                            <div className="text-xs text-slate-400">
+                                気温グラフ＆降水量棒グラフの判別と、東京基準の時差計算を完全習得！
+                            </div>
+                        </div>
+                        <ChevronRight
+                            className="text-teal-400 group-hover:translate-x-1 transition-transform shrink-0"
+                            size={24}
+                        />
+                    </Link>
+
+                    <Link
+                        href="/map"
+                        className="w-full text-left bg-gradient-to-r from-lime-950/80 via-slate-800 to-slate-800 hover:from-lime-900/80 rounded-2xl border border-lime-500/50 p-5 flex items-center justify-between gap-4 shadow-lg transition group"
+                    >
+                        <div className="space-y-1">
+                            <div className="flex items-center gap-1.5 flex-wrap">
+                                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-lime-500/20 text-lime-300 border border-lime-400/30">
+                                    <MapPin size={12} />
+                                    47都道府県・日本16地形・世界20スポット
+                                </span>
+                                <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-rose-500 text-white">
+                                    NEW
+                                </span>
+                            </div>
+                            <div className="font-black text-lg text-white">
+                                白地図タップ道場（日本47都道府県・世界）
+                            </div>
+                            <div className="text-xs text-slate-400">
+                                白地図の都道府県・工業地帯・世界の国と山脈を直接タップして暗記！
+                            </div>
+                        </div>
+                        <ChevronRight
+                            className="text-lime-400 group-hover:translate-x-1 transition-transform shrink-0"
+                            size={24}
+                        />
+                    </Link>
+
+                    <Link
+                        href="/timeline"
                         className="w-full text-left bg-gradient-to-r from-sky-950/90 via-slate-800 to-slate-800 hover:from-sky-900/90 rounded-2xl border border-sky-500/50 p-5 flex items-center justify-between gap-4 shadow-lg transition group"
                     >
                         <div className="space-y-1">
@@ -315,7 +400,7 @@ export default function HomePage() {
                                 歴史専用（{stats.tlDone}/{TIMELINE_CHALLENGES.length}クリア）
                             </div>
                             <div className="font-black text-lg text-white">
-                                歴史タイムライン道場（並べ替え）
+                                歴史年表ならべ替え道場
                             </div>
                             <div className="text-xs text-slate-400">
                                 出来事を古い順に並べて「時代のつながり」を完全マスター！
@@ -325,7 +410,7 @@ export default function HomePage() {
                             className="text-sky-400 group-hover:translate-x-1 transition-transform shrink-0"
                             size={24}
                         />
-                    </button>
+                    </Link>
                 </motion.div>
 
                 {/* Level & EXP Progress */}

@@ -15,6 +15,8 @@ import {
 } from "lucide-react";
 import { SocialScene, SocialTerm } from "@/types/social";
 import { SocialProgressStore } from "@/lib/socialProgress";
+import { recordWrongToRevengeBox } from "@/lib/revengeBox";
+import SceneBanner from "@/components/study/SceneBanner";
 
 export type SocialQuestionType = "cloze_choice" | "meaning_choice" | "typing";
 export type SocialQuizStyle = "mixed" | "choice_only" | "typing_focus";
@@ -213,6 +215,45 @@ export default function SocialQuizView({
                     ...prev,
                     [currentQ.term.id]: currentQ.term,
                 }));
+
+                const fallbackChoices =
+                    currentQ.choices && currentQ.choices.length > 0
+                        ? currentQ.choices
+                        : shuffle([
+                              currentQ.term.term,
+                              ...pickDistractors(currentQ.term, allTermsPool, 3).map(
+                                  (t) => t.term
+                              ),
+                          ]);
+                const tagLabel =
+                    currentScene?.subject === "civics"
+                        ? "公民"
+                        : currentScene?.subject === "history"
+                        ? "日本史"
+                        : currentScene?.subCategory === "世界地理"
+                        ? "世界地理"
+                        : "日本地理";
+
+                recordWrongToRevengeBox({
+                    id: `syakai_${currentQ.term.id}_${currentQ.type}`,
+                    subject: "syakai",
+                    tag: `${tagLabel}・${currentQ.term.yearOrRegion}`,
+                    promptJa:
+                        currentQ.type === "meaning_choice"
+                            ? `「${currentQ.term.term}（${currentQ.term.reading}）」の説明として正しいものはどれ？`
+                            : currentQ.term.clozeSentenceJa,
+                    context: currentScene
+                        ? `${currentScene.titleJa}（${currentScene.eraOrRegion}）`
+                        : currentQ.term.yearOrRegion,
+                    choices: fallbackChoices,
+                    answer:
+                        currentQ.type === "meaning_choice"
+                            ? currentQ.term.shortMeaning
+                            : currentQ.term.term,
+                    explanationJa: `${currentQ.term.term}（${currentQ.term.reading}）：${currentQ.term.shortMeaning}。${currentQ.term.whyItMattersJa}`,
+                    sourceHref: "/syakai/study",
+                });
+
                 if (mode === "scene_retrieval") {
                     setQueue((prev) => [
                         ...prev,
@@ -424,14 +465,12 @@ export default function SocialQuizView({
                     <div className="bg-slate-800 rounded-2xl border border-slate-700 overflow-hidden">
                         {showSceneHint ? (
                             <div className="relative aspect-video max-h-48 w-full bg-slate-950">
-                                <img
-                                    src={currentScene.imagePath}
-                                    alt={currentScene.titleJa}
-                                    className="w-full h-full object-cover"
-                                />
-                                <div className="absolute bottom-2 left-2 px-2.5 py-1 rounded-full bg-slate-900/80 text-[11px] font-bold text-slate-200 backdrop-blur">
-                                    {currentScene.eraOrRegion}：{currentScene.titleJa}
-                                </div>
+                                <SceneBanner scene={currentScene} compact />
+                                {currentScene.imagePath && (
+                                    <div className="absolute bottom-2 left-2 px-2.5 py-1 rounded-full bg-slate-900/80 text-[11px] font-bold text-slate-200 backdrop-blur">
+                                        {currentScene.eraOrRegion}：{currentScene.titleJa}
+                                    </div>
+                                )}
                             </div>
                         ) : (
                             <div className="p-3.5 flex items-center justify-between gap-3">

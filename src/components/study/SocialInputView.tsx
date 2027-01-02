@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { SocialScene } from "@/types/social";
 import { SocialMetacogRating } from "@/lib/socialProgress";
+import SceneBanner, { getSceneCategoryMeta } from "@/components/study/SceneBanner";
 
 interface SocialInputViewProps {
     scene: SocialScene;
@@ -33,7 +34,7 @@ export default function SocialInputView({
 
     const revealedCount = Object.keys(revealed).length;
     const allRevealed = revealedCount === scene.terms.length;
-    const isHistory = scene.subject === "history";
+    const catMeta = getSceneCategoryMeta(scene);
 
     const handleReveal = (termId: string) => {
         setRevealed((prev) => ({ ...prev, [termId]: true }));
@@ -67,20 +68,12 @@ export default function SocialInputView({
                     className="bg-slate-800 rounded-3xl overflow-hidden border border-slate-700 shadow-2xl"
                 >
                     <div className="relative aspect-video w-full bg-slate-950">
-                        <img
-                            src={scene.imagePath}
-                            alt={scene.titleJa}
-                            className="w-full h-full object-cover"
-                        />
-                        <div className="absolute top-3 left-3 flex flex-wrap gap-2">
+                        <SceneBanner scene={scene} />
+                        <div className="absolute top-3 left-3 flex flex-wrap gap-2 z-20">
                             <span
-                                className={`px-3 py-1 rounded-full text-xs font-bold backdrop-blur ${
-                                    isHistory
-                                        ? "bg-amber-600/90 text-white"
-                                        : "bg-emerald-600/90 text-white"
-                                }`}
+                                className={`px-3 py-1 rounded-full text-xs font-bold backdrop-blur ${catMeta.badgeCls}`}
                             >
-                                {isHistory ? "🏯 日本史" : "🗺️ 日本地理"}：{scene.eraOrRegion}
+                                {catMeta.emoji} {catMeta.label}：{scene.eraOrRegion}
                             </span>
                             <span className="px-3 py-1 rounded-full text-xs font-bold bg-slate-900/80 text-white backdrop-blur">
                                 {scene.levelLabel}

@@ -1,11 +1,14 @@
 "use client";
 
 import { Suspense, useEffect, useMemo, useState } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import {
     Map,
+    Globe2,
     Landmark,
+    Scale,
     Search,
     X,
     CheckCircle2,
@@ -19,12 +22,15 @@ import {
 } from "lucide-react";
 import {
     ALL_SOCIAL_TERMS,
+    CIVICS_SCENES,
     GEOGRAPHY_SCENES,
     HISTORY_SCENES,
+    JAPAN_GEO_SCENES,
     SCENE_BY_ID,
     SOCIAL_SCENES,
+    WORLD_GEO_SCENES,
 } from "@/data/socialData";
-import { SocialScene, SocialSubject, SocialTerm } from "@/types/social";
+import { SocialScene, SocialTerm } from "@/types/social";
 import {
     awardSessionCompletion,
     isTermDue,
@@ -35,6 +41,16 @@ import {
 import { useSocialAuth } from "@/contexts/SocialAuthContext";
 import SocialInputView from "@/components/study/SocialInputView";
 import SocialQuizView, { SocialQuizStyle } from "@/components/study/SocialQuizView";
+import SceneBanner, { getSceneCategoryMeta } from "@/components/study/SceneBanner";
+
+type FilterCategory = "all" | "japan_geo" | "world_geo" | "history" | "civics";
+type SummaryScope =
+    | "all"
+    | "japan_geo"
+    | "world_geo"
+    | "history"
+    | "civics"
+    | "studied";
 
 type ActiveView =
     | { kind: "hub" }
@@ -50,17 +66,16 @@ type ActiveView =
       };
 
 function StudyPageInner() {
-    const router = useRouter();
     const searchParams = useSearchParams();
     const { store, updateStore, hydrated } = useSocialAuth();
 
     const [view, setView] = useState<ActiveView>({ kind: "hub" });
-    const [activeSubject, setActiveSubject] = useState<"all" | SocialSubject>("all");
+    const [activeFilter, setActiveFilter] = useState<FilterCategory>("all");
     const [activeSubCat, setActiveSubCat] = useState<string>("すべて");
     const [searchQuery, setSearchQuery] = useState<string>("");
 
     // Summary test setup
-    const [summaryScope, setSummaryScope] = useState<"all" | "geography" | "history" | "studied">("all");
+    const [summaryScope, setSummaryScope] = useState<SummaryScope>("all");
     const [summaryStyle, setSummaryStyle] = useState<SocialQuizStyle>("mixed");
     const [summaryCount, setSummaryCount] = useState<10 | 20 | 30>(10);
 
@@ -68,9 +83,18 @@ function StudyPageInner() {
         if (!hydrated) return;
 
         const subj = searchParams.get("subject");
-        if (subj === "geography" || subj === "history") {
-            setActiveSubject(subj);
-            setSummaryScope(subj);
+        if (subj === "geography" || subj === "japan_geo") {
+            setActiveFilter("japan_geo");
+            setSummaryScope("japan_geo");
+        } else if (subj === "world" || subj === "world_geo") {
+            setActiveFilter("world_geo");
+            setSummaryScope("world_geo");
+        } else if (subj === "history") {
+            setActiveFilter("history");
+            setSummaryScope("history");
+        } else if (subj === "civics") {
+            setActiveFilter("civics");
+            setSummaryScope("civics");
         }
 
         if (searchParams.get("mode") === "due") {
@@ -99,13 +123,18 @@ function StudyPageInner() {
         return { dueTerms, masteredCount, completedCount };
     }, [store]);
 
+    const scenesForFilter = useMemo(() => {
+        if (activeFilter === "japan_geo") return JAPAN_GEO_SCENES;
+        if (activeFilter === "world_geo") return WORLD_GEO_SCENES;
+        if (activeFilter === "history") return HISTORY_SCENES;
+        if (activeFilter === "civics") return CIVICS_SCENES;
+        return SOCIAL_SCENES;
+    }, [activeFilter]);
+
     const subCategories = useMemo(() => {
-        const base =
-            activeSubject === "all"
-                ? SOCIAL_SCENES
-                : SOCIAL_SCENES.filter((s) => s.subject === activeSubject);
-        return ["すべて", ...Array.from(new Set(base.map((s) => s.subCategory)))];
-    }, [activeSubject]);
+        const unique = Array.from(new Set(scenesForFilter.map((s) => s.subCategory)));
+        return unique.length > 1 ? ["すべて", ...unique] : [];
+    }, [scenesForFilter]);
 
     const filteredScenes = useMemo(() => {
         const q = searchQuery.trim().toLowerCase();
@@ -123,31 +152,36 @@ function StudyPageInner() {
                     )
             );
         }
-        return SOCIAL_SCENES.filter((s) => {
-            if (activeSubject !== "all" && s.subject !== activeSubject) return false;
+        return scenesForFilter.filter((s) => {
             if (activeSubCat !== "すべて" && s.subCategory !== activeSubCat) return false;
             return true;
         });
-    }, [activeSubject, activeSubCat, searchQuery]);
+    }, [scenesForFilter, activeSubCat, searchQuery]);
 
-    const startSummaryTest = (overrideScope?: "all" | "geography" | "history" | "studied") => {
+    const startSummaryTest = (overrideScope?: SummaryScope) => {
         const scope = overrideScope ?? summaryScope;
         let scenes: SocialScene[];
         let label: string;
 
-        if (scope === "geography") {
-            scenes = GEOGRAPHY_SCENES;
+        if (scope === "japan_geo") {
+            scenes = JAPAN_GEO_SCENES;
             label = "日本地理";
+        } else if (scope === "world_geo") {
+            scenes = WORLD_GEO_SCENES;
+            label = "世界地理";
         } else if (scope === "history") {
             scenes = HISTORY_SCENES;
             label = "日本史";
+        } else if (scope === "civics") {
+            scenes = CIVICS_SCENES;
+            label = "公民";
         } else if (scope === "studied") {
             scenes = SOCIAL_SCENES.filter((s) => !!store.completedScenes[s.id]);
             if (scenes.length === 0) scenes = SOCIAL_SCENES;
             label = "学習済み横断";
         } else {
             scenes = SOCIAL_SCENES;
-            label = "地理・歴史ミックス";
+            label = "地理・歴史・公民ミックス";
         }
 
         const pool = scenes.flatMap((s) => s.terms);
@@ -198,11 +232,20 @@ function StudyPageInner() {
     }
 
     if (view.kind === "scene_quiz") {
+        const sceneScope: SummaryScope =
+            view.scene.subject === "civics"
+                ? "civics"
+                : view.scene.subject === "history"
+                ? "history"
+                : view.scene.subCategory === "世界地理"
+                ? "world_geo"
+                : "japan_geo";
+
         return (
             <SocialQuizView
                 key={view.runKey}
                 title={`${view.scene.titleJa}：直後リトリーバル`}
-                subtitle={`シーン画像をヒントに${view.scene.terms.length}用語を思い出そう`}
+                subtitle={`シーンの流れをヒントに${view.scene.terms.length}用語を思い出そう`}
                 terms={view.scene.terms}
                 allTermsPool={ALL_SOCIAL_TERMS}
                 sceneMap={SCENE_BY_ID}
@@ -222,7 +265,7 @@ function StudyPageInner() {
                     )
                 }
                 onBack={() => setView({ kind: "hub" })}
-                onStartSummary={() => startSummaryTest(view.scene.subject)}
+                onStartSummary={() => startSummaryTest(sceneScope)}
                 onStartRevenge={(missed) =>
                     setView({
                         kind: "summary_test",
@@ -280,19 +323,35 @@ function StudyPageInner() {
         <div className="min-h-screen bg-slate-900 text-slate-100 p-4 pb-24">
             <div className="max-w-4xl mx-auto space-y-6">
                 <header className="flex items-center justify-between gap-2 flex-wrap">
-                    <button
-                        onClick={() => router.push("/")}
+                    <Link
+                        href="/"
                         className="bg-slate-800 hover:bg-slate-700 text-slate-200 px-4 py-2 rounded-full border border-slate-700 text-sm font-bold transition"
                     >
                         ← ホーム
-                    </button>
-                    <button
-                        onClick={() => router.push("/timeline")}
-                        className="text-xs font-bold px-3.5 py-2 rounded-full bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-400/40 flex items-center gap-1.5 transition"
-                    >
-                        <History size={14} />
-                        歴史タイムライン道場へ →
-                    </button>
+                    </Link>
+                    <div className="flex items-center gap-2 flex-wrap">
+                        <Link
+                            href="/world"
+                            className="text-xs font-bold px-3.5 py-2 rounded-full bg-teal-500/20 hover:bg-teal-500/30 text-teal-300 border border-teal-400/40 flex items-center gap-1.5 transition"
+                        >
+                            <Globe2 size={14} />
+                            雨温図＆時差
+                        </Link>
+                        <Link
+                            href="/map"
+                            className="text-xs font-bold px-3.5 py-2 rounded-full bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-400/40 flex items-center gap-1.5 transition"
+                        >
+                            <Map size={14} />
+                            白地図道場
+                        </Link>
+                        <Link
+                            href="/timeline"
+                            className="text-xs font-bold px-3.5 py-2 rounded-full bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-400/40 flex items-center gap-1.5 transition"
+                        >
+                            <History size={14} />
+                            歴史年表
+                        </Link>
+                    </div>
                 </header>
 
                 {/* Hero & Stats */}
@@ -306,7 +365,7 @@ function StudyPageInner() {
                             社会シーン学習 × まとめテスト
                         </h1>
                         <p className="text-sm text-slate-300">
-                            日本地理（{GEOGRAPHY_SCENES.length}シーン）・日本史（{HISTORY_SCENES.length}シーン）の<strong>全{ALL_SOCIAL_TERMS.length}重要用語</strong>を、因果ストーリー＆思い出すテストで定着させよう！
+                            地理（日本{JAPAN_GEO_SCENES.length}＋世界{WORLD_GEO_SCENES.length}）・日本史（{HISTORY_SCENES.length}）・公民（{CIVICS_SCENES.length}）の<strong>全{ALL_SOCIAL_TERMS.length}重要用語</strong>を、因果ストーリー＆思い出すテストで定着させよう！
                         </p>
                     </div>
 
@@ -363,22 +422,24 @@ function StudyPageInner() {
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                    <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
                         {(
                             [
-                                { id: "all", label: "地理＋歴史すべて" },
-                                { id: "geography", label: "🗺️ 日本地理のみ" },
-                                { id: "history", label: "🏯 日本史のみ" },
-                                { id: "studied", label: "学習済みシーンのみ" },
+                                { id: "all", label: "全分野ミックス" },
+                                { id: "japan_geo", label: "🗺️ 日本地理" },
+                                { id: "world_geo", label: "🌍 世界地理" },
+                                { id: "history", label: "🏯 日本史" },
+                                { id: "civics", label: "⚖️ 公民" },
+                                { id: "studied", label: "学習済みのみ" },
                             ] as const
                         ).map((opt) => (
                             <button
                                 key={opt.id}
                                 onClick={() => setSummaryScope(opt.id)}
-                                className={`py-2.5 px-3 rounded-xl text-xs font-bold border transition ${
+                                className={`py-2.5 px-2.5 rounded-xl text-xs font-bold border transition ${
                                     summaryScope === opt.id
                                         ? "bg-emerald-500/20 border-emerald-400 text-white"
-                                        : "bg-slate-900/60 border-slate-700 text-slate-400"
+                                        : "bg-slate-900/60 border-slate-700 text-slate-400 hover:text-slate-200"
                                 }`}
                             >
                                 {opt.label}
@@ -467,7 +528,7 @@ function StudyPageInner() {
                     <div className="flex items-center justify-between flex-wrap gap-3 px-1">
                         <h2 className="text-base font-black text-white flex items-center gap-2">
                             <BookOpen size={18} className="text-emerald-400" />
-                            シーンを選んで学習（全{SOCIAL_SCENES.length}シーン）
+                            シーンを選んで学習（全{SOCIAL_SCENES.length}シーン・地理{GEOGRAPHY_SCENES.length}/歴史{HISTORY_SCENES.length}/公民{CIVICS_SCENES.length}）
                         </h2>
                         <div className="relative w-full sm:w-64">
                             <Search
@@ -478,7 +539,7 @@ function StudyPageInner() {
                                 type="text"
                                 value={searchQuery}
                                 onChange={(e) => setSearchQuery(e.target.value)}
-                                placeholder="用語・時代・地域を検索..."
+                                placeholder="用語・時代・地域・公民を検索..."
                                 className="w-full bg-slate-800 border border-slate-700 focus:border-emerald-400 focus:outline-none rounded-full pl-9 pr-8 py-1.5 text-xs text-white placeholder-slate-500"
                             />
                             {searchQuery && (
@@ -494,51 +555,80 @@ function StudyPageInner() {
 
                     {!searchQuery && (
                         <>
-                            <div className="grid grid-cols-3 gap-2">
+                            <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
                                 {(
                                     [
-                                        { id: "all", label: `すべて (${SOCIAL_SCENES.length})`, icon: BookOpen },
-                                        { id: "geography", label: `日本地理 (${GEOGRAPHY_SCENES.length})`, icon: Map },
-                                        { id: "history", label: `日本史 (${HISTORY_SCENES.length})`, icon: Landmark },
+                                        {
+                                            id: "all",
+                                            label: `すべて (${SOCIAL_SCENES.length})`,
+                                            icon: BookOpen,
+                                            activeCls: "bg-emerald-600/25 border-emerald-400 text-white",
+                                        },
+                                        {
+                                            id: "japan_geo",
+                                            label: `日本地理 (${JAPAN_GEO_SCENES.length})`,
+                                            icon: Map,
+                                            activeCls: "bg-emerald-600/25 border-emerald-400 text-white",
+                                        },
+                                        {
+                                            id: "world_geo",
+                                            label: `世界地理 (${WORLD_GEO_SCENES.length})`,
+                                            icon: Globe2,
+                                            activeCls: "bg-teal-600/25 border-teal-400 text-white",
+                                        },
+                                        {
+                                            id: "history",
+                                            label: `日本史 (${HISTORY_SCENES.length})`,
+                                            icon: Landmark,
+                                            activeCls: "bg-amber-600/25 border-amber-400 text-white",
+                                        },
+                                        {
+                                            id: "civics",
+                                            label: `公民 (${CIVICS_SCENES.length})`,
+                                            icon: Scale,
+                                            activeCls: "bg-indigo-600/25 border-indigo-400 text-white",
+                                        },
                                     ] as const
                                 ).map((tab) => {
                                     const Icon = tab.icon;
-                                    const active = activeSubject === tab.id;
+                                    const active = activeFilter === tab.id;
                                     return (
                                         <button
                                             key={tab.id}
                                             onClick={() => {
-                                                setActiveSubject(tab.id);
+                                                setActiveFilter(tab.id);
                                                 setActiveSubCat("すべて");
                                             }}
-                                            className={`py-2.5 px-3 rounded-2xl border text-xs sm:text-sm font-black flex items-center justify-center gap-1.5 transition ${
+                                            className={`py-2.5 px-2.5 rounded-2xl border text-xs font-black flex items-center justify-center gap-1.5 transition ${
                                                 active
-                                                    ? "bg-emerald-600/25 border-emerald-400 text-white"
+                                                    ? tab.activeCls
                                                     : "bg-slate-800 border-slate-700 text-slate-400 hover:text-slate-200"
                                             }`}
                                         >
-                                            <Icon size={15} />
+                                            <Icon size={14} />
                                             {tab.label}
                                         </button>
                                     );
                                 })}
                             </div>
 
-                            <div className="flex flex-wrap gap-1.5">
-                                {subCategories.map((cat) => (
-                                    <button
-                                        key={cat}
-                                        onClick={() => setActiveSubCat(cat)}
-                                        className={`px-3 py-1 rounded-full text-xs font-bold border transition ${
-                                            activeSubCat === cat
-                                                ? "bg-amber-500/25 border-amber-400 text-amber-200"
-                                                : "bg-slate-800 border-slate-700 text-slate-400 hover:text-slate-200"
-                                        }`}
-                                    >
-                                        {cat}
-                                    </button>
-                                ))}
-                            </div>
+                            {subCategories.length > 0 && (
+                                <div className="flex flex-wrap gap-1.5">
+                                    {subCategories.map((cat) => (
+                                        <button
+                                            key={cat}
+                                            onClick={() => setActiveSubCat(cat)}
+                                            className={`px-3 py-1 rounded-full text-xs font-bold border transition ${
+                                                activeSubCat === cat
+                                                    ? "bg-amber-500/25 border-amber-400 text-amber-200"
+                                                    : "bg-slate-800 border-slate-700 text-slate-400 hover:text-slate-200"
+                                            }`}
+                                        >
+                                            {cat}
+                                        </button>
+                                    ))}
+                                </div>
+                            )}
                         </>
                     )}
 
@@ -548,7 +638,7 @@ function StudyPageInner() {
                             const learned = scene.terms.filter(
                                 (t) => (store.terms[t.id]?.correctCount ?? 0) > 0
                             ).length;
-                            const isHistory = scene.subject === "history";
+                            const catMeta = getSceneCategoryMeta(scene);
 
                             return (
                                 <motion.div
@@ -557,23 +647,14 @@ function StudyPageInner() {
                                     className="bg-slate-800 rounded-2xl border border-slate-700 overflow-hidden flex flex-col shadow-lg"
                                 >
                                     <div className="relative aspect-video bg-slate-950">
-                                        <img
-                                            src={scene.imagePath}
-                                            alt={scene.titleJa}
-                                            loading="lazy"
-                                            className="w-full h-full object-cover"
-                                        />
+                                        <SceneBanner scene={scene} compact />
                                         <span
-                                            className={`absolute top-2 left-2 px-2.5 py-0.5 rounded-full text-[10px] font-bold backdrop-blur ${
-                                                isHistory
-                                                    ? "bg-amber-600/90 text-white"
-                                                    : "bg-emerald-600/90 text-white"
-                                            }`}
+                                            className={`absolute top-2 left-2 z-20 px-2.5 py-0.5 rounded-full text-[10px] font-bold backdrop-blur ${catMeta.badgeCls}`}
                                         >
-                                            {scene.eraOrRegion}
+                                            {catMeta.emoji} {scene.eraOrRegion}
                                         </span>
                                         {isDone && (
-                                            <span className="absolute top-2 right-2 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-600/95 text-white flex items-center gap-1">
+                                            <span className="absolute top-2 right-2 z-20 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-600/95 text-white flex items-center gap-1">
                                                 <CheckCircle2 size={11} />
                                                 学習済
                                             </span>
@@ -614,11 +695,7 @@ function StudyPageInner() {
                                             onClick={() =>
                                                 setView({ kind: "input", scene })
                                             }
-                                            className={`w-full py-2.5 rounded-xl text-white font-bold text-xs flex items-center justify-center gap-1.5 transition ${
-                                                isHistory
-                                                    ? "bg-amber-600 hover:bg-amber-500"
-                                                    : "bg-emerald-600 hover:bg-emerald-500"
-                                            }`}
+                                            className={`w-full py-2.5 rounded-xl text-white font-bold text-xs flex items-center justify-center gap-1.5 transition ${catMeta.btnCls}`}
                                         >
                                             <Play size={14} fill="currentColor" />
                                             {isDone ? "もう一度シーン学習" : "シーン学習を始める"}
